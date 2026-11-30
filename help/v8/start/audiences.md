@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 36%
+source-wordcount: '528'
+ht-degree: 35%
 ---
 # Trabajo con audiencias en Campaign{#gs-ac-audiences}
 
@@ -78,5 +78,5 @@ Son de aplicación las siguientes limitaciones y protecciones:
 
 Adobe Campaign es una potente herramienta para recopilar y procesar grandes volúmenes de datos, incluida información personal e información confidencial. Adobe Campaign le permite recopilar datos, incluida la información personal y confidencial. Por lo tanto, es esencial que reciba y supervise el consentimiento de sus destinatarios.
 
-Obtenga información sobre cómo administrar la privacidad y el consentimiento en [Documentación de Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=es){target="_blank"}.
+Aprenda a administrar la privacidad y el consentimiento en [Prácticas recomendadas de seguridad de Campaign](../config/security.md#privacy-management).
 

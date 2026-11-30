@@ -1,0 +1,109 @@
+---
+title: Exclusión para la venta de información personal (CCPA)
+description: Obtenga información sobre cómo almacenar y rastrear la exclusión de la venta de datos personales en Adobe Campaign
+feature: Privacy
+role: Admin
+level: Beginner
+exl-id: 8e308a9f-14a4-4a25-9fd0-8d4bdbcf74ce
+version: Campaign v8, Campaign Classic v7
+product_v2:
+  - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+  - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
+    internal-label: Campaign v8
+feature_v2:
+  - id: a7760dfc-5c44-4d77-bb68-c50b1e265c93
+    internal-label: Security and privacy
+subfeature_v2:
+  - id: ac9c0a9c-8a76-4419-bd64-9c34c5782666
+    internal-label: Privacy
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+workflow-type: tm+mt
+source-wordcount: '705'
+ht-degree: 80%
+---
+# Exclusión para la venta de información personal (CCPA) {#sale-of-personal-information-ccpa}
+
+
+
+La **CCPA** (Ley de Privacidad del Consumidor de California) proporciona a los residentes de California nuevos derechos respecto a su información personal e impone responsabilidades de protección de datos para las entidades que operen en California.
+
+La configuración y el uso de las solicitudes de Acceso y Eliminación son comunes para el RGPD, la y la CCPA. Esta sección presenta la exclusión de la venta de datos personales, que es específica de la CCPA.
+
+Además de las herramientas de [administración de consentimientos](../config/security.md#consent) proporcionadas por Adobe Campaign, puede realizar un seguimiento si el consumidor se ha excluido de la venta de Información personal.
+
+Los contactos pueden decidir, a través de su sistema, no permitir que su información personal se venda a terceros. En Adobe Campaign, podrá almacenar y rastrear esta información.
+
+Para que esto funcione, debe ampliar la tabla Perfiles y agregar un campo de **[!UICONTROL Opt-Out for CCPA]**.
+
+>[!IMPORTANT]
+>
+>Como controlador de datos, es su responsabilidad recibir la solicitud del sujeto de datos y realizar un seguimiento de las fechas de solicitud para CCPA. Como proveedor de tecnología, solo ofrecemos una manera de optar por la exclusión. Para obtener más información sobre su función como controlador de datos, consulte [Datos personales y personas](../config/security.md#personal-data).
+
+## Requisito previo {#ccpa-prerequisite}
+
+Para aprovechar esta información, debe crear este campo en Adobe Campaign. Para ello, agregará un campo booleano a la tabla **[!UICONTROL Recipient]**. Cuando se crea un nuevo campo, se vuelve compatible con la API de Campaign de forma automática.
+
+Si utiliza una tabla de destinatarios personalizada, también deberá realizar esta operación.
+
+Para más información sobre cómo crear un campo nuevo, consulte la [documentación de edición de esquema](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"}.
+
+>[!IMPORTANT]
+>
+>La modificación de esquemas es una operación delicada que solo deben realizar los usuarios expertos.
+
+1. Vaya a **[!UICONTROL Tools]** > **[!UICONTROL Advanced]** > **[!UICONTROL Add new fields]**, seleccione **[!UICONTROL Recipients]** como **[!UICONTROL Document type]** y haga clic en **[!UICONTROL Next]**. Para obtener más información sobre cómo agregar campos a una tabla, consulte [Personalizar la instancia](../dev/customize.md).
+
+   ![Asistente para agregar campos nuevos con Destinatarios seleccionados como tipo de documento.](assets/privacy-ccpa-1.png)
+
+1. Para **[!UICONTROL Field type]**, seleccione **[!UICONTROL SQL field]**. Para la etiqueta, utilice **[!UICONTROL Opt-Out for CCPA]**. Seleccione el tipo **[!UICONTROL 8-bit integer (boolean)]** y defina la siguiente variable única **[!UICONTROL Relative path]**: @OPTOUTCCPA. Haga clic en **[!UICONTROL Finish]**.
+
+   ![Pantalla de creación de campos con la etiqueta de exclusión de CCPA y la ruta de acceso relativa @OPTOUTCCPA.](assets/privacy-ccpa-2.png)
+
+   Esto ampliará o creará el esquema **[!UICONTROL Recipient (cus)]**. Haga clic en él para comprobar que el campo se ha agregado correctamente.
+
+   Esquema de ![destinatario (cus) que muestra el nuevo campo Exclusión de la CCPA.](assets/privacy-ccpa-3.png)
+
+1. Haga clic en el nodo **[!UICONTROL Configuration]** > **[!UICONTROL Input forms]** de Explorer. En **[!UICONTROL Recipient (nms)]**, en Paquete general, añada un elemento `<input>` y use la ruta relativa definida en el paso 2 para el valor xpath. Para obtener más información sobre la identificación de un formulario, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}.
+
+   ```
+   <input  colspan="2" type="checkbox" xpath="@OPTOUTCCPA"/>
+   ```
+
+   ![Formulario de entrada del destinatario con el elemento de entrada agregado para el campo Exclusión de la CCPA.](assets/privacy-ccpa-4.png)
+
+1. Desconecte y vuelva a conectar. Siga los pasos descritos en la sección siguiente para comprobar que el campo está disponible en los detalles de un destinatario.
+
+## Uso {#usage}
+
+Rellenar el valor del campo y seguir las reglas y directrices de la CCPA relacionadas con la venta de datos es responsabilidad del cliente.
+
+Para rellenar estos valores, se pueden usar varios métodos:
+
+* Uso de la interfaz de Campaign para editar los detalles del destinatario
+* Utilización de la API
+* a través de un flujo de trabajo de importación de datos.
+
+A continuación, debe asegurarse de que nunca vende a terceros la información personal de los perfiles que han optado por la exclusión.
+
+1. Para cambiar el estado de exclusión, vaya a **[!UICONTROL Profiles and Target]** > **[!UICONTROL Recipients]** y seleccione un destinatario. En la pestaña **[!UICONTROL General]**, verá el campo configurado en la sección anterior.
+
+   ![Pestaña General de detalles del destinatario con el campo Exclusión de la CCPA.](assets/privacy-ccpa-5.png)
+
+1. Configure la lista destinatarios para que muestre la columna de exclusión Para obtener información sobre cómo configurar listas, consulte la [documentación detallada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}.
+
+   ![Configuración de la lista de destinatarios con la columna de exclusión mostrada.](assets/privacy-ccpa-6.png)
+
+1. Puede hacer clic en la columna para ordenar los destinatarios según la información de exclusión. También puede crear un filtro para mostrar solo los destinatarios que han optado por excluirse. Para obtener más información sobre los filtros, consulte la [documentación de Campaign v8 (consola)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-filters){target=_blank}.
+
+
+   ![Lista de destinatarios ordenada por la columna de exclusión.](assets/privacy-ccpa-7.png)

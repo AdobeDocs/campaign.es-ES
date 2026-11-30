@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '2990'
-ht-degree: 46%
+source-wordcount: '3351'
+ht-degree: 48%
 ---
 # Prácticas recomendadas de seguridad de Campaign {#ac-security}
 
@@ -159,7 +159,7 @@ Este es el flujo general para este ejemplo de uso:
 Adobe Campaign le permite recopilar datos, incluida la información personal y confidencial. Por lo tanto, es esencial que reciba y supervise el consentimiento de sus destinatarios.
 
 * Los destinatarios siempre deben aceptar recibir comunicaciones. Para ello, siga atendiendo las solicitudes de exclusión lo más rápido posible y verifique el consentimiento a través de un proceso de doble inclusión. Para obtener más información sobre esto, consulte [Creación de un formulario de suscripción con doble inclusión](../dev/web/use-cases-web-forms.md).
-* No importe listas fraudulentas ni utilice direcciones semilla para comprobar que el archivo cliente no se está utilizando de forma fraudulenta. Para obtener más información sobre esto, consulte [Acerca de las direcciones semilla](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}.
+* No importe listas fraudulentas ni utilice direcciones semilla para comprobar que el archivo cliente no se está utilizando de forma fraudulenta. Para obtener más información sobre esto, consulte [Acerca de las direcciones semilla](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}.
 * A través de la administración de derechos y consentimiento, puede rastrear las preferencias de sus destinatarios, así como administrar quién dentro de su organización puede acceder a qué datos. Para obtener más información, consulte [Consentimiento, retención y funciones](#consent).
 * Facilite y administre las solicitudes de privacidad de sus destinatarios. Para obtener más información, consulte [Solicitudes de privacidad](#privacy-requests).
 
@@ -170,9 +170,26 @@ La administración de la privacidad se refiere a todos los procesos y herramient
 Adobe Campaign le ofrece varios conjuntos de funciones dedicadas a la administración de la privacidad:
 * administración de consentimiento, retención de datos y funciones de usuario. Ver [Consentimiento, retención y funciones](#consent).
 * Solicitudes de privacidad (derecho de acceso y derecho a ser olvidado). Ver [solicitudes de privacidad](#privacy-requests).
-* Exclusión para la venta de información personal (específica de la CCPA).
+* Exclusión para la venta de información personal (específica de la CCPA). Consulte [Exclusión para la venta de información personal (CCPA)](../start/privacy-ccpa.md).
+
+Las cinco funcionalidades principales que ofrece Adobe Campaign para garantizar la preparación de las normas de privacidad son **Derecho de acceso**, **Derecho de eliminación**, **Gestión del consentimiento**, **Retención de datos** y **Gestión de derechos**.
+
+![Diagrama de las cinco funciones de privacidad principales de Adobe Campaign: derecho de acceso, derecho de eliminación, administración de consentimiento, retención de datos y administración de derechos.](assets/privacy-gdpr-use-cases.png)
 
 Las principales funcionalidades de privacidad en Campaign y un ejemplo de las personas involucradas se presentan en [Datos personales y Personas](#personal-data).
+
+### Regulaciones sobre administración de la privacidad {#privacy-regulations}
+
+Las capacidades de Adobe Campaign le ayudan a cumplir con las siguientes regulaciones:
+
+* El **RGPD** (Reglamento General de Protección de Datos) es la ley de privacidad de la Unión Europea (UE) que armoniza y moderniza los requisitos de protección de datos de los países de la UE.
+* La **CCPA** (Ley de privacidad del consumidor de California) proporciona a los residentes de California nuevos derechos respecto a su información personal e impone responsabilidades de protección de datos para las entidades que operen en California.
+* La **PDPA** (Ley de protección de datos personales) es la ley de privacidad que armoniza y moderniza los requisitos de protección de datos para Tailandia.
+* La **LGPD** (Ley general de protección de datos) se aplica a todas las compañías que recopilen o procesen datos personales en Brasil.
+* **CASL** (Ley Canadiense Antispam) cubre todos los mensajes enviados dentro y fuera de Canadá, pero no incluye los mensajes enrutados a través de Canadá.
+* La **VCDPA** (Ley de protección de datos del consumidor de Virginia) y la **CPA** (Ley de privacidad de Colorado) se aplican a todas las compañías que llevan a cabo negocios o se dirigen a residentes dentro de esos estados.
+
+Todas estas normativas se aplican a los clientes de Adobe Campaign que dispongan de datos de sujetos de datos residentes en las regiones o países mencionados anteriormente.
 
 ### Consentimiento, retención y funciones {#consent}
 
@@ -180,7 +197,28 @@ En principio, Adobe Campaign ofrece funcionalidades importantes que son esencial
 
 * **Gestión del consentimiento**: A través del proceso de administración de suscripciones, puede administrar las preferencias de sus destinatarios y rastrear qué destinatarios han elegido qué tipo de suscripciones. Para obtener más información sobre esto, consulte [Acerca de las suscripciones](../../automation/workflow/subscription-services.md).
 * **Retención de datos**: Todas las tablas de registro integradas tienen períodos de retención preestablecidos, lo que generalmente limita su almacenamiento de datos a 6 meses o menos. Se pueden configurar períodos de retención adicionales con flujos de trabajo. Para obtener más información, póngase en contacto con los consultores o administradores técnicos de Adobe.
-* **Administración de derechos**: Adobe Campaign permite administrar los derechos asignados a los distintos operadores de campaña a través de diferentes funciones generadas previamente o personalizadas. Esto le permite administrar qué persona de su compañía puede acceder, modificar o exportar diferentes tipos de datos. Para obtener más información sobre esto, consulte [Acerca de la administración de acceso](https://experienceleague.adobe.com/es/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+
+  A continuación se muestran los valores de retención predeterminados para las tablas predeterminadas. Los administradores técnicos de Adobe configuran los ajustes de retención durante la implementación y los valores pueden variar en función de los requisitos de los clientes.
+
+  * **Seguimiento consolidado**: 1 año
+  * **Registros de envío**: 6 meses
+  * **Registros de seguimiento**: 1 año
+  * **Envíos eliminados**: 1 semana
+  * **Importar rechazos**: 6 meses
+  * **Perfiles de visitante**: 1 mes
+  * **Propuestas de oferta**: 1 año
+  * **Eventos**: 1 mes
+  * **Estadísticas del procesamiento de eventos**: 1 año
+  * **Eventos archivados**: 1 año
+  * **Eventos de canalización ignorados**: 1 mes
+  * **Sistema de informes dinámicos**: 13 meses
+
+  Con la funcionalidad estándar de flujo de trabajo, también puede configurar períodos de retención para cualquier tabla personalizada.
+* **Administración de derechos**: Adobe Campaign permite administrar los derechos asignados a los distintos operadores de campaña a través de diferentes funciones generadas previamente o personalizadas. Esto le permite administrar qué persona de su compañía puede acceder, modificar o exportar diferentes tipos de datos. Para obtener más información sobre esto, consulte [Acerca de la administración de acceso](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+
+![Administración de suscripciones: los destinatarios se suscriben a las suscripciones que administra en Adobe Campaign.](assets/privacy-consent-management.png)
+
+![Administración de derechos: a los operadores se les asignan funciones generadas previamente o personalizadas que controlan quién puede acceder, modificar o exportar datos.](assets/privacy-user-management.png)
 
 ### Solicitudes de privacidad {#privacy-requests}
 
@@ -275,7 +313,7 @@ Al desarrollar en Adobe Campaign (flujos de trabajo, Javascript, JSSP, etc.), si
 * **Validar y sanear la entrada**: valide y sanee la entrada del usuario en las aplicaciones web y los parámetros de flujo de trabajo para reducir los riesgos de inyección y XSS.
 * **Usar la lista de permitidos para SQL**: cuando sea necesario ejecutar SQL o script, use la lista de permitidos para las funciones SQL permitidas y evite crear consultas a partir de la entrada del usuario a través de la concatenación de cadenas.
 
-Obtenga más información en [Documentación de Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html?lang=es#installing-campaign-classic){target="_blank"}.
+Obtenga más información en [Documentación de Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html#installing-campaign-classic){target="_blank"}.
 
 
 ## Personalización
