@@ -66,7 +66,7 @@ Se requiere la autenticación ya que la canalización está alojada en [!DNL Ado
 
 Debe habilitar su organización con tokens de cuenta de Adobe Developer para la integración de los activadores.
 
-Aprenda a crear su cuenta técnica de Adobe en [esta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Tenga en cuenta que debe seleccionar **[!UICONTROL Adobe Analytics]** al añadir la API a la credencial de Adobe Developer.
+Aprenda a crear su cuenta técnica de Adobe en [esta página](https://experienceleague.adobe.com/es/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Tenga en cuenta que debe seleccionar **[!UICONTROL Adobe Analytics]** al añadir la API a la credencial de Adobe Developer.
 
 ## Paso 2: Configuración de la opción de canalización {#configuring-nmspipeline}
 

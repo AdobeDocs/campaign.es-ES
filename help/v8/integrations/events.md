@@ -248,7 +248,7 @@ Los eventos se pueden mostrar con un formulario sencillo basado en el esquema de
 
 >[!NOTE]
 >
->El nodo Evento de canalización no está integrado y debe añadirse, así como el formulario relacionado debe crearse en Campaign. Estas operaciones están restringidas únicamente a usuarios expertos. Para obtener más información, consulte [Edición de formularios](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>El nodo Evento de canalización no está integrado y debe añadirse, así como el formulario relacionado debe crearse en Campaign. Estas operaciones están restringidas únicamente a usuarios expertos. Para obtener más información, consulte [Edición de formularios](https://experienceleague.adobe.com/es/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
 
 ![](assets/triggers_7.png)
 

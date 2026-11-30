@@ -76,7 +76,7 @@ Puede crear diferentes tipos de formularios de entrada. El tipo de formulario de
 
 * Administración de contenido
 
-  Utilice este tipo de formulario para la administración de contenido. Ver este [caso de uso](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilice este tipo de formulario para la administración de contenido. Ver este [caso de uso](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
 
   ![](assets/d_ncs_content_form13.png)
 
