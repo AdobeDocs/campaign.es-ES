@@ -27,20 +27,38 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 26%
+source-wordcount: '387'
+ht-degree: 37%
 ---
 # Uso de activadores de Campaign y de Experience Cloud
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign.
+>Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign. Esta capacidad no está disponible de forma predeterminada como parte del producto.
 
 Puede utilizar Déclencheur de Experience Cloud para conectar datos entre Adobe Campaign y Adobe Analytics mediante la canalización. La canalización recupera las acciones o activadores de los usuarios desde el sitio web. El abandono del carro de compras es un ejemplo de déclencheur. Los activadores se procesan en Adobe Campaign para enviar correos electrónicos en tiempo casi real.
 
-Obtenga más información acerca de Adobe Campaign y Experience Cloud Déclencheur en [esta página](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers.html?lang=es){target="_blank"}.
+Los déclencheur ejecutan acciones de marketing en un corto intervalo de tiempo después de la acción de un usuario. El tiempo de respuesta típico es inferior a una hora. Los déclencheur permiten integraciones más ágiles, ya que la configuración es mínima y no participa un tercero. También admiten grandes volúmenes de tráfico sin afectar al rendimiento de las actividades de marketing: por ejemplo, la integración puede procesar un millón de déclencheur por hora.
 
 Descubra cómo [crear un déclencheur de Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=es){target="_blank"} e identificar, definir y supervisar comportamientos críticos de consumidores.
 
+## arquitectura de déclencheur {#triggers-architecture}
+
+El proceso de canalización siempre se está ejecutando en el servidor de marketing de Adobe Campaign. Se conecta a la canalización, recupera los eventos y los procesa inmediatamente.
+
+![](assets/triggers_2.png)
+
+El proceso de canalización inicia sesión en Adobe CX Enterprise mediante un servicio de autenticación y envía una clave privada. El servicio de autenticación devuelve un token. El token se utiliza para autenticarse al recuperar los eventos.
+
+## Requisitos previos {#adobe-io-prerequisites}
+
+Antes de iniciar esta implementación, compruebe lo siguiente:
+
+* Un **identificador de organización** válido: el identificador de organización es el identificador único de Adobe CX Enterprise que se usa, por ejemplo, para el servicio de ID de visitante y el inicio de sesión único (SSO) de IMS. [Más información](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=es){target="_blank"}
+* Un **acceso de desarrollador** a su organización. El administrador del sistema de la organización debe seguir el procedimiento **Adición de desarrolladores a un único perfil de producto** detallado [en esta página](https://helpx.adobe.com/es/enterprise/using/manage-developers.html){target="_blank"} para proporcionar acceso de desarrollador al perfil `Analytics - {tenantID}` del producto de Adobe Analytics asociado a activadores.
+
+## Pasos de implementación {#implement}
+
+Para implementar Campaign y Experience Cloud Déclencheur, cree un proyecto de OAuth, añada sus  en Adobe Campaign y configure la canalización. Los pasos de configuración se detallan en [Configurar canalización](../integrations/configuring-pipeline.md).

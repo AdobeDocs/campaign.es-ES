@@ -27,10 +27,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '985'
-ht-degree: 54%
+source-wordcount: '968'
+ht-degree: 55%
 ---
 # Creación de envíos de correo directo
 
@@ -94,7 +94,7 @@ Puede insertar una URL personalizada en el archivo de extracción. Para obtener 
 
 >[!NOTE]
 >
->Este asistente incluye los pasos del asistente de exportación detallados en la [documentación](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-export-jobs.html?lang=es){target="_blank"} de Adobe Campaign Classic.
+>Este asistente incluye los pasos del asistente de exportación detallados en [Usar los asistentes de importación y exportación](../start/import.md).
 
 ## Validación de la entrega{#validating}
 

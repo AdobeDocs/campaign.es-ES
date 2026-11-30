@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 24%
 ---
 # Administración de suscripciones y bajas {#optin-optout}
@@ -57,7 +57,7 @@ Para suscribir (opt-in) un perfil a un servicio, las opciones disponibles son:
 
 * Importación de destinatarios y subscripción automática a un servicio informativo. Para ello, seleccione el servicio correspondiente en el último paso del asistente para importar.
 
-  Obtenga más información en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=es#step-5---additional-step-when-importing-recipients){target="_blank"}.
+  Más información en [Usar los asistentes para importación y exportación](import.md#step-5---additional-step-when-importing-recipients).
 
 * Uso de un formulario web para que los destinatarios puedan suscribirse a un servicio.
 

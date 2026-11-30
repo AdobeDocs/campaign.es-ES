@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2820'
+source-wordcount: '2819'
 ht-degree: 3%
 ---
 # Introducción a los formularios de entrada {#gs-ac-forms}
@@ -114,7 +114,7 @@ El control de edición se adapta automáticamente al tipo de datos correspondien
 
 De forma predeterminada, cada campo se muestra en una sola línea y ocupa todo el espacio disponible en función del tipo de datos.
 
-Todos los atributos de formulario se enumeran en [Documentación de Campaign Classic v7](https://experienceleague.adobe.com/es/tools/campaign-api){target="_blank"}.
+Todos los atributos del formulario se enumeran en [Documentación de la API de Campaign](https://experienceleague.adobe.com/es/tools/campaign-api){target="_blank"}.
 
 ## Formato {#formatting}
 
