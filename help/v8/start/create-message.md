@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 80%
+source-wordcount: '1688'
+ht-degree: 79%
 ---
 # Creación de su primer envío {#create-a-msg}
 
@@ -164,7 +164,7 @@ Puede enviar mensajes a los perfiles que no se hayan guardado en la base de dato
 1. Seleccione el archivo que contiene los destinatarios.
 1. Al importar los destinatarios, haga clic en enlace **[!UICONTROL File format definition...]** para seleccionar y configurar el archivo externo.
 
-   Para obtener más información sobre la importación de los datos, consulte la [documentación de la versión 7 de Campaign Classic](https://experienceleague.adobe.com/es/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Para obtener más información sobre la importación de datos, consulte [Usar los asistentes de importación y exportación](import.md#step-2---source-file-selection).
 
 1. Haga clic en **[!UICONTROL Finish]** y configure la entrega como entrega estándar.
 
@@ -209,7 +209,7 @@ Para obtener más información sobre los destinatarios de prueba y el envío, co
 
 En este vídeo aprenderá a añadir semillas y pruebas a un correo electrónico existente y a enviarlo.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447002?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 Hay disponibles más vídeos de procedimientos para Campaign Classic [aquí](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=es).
 

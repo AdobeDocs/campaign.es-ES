@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '304'
-ht-degree: 32%
+source-wordcount: '287'
+ht-degree: 28%
 ---
 # Importación de perfiles de un archivo{#create-profiles}
 
@@ -51,9 +51,9 @@ Prepare y estructurar los datos en un archivo para importarlos con un flujo de t
 
 ### Carga de datos desde un archivo {#data-from-a-file}
 
-Los datos procesados en un flujo de trabajo se pueden extraer de un archivo estructurado para que se puedan importar en Adobe Campaign. [Más información](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file){target="_blank"}.
+Los datos procesados en un flujo de trabajo se pueden extraer de un archivo estructurado para que se puedan importar en Adobe Campaign. [Más información](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file){target="_blank"}.
 
-Una vez recopilados los datos, puede utilizarlos en sus flujos de trabajo, por ejemplo para enriquecer una entrega o actualizar la base de datos. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/use-workflow-data.html?lang=es){target="_blank"}.
+Una vez recopilados los datos, puede utilizarlos en sus flujos de trabajo, por ejemplo para enriquecer una entrega o actualizar la base de datos. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/use-workflow-data.html){target="_blank"}.
 
 ## Importaciones de una sola vez{#import-jobs}
 
@@ -63,4 +63,4 @@ Las importaciones genéricas se administran desde el menú **[!UICONTROL Profile
 
 ![Lista de trabajos en Perfiles y destinos con el menú Crear abierto en Nueva importación y Nueva exportación.](assets/new-import-job.png)
 
-Los pasos para realizar una importación genérica se detallan en [Documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/about-generic-imports-exports.html?lang=es){target="_blank"}.
+Los pasos para realizar una importación genérica se detallan en [Usar los asistentes de importación y exportación](../start/import.md).
