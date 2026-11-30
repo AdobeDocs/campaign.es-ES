@@ -2,6 +2,7 @@
 title: Cambio de la tabla de destinatarios predeterminada
 description: Aprenda a utilizar una tabla de destinatarios personalizada
 feature: Custom Resources, Profiles, Configuration
+version: Campaign v8, Campaign Classic v7
 role: User, Developer
 level: Intermediate, Experienced
 exl-id: 0b71c76b-03d9-4023-84fc-3ecc0df9261b
@@ -35,9 +36,9 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
 workflow-type: tm+mt
-source-wordcount: '151'
+source-wordcount: '650'
 ht-degree: 3%
 ---
 # Usar una tabla de destinatarios personalizada{#gs-ac-custom-recipient}
@@ -46,4 +47,58 @@ Adobe Campaign incluye una tabla de perfil integrada: **nmsRecipient**. Esta tab
 
 La extensión de tabla integrada ofrece flexibilidad, pero no permite eliminar algunos campos o vínculos que no se utilicen. Como consecuencia, el uso de una tabla de destinatarios personalizada puede ser una buena opción cuando el modelo de datos difiere drásticamente de la estructura de tablas de destinatarios integrada de Campaign o si tiene un gran número de perfiles.  Sin embargo, este método requiere ciertas precauciones a la hora de implementarlo.
 
-Aprenda a configurar la instancia para que utilice una tabla de destinatarios personalizada en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/use-a-custom-recipient-table/about-custom-recipient-table.html?lang=es){target="_blank"}.
+El uso de una tabla de destinatarios personalizada (o externa) permite a Campaign procesar los datos de una base de datos externa como un conjunto de perfiles para las entregas. Le permite hacer lo siguiente:
+
+* Evite cualquier flujo de actualización hacia y desde la base de datos de Campaign: los datos de esta tabla se pueden actualizar directamente a través del motor de base de datos que la aloja.
+* No modifique los procesos que operan en la base de datos existente.
+* Utilice una base de datos de perfiles con una estructura no estándar y envíela a perfiles guardados en varias tablas con varias estructuras mediante una sola instancia.
+* Evite realizar cambios o tareas de mantenimiento cuando se actualice la base de datos de Campaign.
+* Evite la tabla de destinatarios integrada cuando no necesite la mayoría de sus campos o cuando el modelo de base de datos no esté centrado en los destinatarios. Con un gran número de perfiles, una tabla con pocos campos también es más eficiente.
+
+Para comprender el material presentado en esta sección, se requiere un buen conocimiento de los principios de diseño de pantalla y esquema.
+
+## Configuración de la instancia {#configure-custom-recipient}
+
+Las siguientes páginas describen los puntos clave para asignar las tablas en Campaign, la configuración que se aplicará para ejecutar envíos basados en cualquier tabla y cómo proporcionar a los usuarios interfaces de consulta tan prácticas como las disponibles con la tabla de destinatarios integrada:
+
+* [Características del esquema](../configuration/schema-characteristics.md)
+* [Asignación de destino](../configuration/target-mapping.md)
+* [Configuración de la interfaz](../configuration/configuring-the-interface.md)
+* [Direcciones semilla](../configuration/seed-addresses.md)
+* [Creación de filtros](../configuration/creating-filters.md)
+* [Creación de una lista de perfiles con un flujo de trabajo](../configuration/creating-a-profile-list-with-a-workflow.md)
+* [Administrar flujos de trabajo](../configuration/managing-workflows.md)
+* [Administrar informes](../configuration/managing-reports.md)
+
+## Recomendaciones y limitaciones {#recommendations-and-limitations}
+
+El uso de una tabla de destinatarios personalizada tiene las siguientes limitaciones:
+
+* Campaign no admite varios esquemas de destinatarios, conocidos como esquemas de segmentación, vinculados a los mismos esquemas de &quot;broadlog&quot; o de &quot;log&quot; de seguimiento. De lo contrario, esto puede provocar anomalías en la reconciliación de datos posteriormente.
+
+  El gráfico siguiente detalla la estructura relacional necesaria para cada esquema de destinatario personalizado:
+
+  ![](assets/custom_recipient_limitation.png)
+
+  Recomendamos:
+
+  * Dedicando los esquemas **[!UICONTROL nms:BroadLogRcp]** y **[!UICONTROL nms:TrackingLogRcp]** a **[!UICONTROL nms:Recipientschema]** de forma predeterminada. Estas dos tablas de registro no deben vincularse a ninguna tabla de destinatarios personalizada adicional.
+  * Definición de esquemas de &quot;broadlog&quot; y de &quot;log&quot; de seguimiento personalizados específicos para cada nuevo esquema de destinatario personalizado. Esto se puede hacer automáticamente al configurar la asignación de destino. Consulte [Asignación de destino](../configuration/target-mapping.md).
+
+* No puede usar el estándar **[!UICONTROL Services and Subscriptions]** ofrecido en el producto. Por lo tanto, la operación general detallada en [esta sección](../start/subscriptions.md) no es aplicable.
+
+* El vínculo con la tabla **[!UICONTROL visitor]** no funciona. Para utilizar el módulo **[!UICONTROL Social Marketing]**, debe configurar el paso de almacenamiento para hacer referencia a la tabla correcta. Del mismo modo, cuando se utilizan funciones de recomendación, se debe adaptar la plantilla de transferencia de mensaje inicial estándar.
+
+* No puede añadir perfiles manualmente a una lista. Por lo tanto, el procedimiento detallado en [esta sección](../audiences/create-audiences.md) no es aplicable sin una configuración adicional.
+
+  >[!NOTE]
+  >
+  >Puede seguir creando listas de destinatarios mediante flujos de trabajo. Ver [Crear una lista de perfiles con un flujo de trabajo](../configuration/creating-a-profile-list-with-a-workflow.md).
+
+Compruebe también los valores predeterminados utilizados en las diferentes configuraciones predeterminadas: según las funcionalidades que utilice, se deben llevar a cabo varias adaptaciones. Por ejemplo:
+
+* Algunos informes estándar, en particular los ofrecidos por **Interaction** y **Mobile Applications**, deben ser redesarrollados. Ver [Administrar informes](../configuration/managing-reports.md).
+* Las configuraciones predeterminadas de ciertas actividades de flujo de trabajo hacen referencia a la tabla de destinatarios estándar (**[!UICONTROL nms:recipient]**). Cambie estas configuraciones cuando utilice una tabla de destinatarios externa. Consulte [Administrar flujos de trabajo](../configuration/managing-workflows.md).
+* Se debe adaptar el bloque personalizado estándar **[!UICONTROL Unsubscription link]**.
+* Se debe modificar la asignación de destino de las plantillas de envío estándar.
+* Los formularios V4 no son compatibles con una tabla de destinatarios externa: debe utilizar aplicaciones web.
