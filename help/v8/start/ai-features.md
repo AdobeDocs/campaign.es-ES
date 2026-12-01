@@ -74,7 +74,7 @@ Todo se ejecuta en su propia instancia, con su inicio de sesión de Adobe y sus 
 
 ## Aptitudes de compañero de trabajo para Campaign v8 {#cx-coworker-skills}
 
-En la versión 8 de Adobe Campaign, el colaborador ofrece habilidades para descubrir campañas, flujos de trabajo y envíos, crear y supervisar flujos de trabajo, crear y actualizar envíos, administrar recursos, obtener informes de rendimiento y explorar el modelo de datos. [Ver todas las aptitudes de compañero para la versión 8 de Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+En la versión 8 de Adobe Campaign, el colaborador ofrece habilidades para descubrir campañas, flujos de trabajo y envíos, crear y supervisar flujos de trabajo, crear y actualizar envíos, administrar recursos, obtener informes de rendimiento y explorar el modelo de datos. [Ver todas las aptitudes de compañero para la versión 8 de Campaign](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 
 ## Acceder a Compañero {#access-coworker}
@@ -84,10 +84,10 @@ Coworker está disponible para Adobe Campaign v8 desde la interfaz de usuario we
 * **Directamente en Campaign Web:** Haga clic en el icono **[!UICONTROL Ask Coworker]** en la barra superior de Campaign Web. El compañero se abre en un panel en el lado derecho de la interfaz, para que pueda hacer preguntas sin salir de la página en la que está trabajando.
 * **En la aplicación Coworker:** Abra Coworker desde la sección **[!UICONTROL Quick access]** de Adobe CX Enterprise o desde el menú de la aplicación. El compañero se abre como una experiencia de página completa, con su historial de conversaciones, artefactos y personalizaciones.
 
-Ambas opciones le proporcionan acceso a las mismas habilidades de Campaign v8. Consulte [Trabajar con IA en la web de Campaign](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"} para obtener instrucciones paso a paso, capturas de pantalla y una comparación de las dos opciones.
+Ambas opciones le proporcionan acceso a las mismas habilidades de Campaign v8. Consulte [Trabajar con IA en la web de Campaign](https://experienceleague.adobe.com/es/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"} para obtener instrucciones paso a paso, capturas de pantalla y una comparación de las dos opciones.
 
 ## Más información {#learn-more}
 
-* [Trabaje con IA en la web de Campaign](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}: cómo acceder a Coworker, las habilidades en detalle, indicaciones sugeridas, protecciones y preguntas frecuentes.
-* Casos de uso de [Coworker Chat: Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: todas las habilidades de Campaign v8, las herramientas subyacentes y ejemplos de mensajes.
-* [Empiece a usar el chat de compañeros](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}; aprenda a acceder al chat de compañeros y navegar por él, y averigüe dónde está disponible cada experiencia.
+* [Trabaje con IA en la web de Campaign](https://experienceleague.adobe.com/es/docs/campaign-web/v8/start/ai-features){target="_blank"}: cómo acceder a Coworker, las habilidades en detalle, indicaciones sugeridas, protecciones y preguntas frecuentes.
+* Casos de uso de [Coworker Chat: Campaign v8](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: todas las habilidades de Campaign v8, las herramientas subyacentes y ejemplos de mensajes.
+* [Empiece a usar el chat de compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide){target="_blank"}; aprenda a acceder al chat de compañeros y navegar por él, y averigüe dónde está disponible cada experiencia.
