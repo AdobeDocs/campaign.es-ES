@@ -5,10 +5,10 @@ user-guide-description: Documentación del producto para la versión 8 de Adobe 
 title: Documentación de Adobe Campaign v8
 description: Documentación de Campaign versión 8
 breadcrumb-title: Documentación de la versión 8 de Campaign
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: 54e9f5a298a33963c3eac9dc9488ba661f61f771
 workflow-type: tm+mt
-source-wordcount: '1210'
-ht-degree: 84%
+source-wordcount: '1213'
+ht-degree: 83%
 ---
 
 # Documentación de Adobe Campaign versión 8 (consola) {#campaign-v8}
@@ -31,6 +31,7 @@ ht-degree: 84%
 + Introducción {#new}
   + [Introducción a Adobe Campaign](start/get-started.md)
   + [Funcionalidades clave](start/whats-new.md)
+  + [Trabajo con IA](start/ai-features.md)
   + [Descubrimiento de la interfaz de usuario](start/campaign-ui.md)
   + [Conexión a Campaign](start/connect.md)
   + [Componentes y procesos](start/ac-components.md)
@@ -365,7 +366,7 @@ ht-degree: 84%
       + [Control de un flujo de trabajo](dev/api/controlling-a-workflow.md)
       + [Activación de una actividad de señal](dev/api/triggering-a-signal-activity.md)
 + Documentación de API {#api-documentation}
-  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/es/docs/campaign/campaign-api/home)
+  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Recursos adicionales {#resources}
   + [Notas técnicas de la campaña >](https://experienceleague.adobe.com/es/docs/campaign/technotes-ac/technotes-home)
   + [Documentación de la interfaz de usuario web de Campaign >](https://experienceleague.adobe.com/es/docs/campaign-web/v8/campaign-web-home)
