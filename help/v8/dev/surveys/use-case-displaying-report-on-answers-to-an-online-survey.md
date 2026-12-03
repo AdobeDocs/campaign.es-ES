@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '657'
-ht-degree: 66%
+source-wordcount: '649'
+ht-degree: 65%
 ---
 # Caso de uso: visualización del informe con las respuestas a una encuesta en línea{#use-case-displaying-report-on-answers-to-an-online-survey}
 
@@ -67,11 +67,11 @@ Para recopilar las respuestas a la encuesta, realice los pasos siguientes:
 1. Edite la actividad y seleccione la encuesta cuyas respuestas desee analizar.
 1. Habilite la opción **[!UICONTROL Select all the answer data]** para recopilar toda la información.
 
-   ![Actividad de respuestas de encuesta en el flujo de trabajo de Encuesta en línea con una encuesta seleccionada y Seleccionar todos los datos de respuesta habilitados.](assets/reporting_usecase_1_01.png)
+   ![Actividad de respuestas de encuesta en el flujo de trabajo de Encuesta en línea con una encuesta seleccionada y todos los datos de respuestas de Select habilitados.](assets/reporting_usecase_1_01.png)
 
-1. Seleccione las columnas que desea extraer (en este caso, seleccione todos los campos archivados). Son los campos que contienen las respuestas.
+1. Select muestra las columnas que desea extraer (en este caso, seleccione todos los campos archivados). Son los campos que contienen las respuestas.
 
-   ![Seleccione el cuadro de diálogo de columnas adicionales para elegir los campos archivados que se agregarán a las columnas de salida.](assets/reporting_usecase_1_02.png)
+   ![Cuadro de diálogo de columnas adicionales de Select para elegir los campos archivados que se agregarán a las columnas de salida.](assets/reporting_usecase_1_02.png)
 
 1. Una vez configurado el cuadro de recopilación de respuestas, añada una actividad de tipo **[!UICONTROL List update]** para guardar los datos.
 
@@ -93,7 +93,7 @@ Para recopilar las respuestas a la encuesta, realice los pasos siguientes:
 
 ## Paso 2: Creación del cubo, sus medidas y sus indicadores {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-Después, puede crear el cubo y configurar sus medidas: se utilizan para crear los indicadores que se van a mostrar en el informe. Para obtener más información sobre la creación y configuración de los cubos, consulte [Acerca de cubos](https://experienceleague.adobe.com/es/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}.
+Después, puede crear el cubo y configurar sus medidas: se utilizan para crear los indicadores que se van a mostrar en el informe. Para obtener más información sobre la creación y configuración de los cubos, consulte [Introducción a los cubos](../../reporting/gs-cubes.md).
 
 En este ejemplo, el cubo se basa en los datos de la lista suministrados por el flujo de trabajo creado anteriormente.
 

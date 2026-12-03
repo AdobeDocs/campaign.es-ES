@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 80%
+source-wordcount: '1322'
+ht-degree: 71%
 ---
 # Informes integrados de Adobe Campaign {#ootb-reports}
 
@@ -48,7 +48,7 @@ Puede acceder a los informes integrados desde la página de inicio de Campaign, 
 
 Hay disponible una lista de informes clave en la página principal que le permite acceder rápidamente a los datos de envío. La lista se puede modificar para adaptarla a las necesidades. También puede aprender a añadir sus propios informes a la pestaña **[!UICONTROL Reports]**.
 
-Para obtener más información sobre estas configuraciones personalizadas, consulte esta [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=es){target="_blank"}.
+Para obtener más información sobre estas configuraciones personalizadas, consulte [Configurar el acceso al informe](configuring-access-to-the-report.md). Otras posibles acciones en un informe que se está editando se detallan en [Acciones en informes](actions-on-reports.md).
 
 
 ## Acceso a informes integrados {#access-ootb-reports}
@@ -77,6 +77,13 @@ El principio es el mismo para listas, servicios, ofertas, etc., como se muestra 
 
 ![Panel de lista con el vínculo Informes resaltado para tener acceso a los informes de lista.](assets/reporting-on-offer.png)
 
+
+## Actualización de datos y tasas de envío de correo electrónico {#data-freshness}
+
+Los informes de envío se basan en los registros de envío y en los contadores, que no se actualizan al mismo tiempo:
+
+* Los registros de envío se copian cada hora de la instancia intermediaria a la instancia de marketing y los contadores se actualizan cada 10 minutos. Por lo tanto, los datos mostrados en un informe se pueden retrasar ligeramente, según su origen.
+* Cuando el [Servicio de comentarios de correo electrónico (EFS)](../send/send.md#email-feedback-service) administra los comentarios de correo electrónico, la tarifa **[!UICONTROL Success]** de un envío de correo electrónico comienza en 0% y se puede ocultar al principio. Aumenta a medida que el proveedor de servicios de correo electrónico informa del estado de los mensajes. Un rebote duro no cambia la tasa inmediatamente (el registro es **failed**), un rebote temporal tampoco lo cambia y un reintento correcto lo aumenta (el registro es **enviado**).
 
 ## Informes sobre entregas {#reports-on-deliveries}
 

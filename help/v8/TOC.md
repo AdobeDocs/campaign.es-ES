@@ -5,10 +5,10 @@ user-guide-description: Documentación del producto para la versión 8 de Adobe 
 title: Documentación de Adobe Campaign v8
 description: Documentación de Campaign versión 8
 breadcrumb-title: Documentación de la versión 8 de Campaign
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 83%
+source-wordcount: '1279'
+ht-degree: 84%
 ---
 
 # Documentación de Adobe Campaign versión 8 (consola) {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 83%
   + [Pista de auditoría](reporting/audit-trail.md)
   + Trabajo con informes{#reports}
     + [Introducción a los informes](reporting/gs-reporting.md)
+    + [Prácticas recomendadas para la creación de informes](reporting/best-practices.md)
     + Crear cubos{#cubes}
       + [Introducción a los cubos](reporting/gs-cubes.md)
       + [Crear un cubo](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 83%
       + [Informes de envío](reporting/delivery-reports.md)
       + [Cálculo de métricas integradas](reporting/metrics-calculation.md)
     + [Informes personalizados](reporting/custom-reports.md)
+    + Análisis de poblaciones {#analyzing-populations}
+      + [Qué es el análisis descriptivo](reporting/about-descriptive-analysis.md)
+      + [Creación de su primer informe de análisis descriptivo](reporting/using-the-descriptive-analysis-wizard.md)
+      + [Administración y configuración del informe de análisis](reporting/processing-a-report.md)
+      + [Casos de uso de creación de informes de análisis](reporting/use-cases.md)
+    + Creación de informes nuevos {#creating-new-reports}
+      + [Creación de un informe nuevo](reporting/creating-a-new-report.md)
+      + [Recopilación de datos para analizar](reporting/collecting-data-to-analyze.md)
+      + [Uso del contexto](reporting/using-the-context.md)
+      + [Creación de una tabla](reporting/creating-a-table.md)
+      + [Creación de un gráfico](reporting/creating-a-chart.md)
+      + [Diseño de elementos](reporting/element-layout.md)
+      + [Definición de contenido condicional](reporting/defining-a-conditional-content.md)
+      + [Funciones avanzadas](reporting/advanced-functionalities.md)
+      + [Propiedades del informe](reporting/properties-of-the-report.md)
+      + [Configuración del acceso al informe](reporting/configuring-access-to-the-report.md)
+      + [Acciones sobre los informes](reporting/actions-on-reports.md)
 + Integraciones {#connect}
   + [Conectar Campaign con otras soluciones](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}
@@ -366,7 +384,7 @@ ht-degree: 83%
       + [Control de un flujo de trabajo](dev/api/controlling-a-workflow.md)
       + [Activación de una actividad de señal](dev/api/triggering-a-signal-activity.md)
 + Documentación de API {#api-documentation}
-  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/es/docs/campaign/campaign-api/home)
+  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Recursos adicionales {#resources}
   + [Notas técnicas de la campaña >](https://experienceleague.adobe.com/es/docs/campaign/technotes-ac/technotes-home)
   + [Documentación de la interfaz de usuario web de Campaign >](https://experienceleague.adobe.com/es/docs/campaign-web/v8/campaign-web-home)

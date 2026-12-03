@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '884'
 ht-degree: 58%
 ---
 # Uso de datos de flujo de trabajo{#how-to-use-workflow-data}
@@ -62,7 +62,7 @@ Para ello, seleccione el menú correspondiente:
 
   Utilice este menú para acceder al asistente de análisis descriptivo que permite generar estadísticas e informes sobre los datos de transición.
 
-  Aprenda a utilizar el asistente de análisis descriptivo en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=es){target="_blank"}.
+  Aprenda a utilizar el asistente de análisis descriptivo en [esta sección](../../v8/reporting/about-descriptive-analysis.md).
 
 Los datos del público objetivo se depuran mientras se ejecuta el flujo de trabajo. Solo se puede acceder a la última tabla de trabajo. Puede configurar el flujo de trabajo para que todas las tablas de trabajo permanezcan accesibles: marque la opción **[!UICONTROL Keep the result of interim populations between two executions]** en las propiedades del flujo de trabajo.
 
