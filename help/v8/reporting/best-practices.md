@@ -126,7 +126,7 @@ Además, Adobe Campaign recomienda las siguientes mejoras:
 
   Para buscar un campo indexado rápidamente, observe el nombre de la columna en la interfaz de Adobe Campaign: la flecha de clasificación aparece subrayada en rojo si el campo está indexado.
 
-  Para obtener más información sobre índices, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Para obtener más información sobre índices, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Asegúrese de que el informe sea escalable: el volumen de datos puede aumentar significativamente con el tiempo.
 

@@ -69,7 +69,7 @@ Las opciones posibles son:
 
 * **[!UICONTROL Anonymous access]**: esta opción habilita el acceso al informe sin restricciones. Sin embargo, no es posible realizar ninguna manipulación.
 
-  Los derechos del operador técnico “webapp” se utilizan para mostrar los elementos del informe. Obtenga más información [en esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
+  Los derechos del operador técnico “webapp” se utilizan para mostrar los elementos del informe. Obtenga más información [en esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
 
 * **[!UICONTROL Access control]**: esta opción permite a los operadores de Adobe Campaign acceder una vez que han iniciado sesión.
 * **[!UICONTROL Specific account]**: esta opción permite ejecutar el informe con los derechos del operador seleccionado en el campo **[!UICONTROL Operator]**.

@@ -129,7 +129,7 @@ Las respuestas a una encuesta se pueden exportar a un archivo externo para su pr
 
    >[!NOTE]
    >
-   >Las exportaciones de datos y las fases de su configuración se detallan en [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
+   >Las exportaciones de datos y las fases de su configuración se detallan en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
 
 ## Uso de los datos recopilados {#using-the-collected-data}
 
