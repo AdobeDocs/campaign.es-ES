@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 45%
+source-wordcount: '183'
+ht-degree: 69%
 ---
 # Pasos clave para crear un informe personalizado{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ Para generar estadísticas sobre los datos de la base de datos de Campaign, pued
 
 >[!NOTE]
 >
->Los informes personalizados están restringidos a usuarios avanzados. Los pasos detallados de creación y configuración se describen en la documentación de Adobe Campaign Classic v7.
+>Los informes personalizados están restringidos a usuarios avanzados. En las páginas que se enumeran a continuación se describen los pasos detallados de creación y configuración.
 
 Para crear, publicar y enviar un informe de análisis sobre los datos, siga los siguientes pasos:
 
-1. Creación de un nuevo informe: consulte [Creación de un nuevo informe](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=es){target="_blank"}.
-1. Recopile los datos para analizar: consulte [Recopilar datos para analizar](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=es){target="_blank"} y [Usar el contexto](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=es){target="_blank"}.
-1. Defina el contenido del informe con las actividades y sus contenedores: consulte [Creación de una tabla](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=es){target="_blank"}, [Creación de un gráfico](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=es){target="_blank"} y [Diseño de elementos](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=es){target="_blank"}.
-1. Configure las opciones de visualización: tipo de visualización, informes compartidos: consulte [Definir contenido condicional](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=es){target="_blank"} y [Configurar el acceso al informe](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=es){target="_blank"}.
-1. Publique el informe (asistente de publicación): consulte [Publicación del informe](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=es#publishing-the-report){target="_blank"}.
-1. Convierta el informe: exportación, historial, visualización en un explorador, consulte [Acciones sobre informes](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=es){target="_blank"}.
+1. Creación de un nuevo informe: consulte [Creación de un nuevo informe](creating-a-new-report.md).
+1. Recopile los datos para analizar: consulte [Recopilar datos para analizar](collecting-data-to-analyze.md) y [Usar el contexto](using-the-context.md).
+1. Defina el contenido del informe con las actividades y sus contenedores: consulte [Creación de una tabla](creating-a-table.md), [Creación de un gráfico](creating-a-chart.md) y [Diseño de elementos](element-layout.md).
+1. Configure las opciones de visualización: tipo de visualización, informes compartidos: consulte [Contexto de visualización de informes](configuring-access-to-the-report.md#report-display-context), [Definición de contenido condicional](defining-a-conditional-content.md) y [Configuración del acceso al informe](configuring-access-to-the-report.md).
+1. Publique el informe (asistente de publicación): consulte [Publicación del informe](configuring-access-to-the-report.md#publishing-the-report).
+1. Convierta el informe: exportación, historial, visualización en un explorador, consulte [Acciones sobre informes](actions-on-reports.md).

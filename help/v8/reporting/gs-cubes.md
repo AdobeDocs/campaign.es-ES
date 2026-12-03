@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 76%
+source-wordcount: '565'
+ht-degree: 72%
 ---
 # Introducción a los informes de análisis de Campaign {#gs-cube}
 
@@ -40,6 +40,11 @@ Utilice las funciones de análisis de marketing para analizar y medir datos, cal
 Puede ampliar las capacidades de análisis y exploración de base de datos al mismo tiempo que facilita a los usuarios finales la configuración de informes y tablas: estos últimos solo necesitan seleccionar un cubo existente (completamente configurado) al crear su informe o tabla para procesar cálculos, medidas y estadísticas.
 
 Los cubos se utilizan para generar ciertos informes integrados, entre ellos [informes de envío](delivery-reports.md) (seguimiento de envío, clics, aperturas, etc.).
+
+>[!NOTE]
+>
+>Según la topología de datos (FDA o FDAC), un cubo se puede almacenar en Snowflake, lo que puede mejorar el rendimiento de las consultas analíticas. Un solo cubo no puede combinar datos de la base de datos local y de Snowflake.
+
 
 Una vez que se han creado y configurado, los cubos se utilizan en las casillas de consulta de los informes y en las aplicaciones web. Se pueden utilizar y manipular dentro de las tablas dinámicas.
 
