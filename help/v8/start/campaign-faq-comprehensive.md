@@ -52,7 +52,7 @@ Adobe Campaign v8 es una potente plataforma de automatización de marketing entr
 
 **Funciones clave:** administración de campañas multicanal, segmentación y direccionamiento de audiencias, automatización de flujos de trabajo, personalización a escala, mensajería en tiempo real y por lotes, informes y análisis, integración con [!DNL Adobe CX Enterprise].
 
-**Lo que hace que la versión 8 sea única:** arquitectura nativa de la nube (solo Cloud Services administrados), rendimiento a escala empresarial con tecnología de base de datos de Snowflake, actualizaciones automáticas, seguridad mejorada e integración bidireccional con Adobe Experience Platform.
+**Lo que hace que la versión 8 sea única:** arquitectura nativa de la nube (solo Managed Cloud Services), rendimiento a escala empresarial con tecnología de base de datos Snowflake, actualizaciones automáticas, seguridad mejorada e integración bidireccional con Adobe Experience Platform.
 
 **Ideal para:** equipos de marketing empresarial que administran campañas complejas y de gran volumen en varios canales y puntos de contacto de clientes.
 
@@ -91,7 +91,7 @@ Obtenga información sobre cómo conectarse a [!DNL CX Enterprise] y obtener acc
 
 ¡Sí! Gracias a la integración con el IMS (Adobe Identity Management System), los usuarios se conectan a la consola de Adobe Campaign con su Adobe ID. La integración proporciona las siguientes ventajas:
 
-* Se puede usar el mismo ID para todas las soluciones de [!DNL CX Enterprise].
+* Se puede utilizar la misma ID para todas las soluciones de [!DNL CX Enterprise].
 * Cada conexión se memoriza cuando se utiliza Adobe Campaign con diferentes integraciones.
 * Política de gestión segura de contraseñas.
 * Uso de cuentas de ID federadas (proveedor de ID externo).
@@ -154,7 +154,7 @@ La creación del primer correo electrónico en Campaign v8 es sencilla. Empiece 
 **5 pasos clave:**
 
 1. **Crear envío** - Comience desde una plantilla de correo electrónico o cree desde cero
-2. **Definir audiencia**: seleccione destinatarios mediante consultas, listas o flujos de trabajo
+2. **Definir audiencia**: destinatarios de Select que usan consultas, listas o flujos de trabajo
 3. **Diseñar contenido**: use el diseñador de correo electrónico para crear su mensaje con campos de personalización
 4. **Enviar pruebas de prueba**: valide el procesamiento y el contenido entre dispositivos y clientes de correo electrónico
 5. **Analizar y enviar**: ejecuta el análisis de envío para comprobar si hay errores y, a continuación, envía el correo electrónico
@@ -187,7 +187,7 @@ Sí. La versión 8 de Campaign se integra perfectamente con las soluciones de [!
 
 **Integraciones clave:** Adobe Experience Platform (perfiles unificados, datos en tiempo real), Adobe Analytics (medición de rendimiento), Adobe Target (personalización), Adobe Experience Manager (administración de contenido), Adobe Audience Manager (segmentos de audiencia).
 
-**Configuración:** Requiere autenticación IMS de Adobe, configurada automáticamente para Managed Cloud Services de Campaign v8.
+**Configuración:** Requiere autenticación IMS de Adobe, configurada automáticamente para la versión 8 de Managed Cloud Services de Campaign.
 
 **Temas relacionados:**
 
@@ -231,7 +231,7 @@ Obtenga más información en la sección [Campaign v8 frente a versiones anterio
 
 ## Actualizaciones {#upgrades}
 
-Obtenga información sobre cómo comprobar la versión de Campaign, comprender el proceso de actualización y mantenerse informado sobre las nuevas versiones. Managed Cloud Services de Campaign v8 gestiona las actualizaciones automáticamente con una interrupción mínima.
+Obtenga información sobre cómo comprobar la versión de Campaign, comprender el proceso de actualización y mantenerse informado sobre las nuevas versiones. La versión 8 de Managed Cloud Services de Campaign gestiona las actualizaciones automáticamente con una interrupción mínima.
 
 +++ ¿Cuál es mi versión de Campaign?
 
@@ -245,7 +245,7 @@ Adobe Campaign se actualiza periódicamente. Cada año se publican versiones men
 
 Esta frecuencia regular de actualizaciones tiene como objetivo ofrecerle lo más novedoso y lo mejor, mantener el entorno seguro y mejorar su experiencia con nuestro producto. Esta es la razón por la que creemos que es esencial que ejecute la versión más reciente de Adobe Campaign.
 
-**Nota:** Como usuario de Cloud Services administrados, Adobe actualiza su instancia con nuevas versiones.
+**Nota:** Como usuario de Managed Cloud Services, Adobe actualiza su instancia con nuevas versiones.
 
 Más información sobre [versiones y actualizaciones de Campaign](upgrades.md).
 
@@ -260,7 +260,7 @@ Manténgase informado sobre las nuevas versiones de Campaign a través de estos 
 * **Actualizaciones prioritarias de productos de Adobe** - [Suscribirse](https://www.adobe.com/es/subscription/priority-product-update.html){target="_blank"} para recibir notificaciones por correo electrónico
 * **Comunidad de Campaign** - Únase a [discusiones](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=es){target="_blank"} para recibir actualizaciones tempranas
 
-Como usuario de Cloud Services administrados, Adobe gestiona las actualizaciones y coordina el tiempo con usted.
+Como usuario de Managed Cloud Services, Adobe gestiona las actualizaciones y coordina el tiempo con usted.
 
 **Temas relacionados:**
 
@@ -279,7 +279,7 @@ La actualización a la versión más reciente de Campaign es fundamental para la
 * **Rendimiento mejorado**: optimizaciones de la base de datos y del flujo de trabajo, mejor escalabilidad y operaciones más confiables
 * **Nuevas funciones**: últimas funciones, integraciones mejoradas de [!DNL CX Enterprise] y mejoras modernas en la interfaz de usuario
 
-Adobe recomienda encarecidamente ejecutar la versión más reciente. Como cliente de Cloud Services administrados, las actualizaciones las realiza Adobe con una interrupción mínima.
+Adobe recomienda encarecidamente ejecutar la versión más reciente. Como cliente de Managed Cloud Services, las actualizaciones las realiza Adobe con una interrupción mínima.
 
 **Temas relacionados:**
 
@@ -289,7 +289,7 @@ Adobe recomienda encarecidamente ejecutar la versión más reciente. Como client
 
 +++ ¿Cuál es el proceso y la cronología de una actualización?
 
-Como cliente de Cloud Services administrados, Adobe administra todo el proceso de actualización con un impacto mínimo en sus operaciones.
+Como cliente de Managed Cloud Services, Adobe gestiona todo el proceso de actualización con un impacto mínimo en sus operaciones.
 
 **Proceso:**
 
@@ -325,7 +325,7 @@ Comprenda las diferencias clave entre Campaign v8 y las versiones anteriores (Cl
 
 La versión 8 de Campaign se basa en una arquitectura nativa de la nube moderna con mejoras significativas:
 
-* **Solo servicios administrados en la nube** - Totalmente hospedado por Adobe (sin opciones locales/híbridas)
+* **Solo Managed Cloud Services** - Totalmente alojado por Adobe (sin opciones locales/híbridas)
 * **Rendimiento superior**: hasta 20 millones de operaciones/hora con arquitectura de acceso de datos federado completo (FDAC)
 * **Nueva IU web de Campaign**: interfaz moderna e intuitiva junto con la consola clásica
 * **Actualizaciones automáticas**: siempre en la versión más reciente sin tiempo de inactividad
@@ -369,7 +369,7 @@ La versión 8 de Campaign es la plataforma de Adobe, ideal para organizaciones q
 
 No. La versión 8 de Campaign está disponible exclusivamente como **Cloud Service administrado**, totalmente alojado por Adobe.
 
-**Ventajas clave de Managed Cloud Services:**
+**Ventajas principales de Managed Cloud Services:**
 
 * Rendimiento y capacidad de ampliación superiores
 * Actualizaciones automáticas: siempre en la versión más reciente
@@ -414,7 +414,7 @@ La versión 8 de Campaign incorpora la mayoría de las funciones de la versión 
 
 **No disponible en la versión 8:**
 
-* Implementaciones on-premise/híbridas (solo Cloud Services administrados)
+* Implementaciones on-premise/híbridas (solo Managed Cloud Services)
 * Acceso directo a la base de datos (API de uso)
 * Gestión manual de la infraestructura (gestionada por Adobe)
 
@@ -967,7 +967,7 @@ Use flujos de trabajo con la actividad **Planificador** para automatizar campañ
 **Patrón de configuración:**
 
 1. **Programador** - Definir frecuencia (por ejemplo, &quot;Todos los lunes a las 9 a. m.&quot;)
-2. **Consulta** - Seleccionar audiencia de destino con criterios dinámicos
+2. **Consulta**: audiencia de destinatario de Select con criterios dinámicos
 3. **Enriquecimiento** (opcional): agregar datos de personalización
 4. **Envío**: configura tu mensaje (correo electrónico, SMS, push)
 5. **Fin**: el flujo de trabajo se completa y espera a la siguiente ejecución programada
@@ -1199,7 +1199,7 @@ El Panel de control de Campaign de Campaign es una interfaz administrativa basad
 
 * **Solo usuarios administradores** - El Panel de control de Campaign está restringido a usuarios con derechos de administrador
 * **Autenticación IMS de Adobe** - Acceso a través de [!DNL CX Enterprise] con su Adobe ID
-* **Cloud Services administrados de Campaign v8**: solo disponible para instancias hospedadas
+* **Campaign v8 Managed Cloud Services**: solo disponible para instancias hospedadas
 
 **Recursos adicionales:**
 
@@ -1336,7 +1336,7 @@ Borrar la caché de la consola del cliente resuelve muchos problemas comunes de 
 
 1. Abra la consola del cliente de Campaign
 2. Ir al menú **[!UICONTROL File]**
-3. Seleccionar **[!UICONTROL Clear the local cache...]**
+3. Select **[!UICONTROL Clear the local cache...]**
 4. Confirme la acción cuando se le solicite
 5. Reinicie la consola del cliente
 
@@ -1455,7 +1455,7 @@ Utilice la herramienta de análisis descriptivo de Campaign para generar rápida
 * Estadísticas de envío y patrones de participación
 * Valores de campos personalizados y métricas de calidad de datos
 
-**Cómo crear:** Seleccione cualquier resultado de lista o consulta → Haga clic con el botón secundario en el → **[!UICONTROL Actions > Analyze]** → Elija el tipo de análisis (cualitativo o cuantitativo) → Configure las opciones de visualización → Generar informe.
+**Cómo crear:** Select cualquier resultado de consulta o lista → Haga clic con el botón secundario en el → **[!UICONTROL Actions > Analyze]** → Elija el tipo de análisis (cualitativo o cuantitativo) → Configure las opciones de visualización → Generate report.
 
 **Uso compartido:** Exporte informes a Excel/PDF o guárdelos en la carpeta **[!UICONTROL Reports]** para que el equipo tenga acceso a ellos con los permisos adecuados.
 
@@ -1552,7 +1552,7 @@ Sí, Campaign admite varios formatos de exportación tanto para la consola del c
 **Cómo exportar:**
 
 * **Consola de cliente:** Abrir informe → Haga clic en el botón **[!UICONTROL Export]** → Elegir formato → Guardar archivo
-* **Interfaz de usuario web:** Abrir panel → Haga clic en el icono de exportación → Seleccionar formato → Descargar
+* **Interfaz de usuario web:** Abrir panel → Haga clic en el icono de exportación → formato Select → Descargar
 * **Exportaciones automatizadas:** Programar exportaciones regulares mediante flujos de trabajo con actividades de exportación
 
 **Prácticas recomendadas:**

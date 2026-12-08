@@ -64,7 +64,7 @@ Durante la deduplicación, los flujos entrantes se procesan por separado. Si por
 Esta cuestión debe solucionarse de la siguiente manera:
 
 * Cree una actividad **Union** para unificar cada flujo entrante.
-* Cree una actividad **Deduplication** después de la actividad **Union**.
+* Cree una actividad **Deduplicación** después de la actividad **Union**.
 
 ![Dos consultas unidas por una unión, seguidas de una actividad de anulación de duplicación y una actualización de lista](assets/dedup-best-practice.png)
 
@@ -88,7 +88,7 @@ Para configurar una anulación de duplicación, introduzca su etiqueta, el méto
 
 1. En el siguiente paso, la opción **[!UICONTROL Other]** le permite seleccionar el criterio o los criterios que se van a utilizar en caso de valores idénticos.
 
-   ![Paso Identificación de duplicados con la ventana Seleccionar una expresión y el campo Fecha de nacimiento seleccionado](assets/s_user_segmentation_dedup_param3.png)
+   ![Paso Identificación de duplicados con la ventana de expresión Select y el campo Fecha de nacimiento seleccionado](assets/s_user_segmentation_dedup_param3.png)
 
 1. En la lista desplegable, seleccione el método de deduplicación que desea utilizar e introduzca el número de duplicados que desea conservar.
 

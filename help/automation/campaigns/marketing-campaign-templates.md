@@ -52,7 +52,7 @@ También puede **duplicar** la plantilla integrada para reutilizar y adaptar su 
 1. Introduzca la etiqueta de la nueva plantilla de campaña.
 1. Haga clic en **Save** y vuelva a abrir la plantilla.
 1. En la ficha **Editar**, defina las propiedades de la plantilla.
-1. Seleccione el vínculo **Advanced campaign parameters...** para agregar un flujo de trabajo a la plantilla de campaña.
+1. Vínculo **Parámetros de campaña avanzados...** de Select para agregar un flujo de trabajo a la plantilla de campaña.
 
    ![Nueva pestaña Editar plantilla de campaña con el vínculo Advanced campaign parameters resaltado.](assets/campaign-template-parameters.png)
 
@@ -159,7 +159,7 @@ Además, los accesos directos a las ventanas de configuración se añaden al pan
 
 * **Aprobaciones**
 
-  Si activa **[!UICONTROL Approvals]**, puede seleccionar los procesos de aprobación y los operadores asignados al proceso de aprobación. Obtenga más información sobre aprobaciones en [Seleccionar revisores](marketing-campaign-approval.md#select-reviewers).
+  Si activa **[!UICONTROL Approvals]**, puede seleccionar los procesos de aprobación y los operadores asignados al proceso de aprobación. Obtenga más información sobre aprobaciones en [revisores de Select](marketing-campaign-approval.md#select-reviewers).
 
   ![Pestaña Aprobaciones de configuración avanzada con aprobaciones de contenido, destino, presupuesto y extracción habilitadas y revisores asignados.](assets/template-activate-6.png)
 

@@ -96,7 +96,7 @@ Estos tipos de errores se administran de la siguiente manera:
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, la configuración del buzón de rechazos la realiza Adobe.
+>Como usuario de Managed Cloud Services, la configuración del buzón de rechazos la realiza Adobe.
 
 ## Calificación del correo rechazado {#bounce-mail-qualification}
 
