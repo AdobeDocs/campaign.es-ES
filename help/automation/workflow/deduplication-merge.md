@@ -82,7 +82,7 @@ Para configurar estas reglas, siga estos pasos:
 
 1. Especifique el identificador y la etiqueta del grupo de campos que se van a combinar.
 
-   ![Paso de identificador y etiqueta del asistente Seleccionar datos para combinar, con el nombre del identificador y el nombre de la etiqueta especificados.](assets/uc_merge_identifier.png)
+   ![Paso de identificador y etiqueta de los datos de Select que se van a combinar con el nombre del identificador y el nombre de la etiqueta especificados.](assets/uc_merge_identifier.png)
 
 1. Indique las condiciones para seleccionar los registros que deben tenerse en cuenta.
 
