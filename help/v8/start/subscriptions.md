@@ -25,22 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 24%
+source-wordcount: '518'
+ht-degree: 25%
 ---
 # Administración de suscripciones y bajas {#optin-optout}
 
 Utilice Adobe Campaign para crear y supervisar sus servicios informativos, como los boletines informativos, y para gestionar las suscripciones o bajas de suscripción a estos servicios. Se pueden definir varios servicios en paralelo, como, por ejemplo: boletines de prueba para determinadas categorías de productos, temas o áreas de un sitio web, suscripciones a diversos tipos de mensajes de alerta y notificaciones en tiempo real.
 
-Aprenda a crear un servicio informativo, enviar boletines informativos y administrar la inclusión y la exclusión en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=es){target="_blank"}
+Aprenda a crear un servicio informativo, enviar boletines informativos y administrar la inclusión y la exclusión en [esta sección](../delivery/managing-subscriptions.md)
 
 Para suscribir (opt-in) un perfil a un servicio, las opciones disponibles son:
 
 * Agregue manualmente el servicio al perfil de destinatario: para ello, desde la pestaña **[!UICONTROL Subscriptions]** de su perfil, haga clic en **[!UICONTROL Add]** y seleccione el servicio informativo que corresponda.
 
-  ![Pestaña Suscripciones de un perfil de destinatario con el cuadro de diálogo Seleccionar los servicios abierto desde Agregar](assets/subscribe-to-a-service.png)
+  ![Pestaña Suscripciones de un perfil de destinatario con el cuadro de diálogo Select the services abierto desde Add](assets/subscribe-to-a-service.png)
 
   Obtenga más información en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=es#deliveries-tab){target="_blank"}
 
@@ -48,7 +48,7 @@ Para suscribir (opt-in) un perfil a un servicio, las opciones disponibles son:
 
   ![Haga clic con el botón derecho en el menú de los destinatarios seleccionados con Acciones > Suscribir selección a un servicio](assets/subscribe-selection.png)
 
-  Seleccione el servicio correspondiente e inicie la operación.
+  Select el servicio en cuestión e inicie la operación.
 
   ![Asistente para suscripción de servicio, paso de elección de servicio, con la opción Enviar un mensaje de confirmación](assets/subscribe-confirm.png)
 
@@ -89,7 +89,7 @@ Para cancelar la suscripción (exclusión) de un perfil de un servicio, las opci
 * Especifique un límite de duración para el servicio informativo: la suscripción de los destinatarios se cancela automáticamente cuando el periodo de validez haya caducado. Este periodo se especifica en la pestaña Edit de las propiedades del servicio. Se muestra en días.
 * Configure un flujo de trabajo para darse de baja de una población.
 
-Obtenga más información en la [documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=es#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+Obtenga más información en [esta sección](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Obtenga más información en la [documentación de Campaign Classic v7](https://
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=es#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

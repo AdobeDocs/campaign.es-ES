@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 81%
+source-wordcount: '414'
+ht-degree: 82%
 ---
 # Creación de una nueva aplicación web{#creating-a-new-web-application}
 
@@ -65,7 +65,7 @@ Esta plantilla determina el tipo de aplicación web. Puede crear:
 
 1. Encuestas
 
-   Adobe Campaign le permite, a través de la opción **Gestor de encuestas**, diseñar y administrar encuestas en línea y procesar sus resultados: creación dinámica de campos, administración de puntuación, exportación de respuestas e informes dedicados. Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/surveys/about-surveys){target="_blank"} (documentación de Campaign v8).
+   Adobe Campaign le permite, a través de la opción **Gestor de encuestas**, diseñar y administrar encuestas en línea y procesar sus resultados: creación dinámica de campos, administración de puntuación, exportación de respuestas e informes dedicados. Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/surveys/about-surveys){target="_blank"} (documentación de la versión 8 de Campaign).
 
    >[!CAUTION]
    >
@@ -73,7 +73,7 @@ Esta plantilla determina el tipo de aplicación web. Puede crear:
 
 1. Aplicaciones de Facebook
 
-   Gracias a la opción **Marketing social**, Adobe Campaign permite publicar contenido personalizado en una aplicación de Facebook. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/integrating-with-social-media/about-social-marketing){target="_blank"}.
+   Gracias a la opción **Marketing social**, Adobe Campaign permite publicar contenido personalizado en una aplicación de Facebook. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}.
 
    >[!CAUTION]
    >

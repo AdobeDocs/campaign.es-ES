@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1068'
+source-wordcount: '1052'
 ht-degree: 3%
 ---
 # Editar formularios{#editing-forms}
@@ -76,7 +76,7 @@ Puede crear diferentes tipos de formularios de entrada. El tipo de formulario de
 
 * Administración de contenido
 
-  Utilice este tipo de formulario para la administración de contenido. Ver este [caso de uso](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilice este tipo de formulario para la administración de contenido. Ver este [caso de uso](../delivery/use-case-creating-content-management.md).
 
   ![](assets/d_ncs_content_form13.png)
 
@@ -183,7 +183,7 @@ Para crear un formulario, siga estos pasos:
 
       ![](assets/input-form-create-4.png)
 
-   1. Seleccione el campo y haga clic en **[!UICONTROL OK]**.
+   1. Select el campo y haga clic en **[!UICONTROL OK]**.
 
       ![](assets/input-form-create-5.png)
 
@@ -248,7 +248,7 @@ Para modificar un formulario de fábrica, siga estos pasos:
 1. Modifique el formulario de entrada de fábrica:
 
    1. En el menú, elija **[!UICONTROL Administration]** > **[!UICONTROL Configuration]** > **[!UICONTROL Input forms]**.
-   1. Seleccione un formulario de entrada y modifíquelo.
+   1. Select puede crear un formulario de entrada y modificarlo.
 
    Puede ampliar los esquemas de datos de fábrica, pero no puede ampliar los formularios de entrada de fábrica. Se recomienda modificar los formularios de entrada de fábrica directamente sin volver a crearlos. Durante las actualizaciones de software, las modificaciones realizadas en los formularios de entrada de fábrica se combinan con las actualizaciones. Si la combinación automática falla, puede resolver los conflictos.
 
