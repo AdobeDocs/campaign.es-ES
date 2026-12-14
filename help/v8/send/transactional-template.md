@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1491'
+source-wordcount: '1489'
 ht-degree: 42%
 ---
 # Crear y publicar una plantilla para la mensajería transaccional{#template-transactional-messages}
@@ -113,7 +113,7 @@ Una dirección semilla permite mostrar una previsualización del mensaje, enviar
 
    ![Cuadro de diálogo Dirección semilla con los campos Etiqueta, Correo electrónico e Identificador externo](assets/messagecenter_create_seed_2.png)
 
-1. Insertar datos de prueba. [Obtenga más información sobre los datos de personalización en la documentación de Campaign Classic v7](https://experienceleague.adobe.com/es/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. Insertar datos de prueba. [Obtenga más información sobre los datos de personalización en la documentación de Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Cuadro de diálogo Dirección semilla con datos de prueba en la sección Contenido, escrito como XML para el contexto de evento](assets/messagecenter_create_custo_3.png)
 
@@ -214,7 +214,7 @@ Publication lets you automatically create two message templates on the execution
 >Siempre que realice cambios en una plantilla, asegúrese de publicarla de nuevo para que estos cambios sean efectivos durante el envío del mensaje transaccional.
 
 1. Vaya a la carpeta **[!UICONTROL Message Center > Transactional message templates]** del árbol.
-1. Seleccione la plantilla que desea publicar<!--on your execution instances-->.
+1. Select la plantilla que desea publicar<!--on your execution instances-->.
 1. Haga clic **[!UICONTROL Publish]**.
 
    ![Publicación del cuadro de diálogo de la plantilla con el proceso completado y el registro de la publicación, después de hacer clic en Publicar](assets/messagecenter_publish_template.png)
@@ -246,7 +246,7 @@ Una vez publicada una plantilla de mensaje <!--on the execution instances-->, se
 Para cancelar la publicación de una plantilla de mensaje transaccional, siga los pasos a continuación.
 
 1. Examine la carpeta **[!UICONTROL Message Center > Transactional message templates]**.
-1. Seleccione la plantilla para cancelar la publicación.
+1. Select la plantilla para cancelar la publicación.
 1. Haga clic **[!UICONTROL Unpublish]**.
 1. Haga clic **[!UICONTROL Start]**.
 

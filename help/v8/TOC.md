@@ -5,10 +5,10 @@ user-guide-description: Documentación del producto para la versión 8 de Adobe 
 title: Documentación de Adobe Campaign v8
 description: Documentación de Campaign versión 8
 breadcrumb-title: Documentación de la versión 8 de Campaign
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Documentación de Adobe Campaign versión 8 (consola) {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [Cupones personalizados](send/personalized-coupons.md)
     + [Generación de documentos PDF personalizados](send/generating-personalized-pdf-documents.md)
     + [Personalización de la lista de emoticonos](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[Instrucciones de preprocesamiento](delivery/pre-processing-instructions.md)
+  + Uso de direcciones semilla {#using-seed-addresses}
+    + [Caso de uso: seleccionar direcciones semilla según determinados criterios](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Caso de uso: configurar la sustitución de campos](delivery/use-case-configuring-the-field-substitution.md)
+  + Prueba A/B {#a-b-testing}
+    + [Introducción a las pruebas A/B](delivery/get-started-a-b-testing.md)
+    + [Configuración de las pruebas A/B](delivery/configuring-a-b-testing.md)
+    + Caso de uso {#use-case}
+      + [Acerca de este caso de uso](delivery/a-b-testing-use-case.md)
+      + [Crear un flujo de trabajo de segmentación](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Configuración de muestras de población](delivery/a-b-testing-uc-population-samples.md)
+      + [Creación de plantillas de envíos](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Configuración de envíos](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Creación de script](delivery/a-b-testing-uc-script.md)
+      + [Definición del envío final](delivery/a-b-testing-uc-final-delivery.md)
+      + [Inicio del flujo de trabajo](delivery/a-b-testing-uc-start-workflow.md)
+      + [Análisis del resultado](delivery/a-b-testing-uc-analyzing.md)
   + Validación y envío de la entrega {#validate}
     + [Previsualización y pruebas](send/preview-and-proof.md)
     + [Análisis de envíos](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [Recopilación y procesamiento de eventos](send/event-processing.md)
       + [Comprensión de la descripción del evento](send/event-description.md)
       + [Mensajes de envío y monitorización](send/delivery-execution.md)
+  + Servicios y suscripciones {#subscriptions-and-referrals}
+    + [Administración de las suscripciones](delivery/managing-subscriptions.md)
+    + [Marketing viral y social](delivery/viral-and-social-marketing.md)
+  + Módulo de administración de contenido {#content-management}
+    + [Acerca de la administración de contenido](delivery/about-content-management.md)
+    + [Recursos y principios del gestor de contenido](delivery/content-manager-resources-and-principles.md)
+    + [Caso de uso: Creación de administración de contenido](delivery/use-case-creating-content-management.md)
+    + [Esquemas de datos](delivery/data-schemas.md)
+    + [Formularios de entrada](delivery/input-forms.md)
+    + [Formato](delivery/formatting.md)
+    + [Plantillas de publicación](delivery/publication-templates.md)
+    + [Uso de una plantilla de contenido](delivery/using-a-content-template.md)
+    + [Enriquecimiento del contenido](delivery/enriching-content.md)
+    + [Automatización mediante flujos de trabajo](delivery/automating-via-workflows.md)
 + Perfiles y audiencias {#audience}
   + [Introducción a perfiles y públicos](audiences/gs-audiences.md)
   + [Trabajo con públicos](start/audiences.md)
@@ -385,7 +416,7 @@ ht-degree: 84%
       + [Control de un flujo de trabajo](dev/api/controlling-a-workflow.md)
       + [Activación de una actividad de señal](dev/api/triggering-a-signal-activity.md)
 + Documentación de API {#api-documentation}
-  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/es/docs/campaign/campaign-api/home)
+  + [Documentación de la API de Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Recursos adicionales {#resources}
   + [Notas técnicas de la campaña >](https://experienceleague.adobe.com/es/docs/campaign/technotes-ac/technotes-home)
   + [Documentación de la interfaz de usuario web de Campaign >](https://experienceleague.adobe.com/es/docs/campaign-web/v8/campaign-web-home)

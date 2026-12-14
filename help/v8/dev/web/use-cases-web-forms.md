@@ -25,10 +25,10 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1451'
-ht-degree: 57%
+source-wordcount: '1435'
+ht-degree: 58%
 ---
 # Casos de uso: Formularios web{#use-cases-web-forms}
 
@@ -45,7 +45,7 @@ Este ejemplo se basa en el siguiente supuesto:
 
 ### Paso 1: Creación de servicios de información {#step-1---creating-information-services}
 
-1. Cree el servicio de suscripción al boletín informativo que desea ofrecer a los destinatarios. Para obtener más información sobre la creación de boletines informativos, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}.
+1. Cree el servicio de suscripción al boletín informativo que desea ofrecer a los destinatarios. Para obtener más información sobre la creación de boletines informativos, consulte [esta sección](../../delivery/managing-subscriptions.md).
 
    ![Cuadro de diálogo de servicio para el servicio de boletín semanal con los campos Etiqueta, Nombre interno, Escribir correo electrónico y Modo de boletín.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
@@ -61,7 +61,7 @@ Los mensajes de confirmación se envían a través de una plantilla de envíos d
 1. Cree una plantilla de envío para enviar los mensajes de confirmación de suscripción.
 1. En **[!UICONTROL To]**, haga clic en el botón **[!UICONTROL Email parameters]** para asociar la plantilla de envío con la asignación de destino de suscripciones en lugar de con los destinatarios.
 
-   ![Cuadro de diálogo Seleccionar destino en la plantilla de envío con la asignación de destino Suscripciones (nms:subscription) seleccionada.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
+   ![Cuadro de diálogo de destino de Select en la plantilla de envío con la asignación de destino Suscripciones (nms:subscription) seleccionada.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
 
 1. Debido a que los destinatarios de este envío no han confirmado su aprobación, aún se encuentran en la lista de bloqueados de la base de datos. Para que reciban esta comunicación, debe autorizar las entregas basadas en esta plantilla para dirigirse a los destinatarios en la lista de bloqueados de la.
 
@@ -194,7 +194,7 @@ La suscripción al boletín informativo implica los pasos siguientes:
 
 1. Al hacer clic en este vínculo, la página de aprobación se muestra en el explorador.
 
-   ![&#x200B; página de navegador titulada ¡Felicitaciones! confirmando que la suscripción está activa.](assets/s_ncs_admin_survey_double-opt-in_sample_8.png)
+   ![ página de navegador titulada ¡Felicitaciones! confirmando que la suscripción está activa.](assets/s_ncs_admin_survey_double-opt-in_sample_8.png)
 
    En Adobe Campaign se actualiza el perfil de usuario:
 
@@ -207,7 +207,7 @@ La suscripción al boletín informativo implica los pasos siguientes:
 
 En el ejemplo siguiente, se solicita al usuario que seleccione un tipo de vehículo. Puede mostrar las categorías de vehículo disponibles según el tipo seleccionado. Esto significa que los elementos que se muestran en la columna derecha dependen de la selección del usuario:
 
-![Página de selección de automóvil con una lista desplegable de tipo de automóvil establecida en Seleccionar.](assets/s_ncs_admin_survey_condition_sample0.png)
+![Página de selección de vehículo con una lista desplegable de tipo de vehículo establecida en Select.](assets/s_ncs_admin_survey_condition_sample0.png)
 
 * Cuando el usuario selecciona “vehículo privado”, se ofrecen las opciones “compacto” y “monovolumen”.
 
@@ -219,7 +219,7 @@ En el ejemplo siguiente, se solicita al usuario que seleccione un tipo de vehíc
 
 En este ejemplo, el tipo de vehículo no se almacena en la base de datos. La lista desplegable se configura de la siguiente manera:
 
-![Tipo de propiedades de cuadro combinado de coche con los valores Seleccionar, Coche personal y Camión móvil.](assets/s_ncs_admin_survey_condition_config1.png)
+![Tipo de propiedades de cuadro combinado de coche con los valores Select, Auto personal y Camión móvil.](assets/s_ncs_admin_survey_condition_config1.png)
 
 Esta información se almacena en una variable local.
 

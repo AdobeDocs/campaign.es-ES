@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
-ht-degree: 73%
+source-wordcount: '3138'
+ht-degree: 74%
 ---
 # Adición de campos a un formulario web{#adding-fields-to-a-web-form}
 
@@ -163,7 +163,7 @@ Defina las etiquetas y los valores de la lista en la sección inferior de la pes
 
 Si los datos se almacenan en una tabla vinculada, puede seleccionar el campo en el que se guardan los valores sugeridos en la lista. Por ejemplo, si selecciona la tabla de países, haga clic en **[!UICONTROL Initialize the list of values from the database...]** y seleccione el campo deseado.
 
-![Cuadro de diálogo de la aplicación web para seleccionar el campo Etiqueta de la tabla País, con el cuadro de diálogo Seleccionar una expresión](assets/s_ncs_admin_survey_preload_values.png)
+![Cuadro de diálogo de la aplicación web para seleccionar el campo Etiqueta de la tabla País, con el cuadro de diálogo Select y expresión](assets/s_ncs_admin_survey_preload_values.png)
 
 A continuación, haga clic en el vínculo **[!UICONTROL Load]** para recuperar los valores:
 
@@ -332,11 +332,11 @@ Indique la etiqueta de la casilla de verificación y seleccione el servicio de i
 
 >[!NOTE]
 >
->Los servicios de información se describen en [esta página](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Los servicios de información se describen en [esta página](../../delivery/managing-subscriptions.md).
 
 El usuario se suscribe al servicio seleccionando la opción correspondiente.
 
-![Procesar formulario de confirmación de perfil y selección de boletines con casillas de verificación de la newsletter y un botón Validar](assets/s_ncs_admin_survey_subscribe.png)
+![Procesó el formulario de boletines de Select y de perfil de confirmación con casillas de verificación para la newsletter y un botón Validar](assets/s_ncs_admin_survey_subscribe.png)
 
 >[!CAUTION]
 >
