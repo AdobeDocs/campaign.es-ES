@@ -5,9 +5,9 @@ user-guide-description: Documentación del producto para la versión 8 de Adobe 
 title: Documentación de Adobe Campaign v8
 description: Documentación de Campaign versión 8
 breadcrumb-title: Documentación de la versión 8 de Campaign
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '1386'
+source-wordcount: '1384'
 ht-degree: 85%
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 85%
 + Introducción {#new}
   + [Introducción a Adobe Campaign](start/get-started.md)
   + [Funcionalidades clave](start/whats-new.md)
-  + [Trabajo con IA](start/ai-features.md)
+  + [Coworker](start/coworker.md)
   + [Descubrimiento de la interfaz de usuario](start/campaign-ui.md)
   + [Conexión a Campaign](start/connect.md)
   + [Componentes y procesos](start/ac-components.md)
