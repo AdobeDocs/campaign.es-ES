@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
-ht-degree: 94%
+source-wordcount: '566'
+ht-degree: 88%
 ---
 # Prácticas recomendadas de importación y exportación {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar plantillas de flujo de trabajo, formatos de archivo plano, compresión y modo delta, y a mantener la coherencia para que pueda mantener la coherencia de los datos en la base de datos y evitar errores comunes.
+
+>[!ENDSHADEBOX]
 
 Tenga cuidado y siga las sencillas reglas detalladas debajo, ya que le pueden ayudar a garantizar la coherencia de los datos en la base de datos y a evitar errores comunes durante la actualización o las exportaciones de datos.
 

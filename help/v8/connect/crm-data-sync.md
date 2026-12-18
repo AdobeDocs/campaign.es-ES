@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1536'
-ht-degree: 49%
+source-wordcount: '1576'
+ht-degree: 48%
 ---
 # Sincronización de datos entre Campaign y CRM {#data-synchronization}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a importar objetos de su CRM con índice automático, exportar datos a su CRM por lotes y procesar errores para que pueda realizar exportaciones más rápidas e iniciar el proceso con seguridad en caso de errores.
+
+>[!ENDSHADEBOX]
 
 La actividad de flujo de trabajo **CRM Connector** administra la sincronización de datos entre Adobe Campaign y su CRM.
 
@@ -57,7 +63,7 @@ Con esta actividad puede:
 
 ![Lista de tipos de conectores de CRM con Importar desde CRM, Exportar a CRM, Importar objetos eliminados en CRM y Eliminar objetos](assets/crm-remote-op.png)
 
-Seleccione la cuenta externa que coincide con el CRM con el que desea configurar la sincronización y, a continuación, seleccione el objeto que desea sincronizar: cuentas, oportunidades, posibles clientes, contactos, etc.
+Select utiliza la cuenta externa que coincide con el CRM con el que desea configurar la sincronización y, a continuación, seleccione el objeto que desea sincronizar: cuentas, oportunidades, posibles clientes, contactos, etc.
 
 ![Lista de objetos remotos del conector CRM para Salesforce CRM con contacto seleccionado](assets/crm-remote-obj.png)
 
@@ -67,7 +73,7 @@ La configuración de esta actividad depende del proceso que se realice. A contin
 
 Para importar datos del CRM a Adobe Campaign, debe crear el siguiente tipo de flujo de trabajo:
 
-![Importar flujo de trabajo con un conector de usuarios CRM, seleccionar carpeta, actualizar usuario y guardar las últimas actividades de actualización de usuarios](assets/crm-wf-import.png)
+![Importar flujo de trabajo con el conector de usuarios CRM, la carpeta Select, la actualización de usuarios y guarda las últimas actividades de actualización de usuarios](assets/crm-wf-import.png)
 
 1. Seleccione una operación **[!UICONTROL Import from the CRM]**.
 1. En la lista desplegable **[!UICONTROL Remote object]**, seleccione el objeto que desea importar. Este objeto coincide con una de las tablas creadas en Adobe Campaign durante la configuración del conector.
@@ -93,7 +99,7 @@ Para importar datos del CRM a Adobe Campaign, debe crear el siguiente tipo de fl
    >
    >Las limitaciones relacionadas con los modos de filtrado de datos se detallan en [Filtrar datos](#filtering-data).
 
-1. Seleccione la opción **[!UICONTROL Use automatic index...]** para administrar automáticamente la sincronización de objetos incrementales entre su CRM y Adobe Campaign, según la fecha y la última modificación.
+1. Select cambió la opción **[!UICONTROL Use automatic index...]** para administrar automáticamente la sincronización de objetos incrementales entre su CRM y Adobe Campaign, en función de la fecha y la última modificación.
 
    Para obtener más información, consulte [Administrar variables](#variable-management).
 

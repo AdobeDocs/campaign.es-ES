@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
-ht-degree: 47%
+source-wordcount: '627'
+ht-degree: 44%
 ---
 # Dimensión cambiante{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar una nueva dimensión de segmentación, configurar cómo se gestionan los duplicados y agregar datos en la pestaña Result para poder cambiar el eje del objetivo a medida que crea una audiencia.
+
+>[!ENDSHADEBOX]
 
 Utilice la actividad **[!UICONTROL Change dimension]** para cambiar la dimensión de segmentación mientras crea una audiencia. Esta actividad desplaza el eje según la plantilla de datos y la dimensión de entrada. Por ejemplo, cambia de la dimensión &quot;contratos&quot; a la dimensión &quot;clientes&quot;.
 

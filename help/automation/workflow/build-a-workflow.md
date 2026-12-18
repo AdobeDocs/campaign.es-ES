@@ -18,12 +18,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1005'
-ht-degree: 65%
+source-wordcount: '1041'
+ht-degree: 63%
 ---
 # Creación de un flujo de trabajo {#build-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un flujo de trabajo, agregar y vincular actividades, configurar actividades con comentarios y duplicar flujos de trabajo para evitar los conflictos y errores a los que podría provocar copiar y pegar actividades entre flujos de trabajo.
+
+>[!ENDSHADEBOX]
 
 ## Cree un nuevo flujo de trabajo {#create-a-new-workflow}
 

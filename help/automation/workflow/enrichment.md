@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
-ht-degree: 75%
+source-wordcount: '1768'
+ht-degree: 73%
 ---
 # Enriquecimiento{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a agregar datos, crear un vínculo, configurar la reconciliación de datos e insertar propuestas de ofertas con la actividad de enriquecimiento para que pueda agregar información a una lista de perfiles y vincularla a una tabla existente.
+
+>[!ENDSHADEBOX]
 
 La actividad **[!UICONTROL Enrichment]** permite agregar información a una lista de perfiles y vínculos a una lista existente (creación de un nuevo vínculo). También se pueden definir criterios de reconciliación con los perfiles de la base de datos.
 
@@ -49,7 +53,7 @@ La opción **[!UICONTROL Data linked to the filtering dimension]** le da acceso 
 * Datos de la dimensión de filtrado: acceso a los datos de la tabla de trabajo
 * Datos vinculados a la dimensión del filtrado: acceso a los datos vinculados a la tabla de trabajo
 
-![Seleccione campos para agregar página con datos de la dimensión de filtrado y datos vinculados a las opciones de la dimensión de filtrado.](assets/wf_enrich_linkoptions.png)
+![Campos de Select para agregar página con datos de la dimensión de filtrado y datos vinculados a las opciones de la dimensión de filtrado.](assets/wf_enrich_linkoptions.png)
 
 La opción **[!UICONTROL A link]** permite crear una unión en cualquier tabla de la base de datos.
 
@@ -182,7 +186,7 @@ Después de configurar la consulta (consulte esta [sección](query.md)):
 1. En la pestaña **[!UICONTROL Enrichment]**, seleccione **[!UICONTROL Add data]**.
 1. Seleccione **[!UICONTROL An offer proposition]** en los tipos de datos que desea añadir.
 
-   ![Seleccione el tipo de datos para agregar la página con una propuesta de oferta seleccionada.](assets/int_enrichment_offer2.png)
+   ![Select el tipo de datos para agregar la página con una propuesta de oferta seleccionada.](assets/int_enrichment_offer2.png)
 
 1. Especifique un identificador y una etiqueta para la propuesta a añadir.
 1. Especifique la selección de la oferta. Hay dos formas de hacerlo:
@@ -238,7 +242,7 @@ Sin embargo, se puede almacenar esta información de la siguiente manera:
 
 1. Añada las columnas **[!UICONTROL @rank]** para la clasificación y **[!UICONTROL @weight]** para las ponderaciones de la oferta.
 
-   ![Seleccione la ventana de columnas adicionales con las columnas Peso y Clasificación agregadas a la propuesta mediante Agregar un subelemento.](assets/ita_enrichment_rankweight_2.png)
+   ![Ventana de columnas adicionales de Select con columnas Peso y Clasificación agregadas a la propuesta mediante Agregar un subelemento.](assets/ita_enrichment_rankweight_2.png)
 
 1. Confirme su adición y guarde el flujo de trabajo.
 

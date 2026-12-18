@@ -36,7 +36,7 @@ Estas actividades permiten crear uno o más objetivos definiendo conjuntos y div
 * **[Conector CRM](crm-connector.md)**: permite configurar la sincronización entre Adobe Campaign y un CRM.
 * **[Cambiar origen de datos](change-data-source.md)**: permite cambiar el origen de datos de un flujo de trabajo **[!UICONTROL Working table]**. Esto proporciona más flexibilidad para administrar los datos en diferentes fuentes de datos, como FDA, FFDA y bases de datos locales.
 * **[Change dimension](change-dimension.md)**: permite cambiar la dimensión de destino durante el ciclo de la construcción del flujo de trabajo.
-* **[Deduplication](deduplication.md)**: permite eliminar duplicados de las actividades entrantes.
+* **[Deduplicación](deduplication.md)**: permite eliminar duplicados de las actividades entrantes.
 * **[Esquema de envío](delivery-outline.md)** (solo en flujos de trabajo de campaña): permite agregar un esquema de envío.
 * **[Edit schema](edit-schema.md)**: permite transformar, estandarizar y, si es necesario, enriquecer los datos.
 * **[Enrichment](enrichment.md)**: permite agregar columnas a una tabla o a un flujo de trabajo.

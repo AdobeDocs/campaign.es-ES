@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1058'
-ht-degree: 77%
+source-wordcount: '1091'
+ht-degree: 74%
 ---
 # Aplicación de reglas de tipología{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo aplicar una tipología a una entrega, restringir el campo de aplicación de una regla y ajustar la frecuencia de cálculo para evitar cálculos diarios innecesarios que sobrecargan la base de datos.
+
+>[!ENDSHADEBOX]
 
 ## Aplicación de una tipología a una entrega {#apply-a-typology-to-a-delivery}
 
