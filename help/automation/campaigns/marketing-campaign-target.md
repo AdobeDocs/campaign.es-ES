@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
-ht-degree: 62%
+source-wordcount: '1882'
+ht-degree: 61%
 ---
 # Selección del público de las campañas {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a enviar a un grupo, a crear la audiencia en un flujo de trabajo de campaña y a agregar un grupo de control para poder supervisar el comportamiento de los destinatarios después de la entrega del mensaje.
+
+>[!ENDSHADEBOX]
 
 En una campaña de marketing, puede definir lo siguiente por envío:
 
@@ -54,16 +60,16 @@ Puede importar una población a una lista y luego establecer como objetivo esta 
 1. Edite la entrega y haga clic en el vínculo **[!UICONTROL To]** para cambiar la población de destino.
 1. En la pestaña **[!UICONTROL Main target]**, seleccione la opción **[!UICONTROL Defined via the database]** y haga clic en **[!UICONTROL Add]** para seleccionar destinatarios.
 
-   ![Cuadro de diálogo Seleccionar destino, ficha Destino principal, con Definido en la base de datos seleccionada y el vínculo Agregar para la población de destinatarios](assets/select-main-target.png)
+   ![Cuadro de diálogo de destino de Select, ficha Objetivo principal, con Definido en la base de datos seleccionada y el vínculo Agregar para la población de destino](assets/select-main-target.png)
 
 1. Elija **[!UICONTROL A list of recipients]**.
 
-   ![Cuadro de diálogo Seleccionar elemento de destino, paso Tipo de destino, con Una lista de destinatarios seleccionados en la lista de filtros restringidos](assets/target-a-list.png)
+   ![Cuadro de diálogo del elemento de destino Select, paso Tipo de destino, con Una lista de destinatarios seleccionados en la lista de filtros restringidos](assets/target-a-list.png)
 
 
 1. Haga clic en **[!UICONTROL Next]** para seleccionar la lista.
 
-   ![Cuadro de diálogo Seleccionar elemento de destino, paso de elemento de destino, con una lista seleccionada en la carpeta Lists](assets/select-the-list.png)
+   ![Cuadro de diálogo del elemento de destino de Select, paso del elemento de destino, con una lista seleccionada en la carpeta Lists](assets/select-the-list.png)
 
    Puede refinar el objetivo añadiendo nuevos criterios de filtrado.
 
@@ -230,7 +236,7 @@ De manera predeterminada, la configuración del grupo de control definida al niv
 1. Edite la entrega en cuestión y, a continuación, haga clic en el vínculo **[!UICONTROL To]**.
 1. Haga clic en la pestaña **[!UICONTROL Control group]** y seleccione **[!UICONTROL Enable and edit control group configuration]**.
 
-   ![Cuadro de diálogo Seleccionar destino, ficha Grupo de control, con la opción Habilitar y editar la configuración del grupo de control seleccionada y el vínculo Editar](assets/enable-control-group-for-a-delivery.png)
+   ![Cuadro de diálogo de destino de Select, ficha Grupo de control, con la opción Habilitar y editar la configuración del grupo de control seleccionada y el vínculo Editar](assets/enable-control-group-for-a-delivery.png)
 
 1. Haga clic en **[!UICONTROL Edit...]** para configurar el grupo de control.
 

@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '849'
-ht-degree: 75%
+source-wordcount: '886'
+ht-degree: 72%
 ---
 # Envío de correos electrónicos en móviles japoneses {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar formatos de correo electrónico móvil japoneses, siga los límites de tamaño e imagen y realice pruebas con el diagnóstico Deco-mail, las reglas de tipología y las pruebas para poder enviar mensajes que los destinatarios reciban correctamente.
+
+>[!ENDSHADEBOX]
 
 ## Formatos de correo electrónico para móviles japoneses {#email-formats-for-japanese-mobiles}
 

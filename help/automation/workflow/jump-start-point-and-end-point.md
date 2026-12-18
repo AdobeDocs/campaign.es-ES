@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
-ht-degree: 77%
+source-wordcount: '187'
+ht-degree: 63%
 ---
 # Saltos (puntos iniciales y finales){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a emparejar saltos de punto inicial y final e identificarlos por número para que pueda mejorar la legibilidad de un diagrama complejo, especialmente uno con transiciones de cruce.
+
+>[!ENDSHADEBOX]
 
 Los objetos del tipo gráficos **[!UICONTROL Jump]** se utilizan para mejorar la legibilidad de un diagrama complejo, especialmente uno con transiciones de cruce.
 
