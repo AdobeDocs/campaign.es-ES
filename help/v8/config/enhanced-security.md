@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Complemento de seguridad mejorada de Campaign {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la integración de claves gestionadas por el cliente y el túnel de red privada virtual segura para que pueda hacer que la conexión de red sea más segura y proporcionar una seguridad mejorada para sus recursos.
+
+>[!ENDSHADEBOX]
 
 Esta página forma parte de las [directrices de configuración segura recomendadas de uso público](security.md#public-guidance) de Adobe para la versión 8 de Campaign.
 

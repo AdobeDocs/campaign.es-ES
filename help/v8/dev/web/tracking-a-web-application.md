@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
-ht-degree: 76%
+source-wordcount: '548'
+ht-degree: 70%
 ---
 # Seguimiento de las visitas en una aplicación web{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a rastrear visitas con etiquetas de seguimiento, identificar el origen del tráfico e insertar etiquetas en páginas diseñadas con el Editor de contenido digital para que pueda definir varias rutas de navegación y evaluar su éxito.
+
+>[!ENDSHADEBOX]
 
 Esta versión de Adobe Campaign permite realizar un seguimiento y medir las visitas en las páginas de las aplicaciones web mediante la inserción de etiquetas de seguimiento. Esta funcionalidad se puede utilizar para todos los tipos de aplicaciones web (formularios, páginas web, etc.).
 

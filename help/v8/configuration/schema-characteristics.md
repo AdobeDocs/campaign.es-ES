@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
-ht-degree: 2%
+source-wordcount: '424'
+ht-degree: 1%
 ---
 # Características del esquema{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo establecer el atributo de vista, forzar los nombres SQL de tablas y columnas y, a continuación, declarar campos indizados para obtener un mejor rendimiento al ordenar los registros de una lista desde la consola de cliente.
+
+>[!ENDSHADEBOX]
 
 Las características de un esquema que hace referencia a una tabla existente son las siguientes:
 

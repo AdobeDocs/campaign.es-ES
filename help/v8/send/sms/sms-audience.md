@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '524'
-ht-degree: 15%
+source-wordcount: '563'
+ht-degree: 14%
 ---
-# Selección de la audiencia de envío de SMS {#sms-audience}
+# Select: audiencia de su envío de SMS {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar un destino de la base de datos de Adobe Campaign y a agregar filtros de restricción, o a utilizar un archivo externo para poder realizar una entrega a una audiencia que no esté en su base de datos.
+
+>[!ENDSHADEBOX]
 
 Antes de seleccionar la audiencia, [obtenga más información acerca de la audiencia aquí](../../audiences/gs-audiences.md).
 
@@ -45,9 +51,9 @@ Para seleccionar la audiencia de su envío, siga los pasos a continuación:
 
 1. Dado que la audiencia está almacenada en la base de datos de Adobe Campaign, en la pestaña **[!UICONTROL Main target]**, elija la opción **[!UICONTROL Defined in the database]**.
 
-   ![Cuadro de diálogo Seleccionar destino con la opción Definido en la base de datos seleccionada, abierta desde el vínculo Para](assets/audience_to.png){zoomable="yes"}
+   ![Cuadro de diálogo de destino de Select con la opción Definido en la base de datos seleccionada, abierta desde el vínculo Para](assets/audience_to.png){zoomable="yes"}
 
-1. Seleccione **[!UICONTROL Target mapping]** en la lista desplegable. La asignación de destino predeterminada de Adobe Campaign es Recipients, según el esquema **[!UICONTROL nms:recipient]**.
+1. Select **[!UICONTROL Target mapping]** en la lista desplegable. La asignación de destino predeterminada de Adobe Campaign es Recipients, según el esquema **[!UICONTROL nms:recipient]**.
 
    Están disponibles otras asignaciones de destino, y algunos pueden relacionarse con la configuración específica. Para obtener más información sobre las asignaciones de destino, consulte [Trabajar con asignaciones de destino](../../audiences/target-mappings.md).
 
@@ -55,7 +61,7 @@ Para seleccionar la audiencia de su envío, siga los pasos a continuación:
 
    A continuación, se puede seleccionar el tipo de filtrado que desee aplicar:
 
-   ![Seleccione el cuadro de diálogo de elementos de destino que enumera los tipos de destino y los filtros de usuario entre los que elegir](assets/audience_filters.png){zoomable="yes"}
+   ![Cuadro de diálogo del elemento de destino de Select que enumera los tipos de destino y los filtros de usuario entre los que elegir](assets/audience_filters.png){zoomable="yes"}
 
    Para usar un tipo de destino, selecciónelo y haga clic en el botón **[!UICONTROL Next]**.
 
@@ -88,7 +94,7 @@ Estos son los pasos para esto:
 
 1. Elija la opción **[!UICONTROL Defined in an external file]**.
 
-   ![Seleccione el cuadro de diálogo de destino con la opción Definido en un archivo externo seleccionada y el vínculo de definición de formato de archivo](assets/audience_externalfile.png){zoomable="yes"}
+   ![Cuadro de diálogo de destino de Select con la opción Definido en un archivo externo seleccionada y el vínculo de definición de formato de archivo](assets/audience_externalfile.png){zoomable="yes"}
 
 1. De forma predeterminada, los destinatarios se importan en la base de datos. Debe seleccionar **[!UICONTROL Target mapping]** en ese caso. Para obtener más información sobre las asignaciones de destino, consulte [Trabajar con asignaciones de destino](../../audiences/target-mappings.md).
 

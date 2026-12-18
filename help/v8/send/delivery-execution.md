@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 084607f6-47d8-40c0-89ba-bfbb88fc2e53
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lF4AHDlqHrKUs5Vp5ycT8aCX-EzMzJG5mdULfZIl0ZY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
-ht-degree: 51%
+source-wordcount: '854'
+ht-degree: 49%
 ---
 # Envío y monitorización de mensajes transaccionales {#delivery-execution}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a enviar y supervisar mensajes transaccionales y a utilizar los informes del Centro de mensajes y los umbrales de supervisión para que pueda controlar la actividad y la ejecución sin problemas de las instancias de ejecución.
+
+>[!ENDSHADEBOX]
 
 ## Envío de mensajes{#send-transactional-msg}
 
@@ -69,7 +76,7 @@ To monitor the activity and running of the execution instance(s), see [Transacti
 
 Adobe Campaign ofrece varios informes que permiten controlar la actividad y la ejecución continua de las instancias de ejecución.
 
-Se puede acceder a estos informes del centro de mensajería desde la pestaña **[!UICONTROL Reports]**&#x200B;**de la instancia de control**.
+Se puede acceder a estos informes del centro de mensajería desde la pestaña **[!UICONTROL Reports]****de la instancia de control**.
 
 ![Página de informes globales en la ficha Informes con los tres informes del Centro de mensajes resaltados](assets/mc-reports.png)
 

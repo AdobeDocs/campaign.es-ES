@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 37%
+source-wordcount: '718'
+ht-degree: 36%
 ---
 # Utilizar bloques de personalización{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a insertar bloques de personalización integrados y a crear bloques personalizados para que pueda agregar contenido dinámico con una representación específica a los envíos.
+
+>[!ENDSHADEBOX]
 
 Los bloques personalizados son contenidos dinámicos que contienen una renderización específica que puede insertar en los envíos. Por ejemplo, puede añadir un logotipo, un mensaje de saludo o un enlace a una página espejo.
 
@@ -42,7 +48,7 @@ También puede definir nuevos bloques para optimizar la personalización de las 
 Para insertar un bloque de personalización en un mensaje, siga los pasos a continuación:
 
 1. En el editor de contenido del asistente de envíos, haga clic en el icono de personalización y seleccione el menú **[!UICONTROL Include]**.
-1. Seleccione un bloque personalizado de la lista o haga clic en el menú **[!UICONTROL Other...]** para acceder a la lista completa.
+1. Select un bloque personalizado de la lista o haga clic en el menú **[!UICONTROL Other...]** para acceder a la lista completa.
 
    ![Incluir submenú en el menú de personalización que enumera bloques como Vínculo a página espejo, con Otro... al final](assets/perso-content-block.png)
 
@@ -89,7 +95,7 @@ Para crear un bloque personalizado, siga los pasos a continuación:
    ![Nuevo formulario de bloque personalizado con etiqueta, nombre interno, tipo de contenido y contenido de script para un vínculo de no participación](assets/perso-custom-block.png)
 
    * Introduzca la etiqueta del bloque. Esta etiqueta se muestra en la ventana de inserción del campo personalizado.
-   * Seleccione un tipo de contenido de **Envío**.
+   * Select tiene un tipo de contenido de **Envío**.
    * Habilite la opción **[!UICONTROL Visible in the customization menus]** para poder acceder a este bloque desde el icono de inserción del campo personalizado.
    * Si es necesario, habilite la opción **[!UICONTROL The content of the personalization block depends upon the format]** para definir dos bloques diferentes para los correos electrónicos de texto y HTML.
    * Introduzca el contenido (en formato HTML, texto, JavaScript, etc.) del bloque personalizado y haga clic en **[!UICONTROL Save]**.
@@ -100,4 +106,4 @@ Una vez guardado, el nuevo bloque personalizado está disponible en el editor de
 
 Obtenga información sobre cómo crear bloques de contenido dinámico y cómo utilizarlos para personalizar el contenido de su envío de correo electrónico en el siguiente vídeo.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449009?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342088?quality=12)

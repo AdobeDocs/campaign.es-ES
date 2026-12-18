@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 76%
+source-wordcount: '1331'
+ht-degree: 74%
 ---
 # Procesamiento de formularios{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a seleccionar una plantilla de procesamiento, personalizar el diseño, los encabezados y los pies de página, definir la configuración de control e importar elementos de un formulario existente para crear una biblioteca de bloques reutilizables.
+
+>[!ENDSHADEBOX]
 
 ## Selección de la plantilla de renderización del formulario {#selecting-the-form-rendering-template}
 
@@ -162,7 +166,7 @@ Las condiciones pueden afectar al valor de los campos o de las variables de la b
 
 En la ventana de selección de campos, se puede elegir entre los siguientes datos:
 
-![Seleccione un cuadro de diálogo de campo que muestre el árbol de contexto con identificador, idioma, origen, destinatarios y variables.](assets/s_ncs_admin_survey_condition_select.png)
+![Select muestra un cuadro de diálogo de campo en el árbol de contexto con Identificador, Idioma, Origen, Destinatarios y Variables.](assets/s_ncs_admin_survey_condition_select.png)
 
 * El directorio principal contiene los parámetros del contexto del formulario. Los parámetros predeterminados son el identificador (que coincide con el identificador cifrado del destinatario), idioma y origen.
 

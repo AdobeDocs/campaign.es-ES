@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 2%
+source-wordcount: '214'
+ht-degree: 1%
 ---
 # Recursos personalizados {#custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo tener acceso a recursos personalizados, como tablas de productos o de compras vinculadas a la tabla Perfil, a través del extremo profileAndServicesExt para que pueda usar las direcciones URL de recursos devueltas para realizar tareas de API.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign viene con un modelo de datos predefinido, donde los datos se definen a través de diferentes recursos. Puede enriquecer el modelo de datos que se proporciona ampliando los recursos para agregar sus propios campos o tablas personalizadas, como las tablas de compras o de productos.
 

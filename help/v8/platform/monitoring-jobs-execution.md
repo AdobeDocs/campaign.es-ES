@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 100%
+source-wordcount: '225'
+ht-degree: 81%
 ---
 # Monitorización de la ejecución de trabajos {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo leer los mensajes de registro y los registros rechazados de un trabajo y comprobar su estado para que pueda realizar un seguimiento de la ejecución de los trabajos de importación y exportación directamente desde la lista de trabajos de importación y exportación.
+
+>[!ENDSHADEBOX]
 
 Puede realizar un seguimiento de la ejecución de los trabajos de importación y exportación directamente desde la lista de los trabajos de importación y exportación.
 

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 62%
+source-wordcount: '733'
+ht-degree: 59%
 ---
 # Reglas de presentación{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una regla de tipo Offer presentation y a aplicarla de modo que una oferta rechazada por un destinatario no se ofrezca de nuevo a ese destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Creación de una regla de presentación {#creating-a-presentation-rule}
 
@@ -54,7 +58,7 @@ Vamos a configurar nuestra regla para que el viaje a Canadá se ofrezca solo una
 
 1. Haga clic en el vínculo **[!UICONTROL Edit expression]** y elija el nodo **[!UICONTROL Category]** como una expresión.
 
-   ![Ventana de consulta con el cuadro de diálogo Seleccionar una expresión abierto para elegir el campo Categoría](assets/offer_typology_example_004.png)
+   ![Ventana de consulta con el cuadro de diálogo Select y expresión abierta para elegir el campo Categoría](assets/offer_typology_example_004.png)
 
 1. Seleccione la categoría que coincida con la oferta de viajes para Canadá y haga clic en **[!UICONTROL OK]** para cerrar la ventana de consultas.
 

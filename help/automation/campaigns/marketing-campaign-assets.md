@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
-ht-degree: 55%
+source-wordcount: '917'
+ht-degree: 53%
 ---
 # Administración de recursos y documentos {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a asociar documentos con una campaña y a crear descripciones de envío para el correo postal para que pueda agrupar elementos como documentos y cupones promocionales y adjuntarlos a una entrega.
+
+>[!ENDSHADEBOX]
 
 Puede asociar varios documentos a una campaña: informes, fotos, páginas web, diagramas, etc. Estos documentos pueden tener cualquier formato.
 
@@ -105,7 +111,7 @@ Una descripción puede contener elementos, campos de personalización y ofertas:
 * Los elementos pueden ser documentos físicos, por ejemplo, a los que se hace referencia y que se describen aquí y se adjuntan al envío.
 * Los campos de personalización permiten crear elementos de personalización relacionados con las entregas en lugar de con los destinatarios. Por lo tanto, es posible crear valores que se utilizarán en los envíos para un objetivo específico (oferta de bienvenida, descuento, etc.). Se crean en Adobe Campaign y se importan a la descripción mediante el vínculo **[!UICONTROL Import personalization fields...]**.
 
-  ![Seleccione el cuadro de diálogo de campos de personalización que muestra Pack, Gold y Premium, abierto desde Importar campos de personalización.](assets/del-outline-perso-field.png)
+  ![Select ha abierto el cuadro de diálogo de campos de personalización con Pack, Gold y Premium, desde Importar campos de personalización.](assets/del-outline-perso-field.png)
 
   También pueden crearse directamente en la descripción haciendo clic en el icono **[!UICONTROL Add]** a la derecha del área de la lista.
 
@@ -116,7 +122,7 @@ Una descripción puede contener elementos, campos de personalización y ofertas:
 
 Para cada envío, puede seleccionar la descripción que desea asociar desde la sección reservada para la descripción de la extracción, como en el siguiente ejemplo:
 
-![Ficha Correo directo de una entrega con el cuadro de diálogo Seleccionar un esquema de entrega que enumera Unidad B, Unidad C y Unidad A.](assets/select-delivery-outline.png)
+![Ficha Correo directo de una entrega con el cuadro de diálogo Esquema de entrega de Select a en el que se enumeran Unidad B, Unidad C y Unidad A.](assets/select-delivery-outline.png)
 
 El esquema seleccionado se muestra en la sección inferior de la ventana. Se puede editar mediante el icono a la derecha del campo o modificar mediante la lista desplegable:
 

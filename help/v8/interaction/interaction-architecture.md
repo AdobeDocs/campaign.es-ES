@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 7a710960-7e41-4462-bd5e-18e874aa46f8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KikEyxXS3iB2EJUMm7D4XOxXRzflBGVlewWTvuu5LzA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 58%
+source-wordcount: '1459'
+ht-degree: 56%
 ---
 # Comprender los entornos y la arquitectura de interacción de Campaign
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Comprenda cómo funcionan el diseño y los entornos activos y las interacciones entrantes y salientes, y cómo se utiliza una arquitectura distribuida de instancias de control y ejecución para que pueda admitir la escalabilidad y proporcionar un servicio de 24 horas al día en el canal entrante.
+
+>[!ENDSHADEBOX]
 
 ## Entornos {#environments}
 
@@ -102,7 +109,7 @@ El paquete **Interaction** está instalado en todas las instancias (control y ej
 
 >[!NOTE]
 >
->Al instalar el paquete, los campos de tipo **long** de la tabla **nms:proposition**, como el identificador de la propuesta, se convierten en campos de tipo **int64**. Este tipo de datos se encuentra detallado en [Documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/schema-structure.html?lang=es#mapping-the-types-of-adobe-campaign-dbms-data){target="_blank"}.
+>Al instalar el paquete, los campos de tipo **long** de la tabla **nms:proposition**, como el identificador de la propuesta, se convierten en campos de tipo **int64**. Este tipo de datos se encuentra detallado en [Documentación de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/schema-structure.html#mapping-the-types-of-adobe-campaign-dbms-data){target="_blank"}.
 
 La duración de la retención de datos se configura en cada instancia (a través de la ventana **[!UICONTROL Data purge]** del asistente de implementación). En instancias de ejecución, este periodo debe corresponder a la profundidad histórica necesaria para las reglas de tipología (punto de deslizamiento) y para las reglas de elegibilidad que se van a calcular.
 

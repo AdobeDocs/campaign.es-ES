@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 77%
+source-wordcount: '1743'
+ht-degree: 76%
 ---
 # Definición de las propiedades de los formularios web{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar el almacenamiento de datos de formulario, una página de error, el procesamiento, el control de acceso y los parámetros de URL para que pueda configurar y personalizar completamente los formularios web para satisfacer sus necesidades.
+
+>[!ENDSHADEBOX]
 
 Puede configurar y personalizar completamente los formularios web para satisfacer sus necesidades. Los parámetros deben introducirse en la ventana de propiedades.
 
@@ -63,7 +67,7 @@ La página de error se define en la pestaña correspondiente de la ventana de pr
 
 Muestra la siguiente información de forma predeterminada:
 
-![Página del explorador que muestra el mensaje de error predeterminado: se produjo un error. Si el problema persiste, póngase en contacto con el administrador &#x200B;](assets/s_ncs_admin_survey_default_error_page.png)
+![Página del explorador que muestra el mensaje de error predeterminado: se produjo un error. Si el problema persiste, póngase en contacto con el administrador ](assets/s_ncs_admin_survey_default_error_page.png)
 
 El contenido de las cadenas mostradas se define en la pestaña **[!UICONTROL Error page]** de la ventana de propiedades. La pestaña **[!UICONTROL HTML]** muestra la renderización y la pestaña **[!UICONTROL Texts]** permite modificar las cadenas de texto y añadir texto si es necesario:
 
@@ -159,7 +163,7 @@ Cuando se accede a la página, aparece el siguiente formulario de autenticación
 
 ![Formulario de autenticación con campos de inicio de sesión y contraseña y un botón de inicio de sesión que se muestra cuando el control de acceso está habilitado](assets/s_ncs_admin_survey_access_login.png)
 
-El inicio de sesión y la contraseña son los que utilizan los operadores de Adobe Campaign. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+El inicio de sesión y la contraseña son los que utilizan los operadores de Adobe Campaign. Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
 
 La opción **[!UICONTROL Use a specific account]** permite limitar el permiso de lectura o escritura del operador que accede al formulario. Utilice el cuadro desplegable para seleccionar un operador o un grupo de operadores que estén a cargo de la concesión de estos permisos.
 

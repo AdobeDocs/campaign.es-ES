@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1128'
-ht-degree: 81%
+source-wordcount: '1162'
+ht-degree: 79%
 ---
 # Entrega{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la actividad Entrega eligiendo la entrega, los destinatarios, el contenido y la acción que se ejecutarán para que pueda crear, preparar, iniciar o enviar una prueba de un envío.
+
+>[!ENDSHADEBOX]
 
 Una actividad de tipo **Entrega** permite crear una acción de entrega. Se puede construir utilizando elementos de entrada.
 
@@ -59,7 +65,7 @@ Para configurarlo, edite la actividad e introduzca las opciones de entrega.
 
      La lista muestra los envíos no finalizados contenidos en la carpeta **Envíos** de forma predeterminada. Para acceder a otras campañas, haga clic en el icono **[!UICONTROL Select link]**.
 
-     ![Sección de envío con Explicit seleccionado y el icono Select link junto al campo Delivery](assets/diffusion_edit_1.png)
+     ![Sección de envío con Explicit seleccionado y el icono de vínculo de Select junto al campo Envío](assets/diffusion_edit_1.png)
 
      Seleccione la campaña en la lista desplegable del campo **[!UICONTROL Folder]** o haga clic en **[!UICONTROL Display sub-levels]** para mostrar todas las entregas contenidos en las subcarpetas:
 

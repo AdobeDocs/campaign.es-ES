@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 87%
+source-wordcount: '301'
+ht-degree: 79%
 ---
 # Ámbito de la simulación{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a establecer la configuración obligatoria en la ficha Ámbito y agregue ejes de informe en la ficha Cálculos para que pueda mejorar el análisis de simulación.
+
+>[!ENDSHADEBOX]
 
 ## Definición del ámbito {#definition-of-the-scope}
 
@@ -66,4 +70,4 @@ Se puede mejorar el análisis de la simulación añadiendo ejes de informe al de
 
 Para ello, haga clic en el botón **[!UICONTROL Add]** y seleccione los campos adecuados. Los ejes se utilizan para determinar la simulación y se visualizan en el informe de análisis. Para obtener más información, consulte [Simulación de seguimiento](simulation-tracking.md).
 
-![Pestaña Cálculos con el cuadro de diálogo Seleccionar una expresión que elige Fecha de finalización para agregar un eje de informes de oferta](assets/offer_simulation_011.png)
+![Pestaña Cálculos con el cuadro de diálogo Select y expresión que elige Fecha de finalización para agregar un eje de informes de oferta](assets/offer_simulation_011.png)

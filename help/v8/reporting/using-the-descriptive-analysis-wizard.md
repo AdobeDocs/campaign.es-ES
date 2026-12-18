@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1578'
-ht-degree: 100%
+source-wordcount: '1611'
+ht-degree: 97%
 ---
 # Creación de su primer informe de análisis descriptivo {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a iniciar el asistente de análisis descriptivo, definir un filtro para que pueda producir estadísticas sobre parte de los datos y configurar las plantillas de distribución cualitativas y cuantitativas.
+
+>[!ENDSHADEBOX]
 
 Para crear un informe de análisis descriptivo, utilice el asistente dedicado. La configuración depende de los datos que se analicen y de la renderización deseada.
 

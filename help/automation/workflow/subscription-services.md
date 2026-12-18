@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '430'
-ht-degree: 93%
+source-wordcount: '468'
+ht-degree: 86%
 ---
 # Servicios de suscripción{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar la actividad Servicios de suscripción, seleccione la acción Suscripción o Darse de baja y envíe un mensaje de confirmación para que pueda notificar a los destinatarios que se han suscrito o dado de baja de un servicio.
+
+>[!ENDSHADEBOX]
 
 Una actividad del tipo de **Subscription services** permite crear o eliminar una suscripción a un servicio de información para la población especificada en la transición.
 

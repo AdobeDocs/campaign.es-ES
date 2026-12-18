@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
-ht-degree: 100%
+source-wordcount: '901'
+ht-degree: 96%
 ---
 # Caso de uso: seleccionar direcciones semilla según determinados criterios{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo ampliar el esquema de datos de las direcciones semilla, actualizar el formulario de entrada y definir una condición dinámica para elegir direcciones semilla según ciertos criterios, así como ahorrar tiempo en la configuración y actualización de direcciones.
+
+>[!ENDSHADEBOX]
 
 En el marco de trabajo de una entrega o de una campaña, el vínculo **[!UICONTROL Edit the dynamic condition...]** permite elegir las direcciones semilla basándose en criterios de selección específicos.
 

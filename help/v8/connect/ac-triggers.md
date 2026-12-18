@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,16 +28,22 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 37%
+source-wordcount: '426'
+ht-degree: 34%
 ---
 # Uso de activadores de Campaign y de Experience Cloud
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a revisar la arquitectura de déclencheur y los requisitos previos, a continuación, cree un proyecto de OAuth, agregue sus  en Adobe Campaign y configure la canalización de modo que pueda ejecutar acciones de marketing poco después de una acción del usuario.
+
+>[!ENDSHADEBOX]
+
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign. Esta capacidad no está disponible de forma predeterminada como parte del producto.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign. Esta capacidad no está disponible de forma predeterminada como parte del producto.
 
 Puede utilizar Déclencheur de Experience Cloud para conectar datos entre Adobe Campaign y Adobe Analytics mediante la canalización. La canalización recupera las acciones o activadores de los usuarios desde el sitio web. El abandono del carro de compras es un ejemplo de déclencheur. Los activadores se procesan en Adobe Campaign para enviar correos electrónicos en tiempo casi real.
 

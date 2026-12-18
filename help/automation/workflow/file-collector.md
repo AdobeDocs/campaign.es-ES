@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 93%
+source-wordcount: '599'
+ht-degree: 87%
 ---
 # Recolector de ficheros{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo configurar la actividad de Recolector de archivos, controlar errores y procesar archivos secuencialmente en un bucle para que pueda supervisar la llegada de archivos a un directorio y activar una transición para cada archivo recibido.
+
+>[!ENDSHADEBOX]
 
 El **Recolector de ficheros** supervisa la llegada de uno o más archivos de un directorio y activa su transición para cada archivo recibido. Para cada evento, una variable **[!UICONTROL filename]** contiene el nombre completo del archivo recibido. Los archivos recopilados se mueven a otro directorio para fines de archivo y para asegurarse de que se cuentan solo una vez.
 

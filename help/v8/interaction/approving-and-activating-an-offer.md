@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '848'
-ht-degree: 72%
+source-wordcount: '878'
+ht-degree: 70%
 ---
 # Aprobación y activación de una oferta{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo aprobar contenido de ofertas e idoneidad, rastrear aprobaciones y publicar una oferta para que pueda duplicarla en el entorno en vivo y entregarla.
+
+>[!ENDSHADEBOX]
 
 Una vez finalizado el contenido de la oferta, es necesario aprobarla para que se duplique en el entorno en vivo y se distribuya. La aprobación se refiere al contenido de la oferta y sus requisitos.
 

@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 80%
+source-wordcount: '213'
+ht-degree: 64%
 ---
 # Motor de oferta{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir una llamada al motor de oferta con el espacio de oferta, la fecha de contacto y el número de ofertas que se guardarán para que pueda enriquecer los datos de población entrantes con una oferta calculada por el motor antes de una entrega.
+
+>[!ENDSHADEBOX]
 
 La actividad **[!UICONTROL Offer engine]** permite definir una llamada al motor de oferta antes de una entrega.
 

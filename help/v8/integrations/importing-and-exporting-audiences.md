@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
-ht-degree: 93%
+source-wordcount: '634'
+ht-degree: 94%
 ---
 # Importación y exportación de públicos{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo importar audiencias de Audience Manager a Adobe Campaign y exportar una audiencia de Campaign con un flujo de trabajo para que pueda encontrar y usar la nueva audiencia después de la sincronización.
+
+>[!ENDSHADEBOX]
 
 ## Importación de un público {#importing-an-audience}
 
@@ -48,7 +52,7 @@ Se pueden importar públicos o segmentos de Audience Manager a Adobe Campaign me
 
    ![](assets/aam_import_audience.png)
 
-1. En la ventana que se abre, haga clic en **[!UICONTROL Select a shared audience]** para ir a la lista de audiencias y segmentos compartidos disponibles en las otras [!DNL Adobe CX Enterprise] soluciones.
+1. En la ventana que se abre, haga clic en **[!UICONTROL Select a shared audience]** para acceder a la lista de públicos/segmentos compartidos disponibles en las demás soluciones [!DNL Adobe CX Enterprise].
 1. Seleccione un público y confirme. La información del público se completa automáticamente.
 
    Tenga en cuenta que para poder importar la audiencia compartida, debe asignarse a usted el producto **[!UICONTROL Audience library]** en la consola de administración y ser administrador en Audience Manager. Para obtener más información, consulte [documentación de la consola de administración](https://helpx.adobe.com/es/enterprise/admin-guide.html).
@@ -99,7 +103,7 @@ Se puede exportar un público de Adobe Campaign a Audience Manager mediante un f
 
 A continuación, se exporta el público. La actividad de guardar el público tiene dos transiciones salientes. La transición principal contiene los destinatarios exportados correctamente. La transición adicional contiene los destinatarios que no pueden asignarse a una ID de visitante o a una ID declarada.
 
-La sincronización entre soluciones tarda entre 24 y 36 horas. Después de este período, puede encontrar la nueva audiencia y reutilizarla en otras [!DNL CX Enterprise] soluciones. Para obtener más información sobre el uso de un público compartido de Adobe Campaign consulte esta [documentación](https://experienceleague.adobe.com/es/docs/core-services/interface/services/audiences/create){target="_blank"}.
+La sincronización entre soluciones tarda entre 24 y 36 horas. Una vez transcurrido este periodo, podrá identificar a su nuevo público y reutilizarlo en otras soluciones de [!DNL CX Enterprise]. Para obtener más información sobre el uso de un público compartido de Adobe Campaign consulte esta [documentación](https://experienceleague.adobe.com/es/docs/core-services/interface/services/audiences/create){target="_blank"}.
 
 >[!NOTE]
 >

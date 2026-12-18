@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
-ht-degree: 93%
+source-wordcount: '570'
+ht-degree: 88%
 ---
 # Recopilación de datos para analizar{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo recopilar datos de informe de un esquema de base de datos, una lista importada o un cubo y filtrar las consultas para evitar la ejecución de consultas en toda la base de datos.
+
+>[!ENDSHADEBOX]
 
 Los datos que se utilizan para crear el informe pueden seleccionarse directamente en la página del informe (para más información, consulte [) o recopilarse mediante una o más consultas.](using-the-context.md)
 

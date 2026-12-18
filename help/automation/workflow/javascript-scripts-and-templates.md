@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 90%
+source-wordcount: '1415'
+ht-degree: 87%
 ---
 # Plantillas y secuencias de comandos de JavaScript{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar los objetos globales, las variables de instancia, tarea y evento, y el script de inicialización en JavaScript de flujo de trabajo para que pueda calcular valores e intercambiar datos entre diferentes tareas del proceso.
+
+>[!ENDSHADEBOX]
 
 Las secuencias de comandos permiten calcular valores, intercambiar datos entre las diversas tareas del proceso y ejecutar operaciones específicas utilizando llamadas SOAP.
 
@@ -178,7 +182,7 @@ Por consiguiente, para llamar a una variable **instance.vars.xxx = &quot;yyy&quo
 
 Por ejemplo:
 
-1. Cree una variable de instancia que defina el nombre interno de un envío mediante el **&#x200B;**&#x200B;[!UICONTROL JavaScript code]&#x200B;**: instance.vars.deliveryIN = “DM42”**.
+1. Cree una variable de instancia que defina el nombre interno de un envío mediante el ****[!UICONTROL JavaScript code]**: instance.vars.deliveryIN = “DM42”**.
 
    ![Actividad de código JavaScript con el script instance.vars.deliveryIN = &#39;DM42&#39; en el campo Script.](assets/wkf_js_activity_1.png)
 

@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
-ht-degree: 53%
+source-wordcount: '1302'
+ht-degree: 52%
 ---
 # Prácticas recomendadas de interacción {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seguir las prácticas recomendadas para las reglas de elegibilidad y la tabla de propuestas, y a configurar los espacios de ofertas en un mensaje de correo electrónico para evitar problemas y aumentar el rendimiento.
+
+>[!ENDSHADEBOX]
 
 ## Recomendaciones generales {#general-recommendations}
 

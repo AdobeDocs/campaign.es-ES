@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
-ht-degree: 95%
+source-wordcount: '606'
+ht-degree: 89%
 ---
 # Acciones sobre los informes{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo exportar un informe en formato Excel, PDF u OpenOffice, imprimirlo y crear archivos de informes para poder mantener una vista del informe en varios períodos.
+
+>[!ENDSHADEBOX]
 
 Al visualizar un informe, la barra de herramientas permite realizar diversas acciones. A continuación se detallan dichas acciones.
 
@@ -102,9 +106,9 @@ En algunos casos, el valor predeterminado **maxMB** (**SKMS** para instancias al
 
 Para aplicar los cambios realizados en la configuración, es necesario reiniciar el servicio **nlserver**.
 
-Para obtener más información sobre el archivo **serverConf.xml**, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Para obtener más información sobre el archivo **serverConf.xml**, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Para obtener más información sobre el servicio **nlserver**, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Para obtener más información sobre el servicio **nlserver**, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Impresión de un informe {#printing-a-report}
 

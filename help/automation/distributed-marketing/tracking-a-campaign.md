@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 71%
+source-wordcount: '610'
+ht-degree: 68%
 ---
 # Seguimiento de una campaña{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo filtrar paquetes, editar paquetes, cancelar un paquete y reinicializarlo para que pueda realizar un seguimiento de los pedidos de campaña por entidad local y estado.
+
+>[!ENDSHADEBOX]
 
 Los operadores de entidad central pueden rastrear las solicitudes de campaña en la lista de paquetes de campañas.
 

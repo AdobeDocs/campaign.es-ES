@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 76%
+source-wordcount: '1107'
+ht-degree: 73%
 ---
 # Respuestas de formularios web{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo almacenar respuestas en un campo de base de datos o en una variable local, reutilizar información recopilada en campos y etiquetas y guardar respuestas con un cuadro de almacenamiento para poder usar los datos de formulario en todas las páginas.
+
+>[!ENDSHADEBOX]
 
 ## Campos de almacenamiento de respuestas {#response-storage-fields}
 
@@ -43,7 +48,7 @@ Para cada campo de entrada de un formulario, están disponibles las siguientes o
 
 * **[!UICONTROL Variable]**
 
-  Si no desea almacenar información en la base de datos, puede utilizar una variable. Las variables locales se pueden declarar en sentido ascendente. Consulte [Almacenamiento de datos en una variable local &#x200B;](#storing-data-in-a-local-variable).
+  Si no desea almacenar información en la base de datos, puede utilizar una variable. Las variables locales se pueden declarar en sentido ascendente. Consulte [Almacenamiento de datos en una variable local ](#storing-data-in-a-local-variable).
 
 ### Almacenamiento de información en la base de datos {#storing-data-in-the-database}
 
@@ -85,7 +90,7 @@ En el ejemplo anterior, el contenedor que incluye los datos sobre los vehículos
 
 Si el usuario selecciona un vehículo privado, el formulario web ofrece las siguientes opciones:
 
-![Página de formulario de reserva de vehículo que muestra la lista desplegable Tipo de vehículo con Seleccionar, Compacto, Intermedio y Estándar.](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Página de formulario de reserva de vehículo que muestra la lista desplegable Tipo de vehículo con Select, Compacto, Intermedio y Estándar.](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 El contenedor que contiene los datos sobre los vehículos comerciales se muestra si se selecciona la opción Profesional, tal como expresa la condición de visibilidad:
 
@@ -153,4 +158,4 @@ Puede seleccionar una carpeta de búsqueda para la reconciliación y una carpeta
 >
 >Las operaciones posibles son: **[!UICONTROL Simple reconciliation]**, **[!UICONTROL Update or insertion]**, **[!UICONTROL Insertion]**, **[!UICONTROL Update]**, **[!UICONTROL Deletion]**.\
 >La carpeta predeterminada de un operador es la primera carpeta para la que el operador tiene permiso de escritura.\
->Consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+>Consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.

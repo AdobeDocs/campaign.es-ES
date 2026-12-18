@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 81%
+source-wordcount: '813'
+ht-degree: 77%
 ---
 # Caso de uso: Supervisión de flujos de trabajo{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un flujo de trabajo de supervisión con una consulta de JavaScript, una actividad de prueba y una plantilla de envíos para que pueda supervisar los flujos de trabajo que están en pausa, detenidos o con errores y enviar un mensaje a un supervisor.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla la creación de un flujo de trabajo que permite monitorizar el estado de un conjunto de flujos de trabajo que están “en pausa”, “detenidos” o “con errores”.
 

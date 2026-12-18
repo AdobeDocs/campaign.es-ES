@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
-ht-degree: 56%
+source-wordcount: '2020'
+ht-degree: 55%
 ---
 # Informes globales {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a abrir los informes globales desde la pestaña Informes, leer informes como Rendimiento de entrega y Actividades de usuario y usar Seguimiento de suscripciones para poder supervisar la actividad de entrega y las suscripciones.
+
+>[!ENDSHADEBOX]
 
 Estos informes hacen referencia a la actividad de los datos de toda la base de datos. Para ver el tablero de informes, vaya a la pestaña **[!UICONTROL Reports]**.
 

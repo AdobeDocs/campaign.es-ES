@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 14%
+source-wordcount: '222'
+ht-degree: 12%
 ---
 # Creación de una lista de perfiles a partir de un flujo de trabajo{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo generar un flujo de trabajo de segmentación con una actividad de consulta y una actividad de actualización de lista, ejecútelo para que pueda crear una lista de tipo lista basada en la nueva tabla de destinatarios.
+
+>[!ENDSHADEBOX]
 
 Para crear una lista de tipo **[!UICONTROL List]** basada en la nueva tabla de destinatarios, debe crear un flujo de trabajo de objetivos que genere la lista.
 
@@ -55,7 +60,7 @@ Para crear un flujo de trabajo de objetivos y actualizar los destinatarios en un
 
    ![](assets/mapping_create_list_workflow02.png)
 
-1. Seleccione la carpeta de creación de la nueva lista.
+1. Select abre la carpeta de creación de la nueva lista.
 1. Ejecute el flujo de trabajo para crear la lista.
 1. Vea el resultado en el nodo del árbol que seleccionó durante la actividad **[!UICONTROL List update]**.
 

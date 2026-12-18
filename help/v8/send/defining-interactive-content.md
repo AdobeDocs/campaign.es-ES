@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1553'
-ht-degree: 85%
+source-wordcount: '1588'
+ht-degree: 83%
 ---
 # Definición del contenido interactivo{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear contenido de AMP para correo electrónico, cumplir los requisitos de entrega y dirigir y enviar un correo electrónico de AMP para que pueda mejorar la experiencia de correo electrónico con contenido enriquecido y procesable.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign le permite usar el formato interactivo [AMP para correo electrónico](https://amp.dev/es/about/email/), que le permite enviar correos electrónicos dinámicos en ciertas condiciones.
 
@@ -216,4 +222,4 @@ Por ejemplo, si ha incluido una lista de productos en el correo electrónico, al
 
 El siguiente vídeo explica cómo activar AMP en Adobe Campaign y cómo usarlo.
 
->[!VIDEO](https://video.tv.adobe.com/v/33567?captions=spa&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on)

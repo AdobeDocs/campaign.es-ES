@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1763'
+source-wordcount: '1794'
 ht-degree: 0%
 ---
 # Migración de los operadores técnicos de Campaign a Adobe Developer Console {#migrate-tech-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un proyecto de Adobe Developer Console, agregar la API de Adobe Campaign, seleccionar perfiles de producto y actualizar integraciones de API de terceros para reforzar la seguridad y la autenticación.
+
+>[!ENDSHADEBOX]
 
 Como parte del esfuerzo por reforzar la seguridad y el proceso de autenticación, a partir de la versión 8.5 de Campaign, se está mejorando el proceso de autenticación en la versión 8 de Campaign. Los operadores técnicos ahora pueden usar [Adobe Identity Management System (IMS)](https://helpx.adobe.com/es/enterprise/using/identity.html){target="_blank"} para conectarse a Campaign. Obtenga más información acerca del nuevo proceso de autenticación de servidor a servidor en [Documentación de Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/){target="_blank"}.
 
@@ -86,11 +92,11 @@ Para añadir API al proyecto, siga estos pasos:
 
 1. Haga clic en **Agregar API** para seleccionar las API que desea agregar a su proyecto.
    ![Nueva página de proyecto vacía en Adobe Developer Console con las opciones Agregar API, Agregar evento y Agregar complemento.](assets/do-not-localize/ims-updates-01.png)
-1. Seleccione y añada la API de Adobe Campaign a su proyecto marcando la casilla en la esquina superior derecha de la tarjeta de Adobe Campaign que aparece cuando pasa el ratón sobre la tarjeta
+1. Select y añada la API de Adobe Campaign a su proyecto marcando la casilla en la esquina superior derecha de la tarjeta de Adobe Campaign que aparece cuando pasa el ratón sobre la tarjeta
    ![Agregue una pantalla de API con la tarjeta de Adobe Campaign seleccionada en Experience Cloud y el botón Siguiente.](assets/do-not-localize/ims-updates-02.png)
 1. Haz clic en **Siguiente** en la parte inferior de la pantalla.
 
-### Paso 3: Selección del tipo de autenticación  {#ims-migration-step-3}
+### Paso 3: Select del tipo de autenticación  {#ims-migration-step-3}
 
 En la pantalla **Configurar API**, seleccione el tipo de autenticación necesario. Se requiere autenticación de **servidor a servidor OAuth** para este proyecto. Asegúrese de que esté seleccionado y haga clic en **Siguiente** en la parte inferior de la pantalla.
 
@@ -102,7 +108,7 @@ Once your project is created in the Adobe Developer Console, add an API that use
 When the API has been successfully connected, you can access the newly generated credentials including Client ID and Client Secret, as well as generate an access token.
 -->
 
-### Paso 4: Selección de los perfiles de producto {#ims-migration-step-4}
+### Paso 4: Select de los perfiles de producto {#ims-migration-step-4}
 
 Como se describe en la sección Requisitos previos, debe asignar los perfiles de producto adecuados para que los utilice el proyecto. En este paso, debe seleccionar los perfiles de producto que se utilizarán en la cuenta técnica que se está creando.
 
@@ -131,7 +137,7 @@ En la pantalla del proyecto, haga clic en **[!UICONTROL + Add to Project]** y el
 
 ![Página de la API de Adobe Campaign con el menú Agregar a proyecto abierto que muestra la API, el evento y el complemento.](assets/do-not-localize/ims-updates-04.png)
 
-En la pantalla **Agregar una API**, desplácese hacia abajo para encontrar la tarjeta **API de administración de E/S**. Selecciónelo haciendo clic en la casilla de verificación que aparece al pasar el ratón por encima de la tarjeta. Luego haz clic en **Siguiente** en la parte inferior de la pantalla.
+En la pantalla **Agregar una API**, desplácese hacia abajo para encontrar la tarjeta **API de administración de E/S**. Select haciendo clic en la casilla de verificación que aparece al pasar el ratón por encima de la tarjeta. Luego haz clic en **Siguiente** en la parte inferior de la pantalla.
 
 ![Agregue una pantalla API con la tarjeta API de administración de E/S seleccionada y el botón Siguiente.](assets/do-not-localize/ims-updates-05.png)
 

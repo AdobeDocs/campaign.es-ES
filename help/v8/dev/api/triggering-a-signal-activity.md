@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # Activación de una actividad de señal {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a realizar una petición GET para recuperar la URL de déclencheur y una petición POST con los atributos de origen y parámetros para que pueda integrar fácilmente las automatizaciones de Campaign con su sistema externo.
+
+>[!ENDSHADEBOX]
 
 En un flujo de trabajo de Adobe Campaign Standard, puede haber una o más actividades **External signal**. Estas actividades son &quot;oyentes&quot; que esperan a activarse.
 
@@ -118,7 +124,7 @@ Para almacenar en déclencheur una actividad de señal, realice una petición PO
 -d    "audience":"audience",
 -d    "email":"anna.varney@mail.com",
 -d    "template":"05",
--d    "contentURL":"http://www.adobe.com/es",
+-d    "contentURL":"http://www.adobe.com",
 -d    "test":"true",
 -d    "segmentCode":"my segment",
 -d    "attribute":"2019-04-03 08:17:19.100Z"}

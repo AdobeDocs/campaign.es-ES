@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 29%
+source-wordcount: '1026'
+ht-degree: 28%
 ---
 # Creación de una audiencia en una lista {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una lista de contactos, convertir contactos filtrados en una lista y crear una lista con un flujo de trabajo para poder crear un conjunto estático de contactos para segmentar en las acciones de envío.
+
+>[!ENDSHADEBOX]
 
 Utilice las listas de Campaign para crear y organizar sus audiencias.
 
@@ -44,7 +51,7 @@ Puede crear una lista con la actividad **Actualizar lista** en un flujo de traba
 
 Vea este vídeo para obtener más información sobre la administración de listas en Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426458?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/334909?quality=12)
 
 
 ## Creación de una lista de contactos {#create-a-list-of-contacts}
@@ -85,15 +92,15 @@ Puede seleccionar perfiles y añadirlos a una lista. Para realizar esto, siga lo
 
    ![Menú Acciones con la opción Asociar selección con una lista para los destinatarios seleccionados](assets/add-selection-to-a-list.png)
 
-1. Seleccione una lista existente o cree una nueva lista y haga clic en **[!UICONTROL Next]**.
+1. Select una lista existente o cree una lista nueva, y haga clic en **[!UICONTROL Next]**.
 
-   ![Seleccionar el paso de lista del Asistente para destinatarios y listas con una lista seleccionada y el botón Siguiente](assets/select-the-list.png)
+   ![Paso de lista de Select del Asistente para destinatarios y listas con una lista seleccionada y el botón Siguiente](assets/select-the-list.png)
 
 1. Haga clic en el botón **[!UICONTROL Start]**.
 
    ![Grabar en un paso de lista del asistente con la opción Volver a crear la lista y el botón Inicio](assets/record-a-list.png)
 
-Seleccione la opción **[!UICONTROL Recreate the list]** para eliminar el contenido existente de la lista y optimizar la creación de la lista (no se necesita ninguna consulta para comprobar si los perfiles ya están vinculados a la lista).
+Select cambió la opción **[!UICONTROL Recreate the list]** para eliminar el contenido existente de la lista y optimizar la creación de la lista (no se necesita ninguna consulta para comprobar si los perfiles ya están vinculados a la lista).
 
 Si desactiva la opción **[!UICONTROL No trace of this job is saved in the database]**, puede seleccionar (o crear) la carpeta de ejecución en la que se almacenará la información vinculada a este proceso.
 
@@ -108,7 +115,7 @@ Puede utilizar la actividad **[!UICONTROL List update]** para crear una lista o 
 
 En el ejemplo siguiente, se crea una lista de todos los destinatarios entre 25 y 40.
 
-1. Seleccione **[!UICONTROL Profiles and targets]** y **[!UICONTROL Targeting workflows]** y, a continuación, cree un nuevo flujo de trabajo desde el botón **[!UICONTROL Create]**.
+1. Select **[!UICONTROL Profiles and targets]** y **[!UICONTROL Targeting workflows]**; a continuación, cree un nuevo flujo de trabajo a partir del botón **[!UICONTROL Create]**.
 1. Escriba una etiqueta para este flujo de trabajo, por ejemplo &#39;25-40 contactos&#39;, agregue una descripción y haga clic en **[!UICONTROL Next]**.
 
    ![Nuevo cuadro de diálogo de flujo de trabajo en flujos de trabajo de segmentación con la etiqueta y la descripción completadas para 25-40 contactos](assets/targeting-wf-sample.png)
@@ -130,8 +137,8 @@ En el ejemplo siguiente, se crea una lista de todos los destinatarios entre 25 y
 
 1. Introduzca una etiqueta para la actividad.
 1. Seleccione la opción **[!UICONTROL Create the list if necessary (Computed name)]** para mostrar que la lista se cree una vez que se haya ejecutado el primer flujo de trabajo y se haya actualizado con las siguientes ejecuciones.
-1. Seleccione una carpeta e introduzca una etiqueta para la lista.
-1. Seleccione **[!UICONTROL Database of the targeting dimension]** para almacenar la tabla.
+1. Select crea una carpeta e introduce una etiqueta para la lista.
+1. Select **[!UICONTROL Database of the targeting dimension]** para almacenar la tabla.
 1. Deje activada la opción **[!UICONTROL Purge the list if it exists (otherwise add to the list)]** para eliminar destinatarios que no coincidan con los criterios de objetivo y para insertar los nuevos en la lista.
 1. También deje la opción **[!UICONTROL Create or use a list with its own table]** marcada.
 1. Deje la opción **[!UICONTROL Generate an outbound transition]** sin marcar.

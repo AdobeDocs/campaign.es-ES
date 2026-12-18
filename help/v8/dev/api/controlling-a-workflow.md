@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # Control de un flujo de trabajo {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo iniciar, pausar, reanudar y detener un flujo de trabajo con una petición POST que contenga el ID de flujo de trabajo para que pueda controlar un flujo de trabajo directamente desde la API de REST.
+
+>[!ENDSHADEBOX]
 
 Puede controlar un flujo de trabajo directamente desde la API de REST, a través de una petición POST que contenga el ID de flujo de trabajo y el comando de ejecución requerido:
 

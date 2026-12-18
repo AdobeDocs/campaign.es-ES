@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1153'
-ht-degree: 44%
+source-wordcount: '1188'
+ht-degree: 43%
 ---
 # Trabajo con plantillas de envío {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a duplicar una plantilla integrada, convertir una entrega, crear una plantilla desde cero y usar plantillas para poder reutilizar una configuración con el fin de facilitar y estandarizar la implementación.
+
+>[!ENDSHADEBOX]
 
 ## Introducción a las plantillas de envío
 
@@ -85,7 +92,7 @@ La forma más sencilla de crear una plantilla de envíos es duplicar y personali
 Para duplicar una plantilla de envíos, siga estos pasos:
 
 1. Vaya a **[!UICONTROL Resources > Templates > Delivery templates]** en el explorador de Adobe Campaign.
-1. Seleccione una plantilla de envíos integrada. Las plantillas integradas aparecen en negrita en la lista.
+1. Select es una plantilla de envíos integrada. Las plantillas integradas aparecen en negrita en la lista.
 1. Haga clic con el botón derecho y seleccione **[!UICONTROL Duplicate]**.
 
    ![Lista de plantillas de envío con el menú contextual abierto y Duplicado seleccionado en una plantilla integrada](assets/duplicate-built-in-template.png)
@@ -104,7 +111,7 @@ Puede convertir un envío en una plantilla y usarla con las nuevas acciones de e
 
 Para convertir un envío en una plantilla, siga los pasos a continuación:
 
-1. Seleccione la entrega en la lista de entrega, a la que se puede acceder mediante el nodo **[!UICONTROL Campaign management]** del explorador de Campaign.
+1. Select realizó la entrega desde la lista de entrega, a la que se puede acceder mediante el nodo **[!UICONTROL Campaign management]** del explorador de Campaign.
 
 1. Haga clic con el botón derecho y seleccione **[!UICONTROL Actions > Save as template...]**.
 
@@ -152,11 +159,11 @@ Seleccione la plantilla de envíos que va a utilizar y haga clic en **[!UICONTRO
 
 ### Ejecución de una plantilla {#execute-a-template}
 
-Puede iniciar la ejecución de una plantilla directamente desde la lista de plantillas sin tener que crear primero una entrega. La plantilla de envío se puede ejecutar manualmente, como se detalla a continuación, o activarse mediante un evento (ejecutado a una hora determinada, cuando un archivo está disponible en el servidor, etc.), como se explica en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/wf-activities/action-activities/delivery).
+Puede iniciar la ejecución de una plantilla directamente desde la lista de plantillas sin tener que crear primero una entrega. La plantilla de envío se puede ejecutar manualmente, como se detalla a continuación, o activarse mediante un evento (ejecutado a una hora determinada, cuando un archivo está disponible en el servidor, etc.), como se explica en [esta sección](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/delivery).
 
 Para ejecutar una plantilla manualmente, siga estos pasos:
 
-1. Seleccione la plantilla que desea ejecutar y haga clic con el botón derecho del ratón. Seleccione **[!UICONTROL Actions>Execute the delivery template...]**.
+1. Select selecciona la plantilla que se va a ejecutar y hace clic con el botón derecho. Seleccione **[!UICONTROL Actions>Execute the delivery template...]**.
 
    También puede usar **[!UICONTROL File>Actions>Execute the delivery template...]**.
 
@@ -172,18 +179,18 @@ Esta acción genera una entrega en la carpeta asociada a la plantilla. El nombre
 
 En el siguiente vídeo se muestra cómo configurar una plantilla para un envío ad hoc.
 
->[!VIDEO](https://video.tv.adobe.com/v/3409244?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342082?quality=12)
 
 ### Configuración de propiedades de plantillas de envíos
 
 El siguiente vídeo muestra cómo configurar las propiedades de las plantillas de envíos y explica cada propiedad en detalle.
 
->[!VIDEO](https://video.tv.adobe.com/v/3443404?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12)
 
 ### Implementación de una plantilla de envíos ad-hoc
 
 En este vídeo se explica cómo implementar una plantilla de envíos de correo electrónico ad-hoc, y se explica la diferencia entre un envío de correo electrónico y un flujo de trabajo de envío.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444960?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12)
 
-Puede encontrar disponibles más vídeos de procedimientos para Campaign [aquí](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=es){target="_blank"}.
+Puede encontrar disponibles más vídeos de procedimientos para Campaign [aquí](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}.

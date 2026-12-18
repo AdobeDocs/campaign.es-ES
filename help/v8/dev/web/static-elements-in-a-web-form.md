@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
-ht-degree: 76%
+source-wordcount: '1403'
+ht-degree: 74%
 ---
 # Elementos estáticos de un formulario web{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a insertar contenido, vínculos e imágenes de HTML, personalizar contenido de HTML y utilizar variables de texto para que pueda definir el texto de los formularios web solo una vez y administrar las traducciones mediante la herramienta de traducción integrada.
+
+>[!ENDSHADEBOX]
 
 Puede incluir elementos con los que el usuario no interactúa en las páginas del formulario; son elementos estáticos como imágenes, contenido HTML, barras horizontales o un vínculo de hipertexto. Estos elementos se crean mediante el primer botón de la barra de herramientas, seleccionando **[!UICONTROL Static elements]**.
 
@@ -77,7 +81,7 @@ Para añadir un vínculo de hipertexto, vaya a **[!UICONTROL Static elements]** 
 ![Propiedades del vínculo: etiqueta, acción establecida en dirección URL, dirección URL de mailto, ventana, información sobre herramientas y configuración de visualización](assets/s_ncs_admin_survey_add_link.png)
 
 * **[!UICONTROL Label]** es el contenido del vínculo de hipertexto tal como muestra en la página del formulario.
-* **[!UICONTROL URL]** es la dirección deseada, por ejemplo: [https://www.adobe.com/es](https://www.adobe.com/es) para un sitio web o [info@adobe.com](mailto:info@adobe.com) para enviar un mensaje.
+* **[!UICONTROL URL]** es la dirección deseada, por ejemplo: [https://www.adobe.com](https://www.adobe.com) para un sitio web o [info@adobe.com](mailto:info@adobe.com) para enviar un mensaje.
 * El campo **[!UICONTROL Window]** permite seleccionar el modo de visualización para el vínculo en el caso de un sitio. Puede decidir abrir el vínculo en una nueva ventana, en la ventana actual o en otra ventana.
 * Puede añadir una descripción emergente sobre herramientas, como se muestra a continuación:
 
@@ -152,7 +156,7 @@ En nuestro ejemplo, el nombre y los apellidos del destinatario se almacenan en u
 
 Esto produce el resultado siguiente:
 
-![Formulario página 2 de 2 saludando al destinatario por nombre y marca, con Seleccione su modelo y el Año de sus listas de automóviles](assets/s_ncs_admin_survey_tag_ctx_2.png)
+![Forma página 2 de 2 saludando al destinatario por nombre y marca, con Select tu modelo y el Año de tus listas de autos](assets/s_ncs_admin_survey_tag_ctx_2.png)
 
 ### Uso de las variables de texto {#using-text-variables}
 

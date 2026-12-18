@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
-ht-degree: 78%
+source-wordcount: '905'
+ht-degree: 74%
 ---
 # Caso práctico: Crear un envío de correo electrónico{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a diseñar una entrega por correo electrónico con el Editor de contenido digital seleccionando contenido, diseñando el mensaje y agregando un vínculo de página espejo para que los destinatarios puedan ver el contenido de la entrega en un explorador web.
+
+>[!ENDSHADEBOX]
 
 En este caso de uso, aprenderá los pasos para diseñar una entrega por correo electrónico con el Editor de contenido digital (DCE) de Adobe Campaign.
 
@@ -60,7 +64,7 @@ El objetivo final es crear una entrega con una plantilla personalizada que conte
 
 ## Paso 1: Creación de una entrega {#step-1---creating-a-delivery}
 
-Para crear un nuevo envío, coloque el cursor en la pestaña **Campaigns** y haga clic en **Deliveries**. Después, haga clic en el botón **Crear** situado encima de la lista de envíos existentes. Para obtener más información sobre la creación de envíos, consulte [esta página](https://experienceleague.adobe.com/es/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}.
+Para crear un nuevo envío, coloque el cursor en la pestaña **Campaigns** y haga clic en **Deliveries**. Después, haga clic en el botón **Crear** situado encima de la lista de envíos existentes. Para obtener más información sobre la creación de envíos, consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}.
 
 ![Lista de envíos en la pestaña Campañas con el botón Crear usado para iniciar un nuevo envío.](assets/delivery_step_1.png)
 

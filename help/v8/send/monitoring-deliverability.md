@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 57%
+source-wordcount: '616'
+ht-degree: 53%
 ---
 # Monitorización de la capacidad de entrega{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las herramientas de monitorización de capacidad de envío, como el procesamiento de la bandeja de entrada, las estadísticas de difusión y las pruebas de SpamAssassin, y aplique directrices de monitorización para poder rastrear las métricas de calidad de datos y reputación que pueden afectar a su capacidad de envío.
+
+>[!ENDSHADEBOX]
 
 A continuación, encontrará detalles sobre las herramientas de monitorización que proporciona Adobe Campaign, así como algunas directrices adicionales para aprovechar las funciones que ofrece para monitorizar la capacidad de entrega de su plataforma.
 
@@ -74,7 +80,7 @@ Use [SpamAssassin](spamassassin.md) para probar el contenido del correo electró
 
 >[!NOTE]
 >
->El Panel de control de Campaign está disponible para los usuarios de Cloud Services administrados de Campaign v8. Más información sobre el [Panel de control](../config/self-service.md).
+>El Panel de control de Campaign está disponible para los usuarios de Managed Cloud Services de Campaign v8. Más información sobre el [Panel de control](../config/self-service.md).
 
 El [Panel de control de Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=es){target="_blank"} de Campaign proporciona funciones de supervisión para la capacidad de entrega, incluida la administración de subdominios y certificados, la supervisión de perfiles activos y las métricas de latencia y rendimiento de entrega.
 

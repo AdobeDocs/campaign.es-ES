@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 76%
+source-wordcount: '237'
+ht-degree: 67%
 ---
 # Administración de las plantillas de oferta{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una plantilla de oferta y a duplicar una existente para que la plantilla se ofrezca al crear una oferta.
+
+>[!ENDSHADEBOX]
 
 Las plantillas de oferta se entregan ya listas para usar en Adobe Campaign. Puede utilizarlas después de crear sus ofertas, duplicar o adaptar la configuración a sus necesidades. También puede crear sus propias plantillas. Las ofertas de plantilla se almacenan en la carpeta **Recursos** > **Plantillas** > **Plantillas de oferta**.
 

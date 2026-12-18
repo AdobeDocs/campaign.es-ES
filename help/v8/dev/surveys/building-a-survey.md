@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
-ht-degree: 76%
+source-wordcount: '1033'
+ht-degree: 73%
 ---
 # Diseño de una encuesta{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una encuesta, agregar campos y configurar controles de opción múltiple y contenedores de preguntas para que pueda poner la encuesta a disposición de los usuarios y recopilar y archivar respuestas en la base de datos.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

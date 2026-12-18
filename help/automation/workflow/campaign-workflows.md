@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 59%
+source-wordcount: '165'
+ht-degree: 46%
 ---
 # Flujos de trabajo de la campaña {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear flujos de trabajo desde la pestaña Targeting and workflows de una campaña y búsquelos en el nodo Campaign workflows para poder crear y configurar envíos para todos los canales disponibles.
+
+>[!ENDSHADEBOX]
 
 Para cada campaña se pueden crear flujos de trabajo que se ejecutan desde la pestaña **[!UICONTROL Targeting and workflows]**. Estos flujos de trabajo son específicos de la campaña.
 

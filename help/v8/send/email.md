@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 22%
+source-wordcount: '740'
+ht-degree: 21%
 ---
 # Diseño y envío de correos electrónicos
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un envío de correo electrónico con datos personalizados, un vínculo rastreado y una página espejo, y después pruébelo y valide para que pueda enviar correos electrónicos personalizados a la población objetivo.
+
+>[!ENDSHADEBOX]
 
 Con Adobe Campaign, cree envíos de correo electrónico para enviar correos electrónicos personalizados al público destinatario. [Más información](../send/send.md)
 
@@ -59,7 +65,7 @@ En el siguiente ejemplo, se muestran los pasos para diseñar una entrega de corr
 
    ![Lista de envíos en la pestaña Campañas con el nodo Envíos y el botón Crear resaltado](assets/delivery_step_1.png)
 
-1. **Seleccione la plantilla**
+1. **Select cambió la plantilla**
 
    Seleccione una plantilla de envío y asigne un nombre a la entrega. Este nombre solo está visible para los usuarios de la consola de Adobe Campaign y no para los destinatarios. Sin embargo, este título se muestra en la lista de envíos. Haga clic **[!UICONTROL Continue]**.
 
@@ -117,7 +123,7 @@ Aprenda a crear un flujo de trabajo para importar un contenido de correo electr�
 >
 >* [Crear un envío](../start/create-message.md)
 >* [Crear y usar una plantilla de correo electrónico](create-templates.md)
->* [Seleccione la audiencia de su correo electrónico](../audiences/gs-audiences.md)
+>* [Select envía a la audiencia de tu correo electrónico](../audiences/gs-audiences.md)
 >* [Validar una entrega y enviar pruebas](preview-and-proof.md)
 >* [Configurar y realizar la entrega](configure-and-send.md)
 >* [Prácticas recomendadas sobre los envíos](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/delivery-best-practices.html?lang=es){target="_blank"}

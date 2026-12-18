@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # Optimización del tiempo de envío y puntuación de participación predictiva{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra lo que los modelos de optimización del tiempo de envío predictivo y puntuación de participación predictiva ofrecen a los clientes de Managed Cloud Services para que pueda predecir los tiempos de envío óptimos y la probabilidad de que un destinatario interactúe con un mensaje o se excluya.
+
+>[!ENDSHADEBOX]
 
 Con la tecnología de IA y aprendizaje automático, la optimización del tiempo de envío y la puntuación de participación predictiva de Adobe Campaign pueden analizar y predecir las tasas abiertas, los tiempos de envío óptimos y la probable reproducción basada en las métricas de participación históricas.
 

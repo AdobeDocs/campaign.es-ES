@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 99%
+source-wordcount: '1241'
+ht-degree: 96%
 ---
 # Configuración de eventos para la implementación personalizada {#events}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a procesar eventos en JavaScript, almacenarlos en una tabla de eventos de canalización y reconciliarlos con destinatarios para que pueda habilitar campañas de marketing para clientes de destino y enriquecer correos electrónicos con déclencheur.
+
+>[!ENDSHADEBOX]
 
 Algunas partes de esta configuración tienen un desarrollo personalizado y requieren lo siguiente:
 

@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '770'
-ht-degree: 95%
+source-wordcount: '803'
+ht-degree: 91%
 ---
 # Control del contenido de los mensajes{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seguir las reglas de contenido de mensajes para la dirección del remitente, personalización, vínculo de no participación, procesamiento de la bandeja de entrada y SpamAssassin, de modo que pueda mejorar la tasa de envío de correo electrónico.
+
+>[!ENDSHADEBOX]
 
 Para asegurarse de que los mensajes de correo electrónico llegan a los destinatarios y mejoran la tasa de envío de correo electrónico, deben respetar una serie de reglas. De lo contrario, el contenido de ciertos mensajes puede detectarse como correo no deseado. Adobe Campaign proporciona varias herramientas para que el contenido cumpla con estas reglas.
 

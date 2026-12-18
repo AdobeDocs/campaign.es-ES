@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 37%
+source-wordcount: '767'
+ht-degree: 35%
 ---
 # Acceso de datos federado (FDA){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conectar Campaign a bases de datos externas con el conector de FDA, aplicar las prácticas recomendadas y las limitaciones, y utilizar datos externos en flujos de trabajo sin afectar a los datos de la base de datos de Campaign Cloud.
+
+>[!ENDSHADEBOX]
 
 Utilice el conector FDA (Acceso de datos federado) para conectar Campaign a una o más **bases de datos externas** y procesar la información almacenada en ellas sin afectar a los datos de la base de datos en la nube de Campaign. A continuación, puede acceder a datos externos sin cambiar la estructura de los datos de Adobe Campaign.
 
@@ -41,7 +48,7 @@ Utilice el conector FDA (Acceso de datos federado) para conectar Campaign a una 
 >
 >* En el contexto de una implementación [Enterprise (FDAC) deployment](../../v8/architecture/enterprise-deployment.md), hay una cuenta externa específica disponible para administrar la comunicación entre la base de datos local de Campaign y la base de datos en la nube de Snowflake. Adobe ha configurado esta cuenta externa para usted y **no debe** modificarse.
 >
->* Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar sus bases de datos externas con Campaign.
+>* Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar sus bases de datos externas con Campaign.
 
 
 ## Prácticas recomendadas y limitaciones
@@ -86,8 +93,8 @@ También puede definir directamente una conexión con una base de datos externa 
 Por ejemplo, en la actividad **[!UICONTROL Query]**, puede definir una conexión temporal con una base de datos externa de la siguiente manera:
 
 1. Abra la actividad y haga clic en **[!UICONTROL Add data...]**
-1. Seleccionar las opciones de **[!UICONTROL External data]**
-1. Seleccione la opción **[!UICONTROL Locally defining the data source]**
+1. Select las opciones de **[!UICONTROL External data]**
+1. Select la opción **[!UICONTROL Locally defining the data source]**
 1. Seleccionar el motor de base de datos de objetivo en la lista desplegable. Introducir el nombre del servidor y especificar los parámetros de autenticación. Especificar también el nombre de la base de datos externa.
 1. Seleccionar la tabla en la que se almacenan los datos. Puede introducir el nombre de la tabla directamente en el campo correspondiente o hacer clic en el icono de edición para acceder a la lista de las tablas de la base de datos.
 1. Hacer clic en el botón **[!UICONTROL Add]** para definir uno o varios campos de reconciliación entre los datos de la base de datos externa y los datos de la base de datos de Adobe Campaign. Los iconos **[!UICONTROL Edit expression]** del **[!UICONTROL Remote field]** y el **[!UICONTROL Local field]** le proporcionan acceso a la lista de campos de cada una de las tablas.

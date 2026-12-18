@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '367'
-ht-degree: 74%
+source-wordcount: '400'
+ht-degree: 68%
 ---
 # Acerca de la simulación de ofertas{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una simulación con ajustes de ejecución, un ámbito y ejes de generación de informes para que pueda probar y refinar las propuestas de ofertas sin solicitar un destino por encima o por debajo.
+
+>[!ENDSHADEBOX]
 
 El módulo de **Simulation** permite probar la distribución de ofertas pertenecientes a una categoría o a un entorno antes de enviar la propuesta a los destinatarios.
 

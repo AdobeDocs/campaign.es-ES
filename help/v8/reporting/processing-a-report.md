@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '836'
-ht-degree: 100%
+source-wordcount: '862'
+ht-degree: 96%
 ---
 # Administración y configuración del informe de análisis {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a guardar un informe de análisis, configurar sus opciones de diseño y gráfico, y archivar análisis para almacenar datos y comparar resultados de informes.
+
+>[!ENDSHADEBOX]
 
 ## Guardado de un informe de análisis {#saving-an-analysis-report}
 

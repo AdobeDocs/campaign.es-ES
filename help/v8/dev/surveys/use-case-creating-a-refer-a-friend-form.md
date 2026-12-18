@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
-ht-degree: 71%
+source-wordcount: '862'
+ht-degree: 67%
 ---
 # Caso de uso: Creación de un formulario de referencia{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un formulario web con un bloque de recomendación, a vincular al referente al destinatario secundario en un script y a enviar un mensaje al destinatario secundario para que pueda permitir que los destinatarios indiquen a un amigo por correo electrónico.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -101,7 +107,7 @@ Para configurar y crear el bloque de recomendación, siga estos pasos:
 
    * Seleccione la tabla de visitantes como asignación de destino.
 
-     ![Cuadro de diálogo Seleccionar destino con Visitantes (nms:visitor) seleccionados como asignación de destino de la entrega](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     ![Cuadro de diálogo de Select Target con Visitantes (nms:visitor) seleccionados como asignación de destino de la entrega](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * La información de contacto del destinatario del reenvío, así como la información sobre el remitente del reenvío, se toma de la tabla del visitante. Se inserta mediante el botón de personalización.
 

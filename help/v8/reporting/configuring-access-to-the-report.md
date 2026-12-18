@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 100%
+source-wordcount: '819'
+ht-degree: 94%
 ---
 # Configuración del acceso al informe{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo establecer el contexto de visualización y la autorización de acceso, crear un vínculo a un informe, previsualizarlo y publicarlo para que pueda compartirlo con otros operadores y mostrarlo en la lista de informes disponibles.
+
+>[!ENDSHADEBOX]
 
 ## Contexto de visualización del informe {#report-display-context}
 

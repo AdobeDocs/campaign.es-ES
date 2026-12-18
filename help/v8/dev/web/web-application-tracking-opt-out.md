@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 82%
+source-wordcount: '781'
+ht-degree: 78%
 ---
 # Exclusión del seguimiento de aplicaciones web{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo configurar el banner de exclusión y establecer la cookie de exclusión mediante API para que pueda detener el seguimiento de los comportamientos web de los usuarios finales que excluyen el seguimiento de comportamiento mediante cookies o señalizaciones web.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign le permite detener el seguimiento en la web de los comportamientos de los usuarios finales que optan por no participar en él mediante cookies o señalizaciones web. Esta funcionalidad incluye la posibilidad de mostrar un banner para ofrecerle esta opción al usuario; se pueden añadir estos banners a las aplicaciones web o a las páginas de destino.
 

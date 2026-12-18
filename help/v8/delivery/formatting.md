@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1473'
-ht-degree: 98%
+source-wordcount: '1504'
+ht-degree: 96%
 ---
 # Formato{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear plantillas de JavaScript y hojas de estilo XSL, a hacer referencia a imágenes y a dar formato a fechas para que pueda generar una vista previa del documento de salida en cualquier momento.
+
+>[!ENDSHADEBOX]
 
 ## Plantillas JavaScript {#javascript-templates}
 
@@ -590,7 +596,7 @@ En el formulario, el campo para seleccionar la imagen se añade mediante la sigu
 
 >[!NOTE]
 >
->Para obtener más información sobre **[!UICONTROL Public resources]** y cómo configurarlos y utilizarlos, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
+>Para obtener más información sobre **[!UICONTROL Public resources]** y cómo configurarlos y utilizarlos, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
 
 ## Visualización de la fecha {#date-display}
 

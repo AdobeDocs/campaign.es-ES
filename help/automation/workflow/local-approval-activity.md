@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1640'
-ht-degree: 76%
+source-wordcount: '1680'
+ht-degree: 74%
 ---
 # Uso de la actividad de aprobación local{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una plantilla de distribución de datos, generar el flujo de trabajo de segmentación con actividades Local approval y Wait, y realizar un seguimiento de las tareas de aprobación para poder configurar un proceso de aprobación de destinatarios antes de realizar la entrega.
+
+>[!ENDSHADEBOX]
 
 La actividad **[!UICONTROL Local approval]** integrada en un flujo de trabajo de objetivo permite configurar un proceso de aprobación del destinatario antes de realizar la entrega.
 

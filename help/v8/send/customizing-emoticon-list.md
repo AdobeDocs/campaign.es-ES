@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
-ht-degree: 78%
+source-wordcount: '568'
+ht-degree: 73%
 ---
 # Personalización de la lista de emoticonos {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo agregar un nuevo emoticono a la enumeración de la lista de emoticonos y elegir su orden de visualización para que pueda disponer de emoticonos adicionales en la ventana Insertar emoticono de los envíos.
+
+>[!ENDSHADEBOX]
 
 La lista de emoticonos que se muestra en la ventana emergente se rige por una enumeración que permite mostrar valores en una lista para restringir las opciones que el usuario tiene para un campo determinado.
 El orden de lista de emoticonos se puede personalizar y también se pueden añadir otros emoticonos a la lista.

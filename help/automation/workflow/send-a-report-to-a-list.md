@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 32%
+source-wordcount: '834'
+ht-degree: 30%
 ---
 # Envío de un informe a una lista{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una lista de destinatarios, una plantilla de envíos y un flujo de trabajo para que pueda generar el informe de indicadores de seguimiento en formato PDF todos los meses y enviarlo a una lista de destinatarios.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla cómo generar un informe mensual preestablecido de **[!UICONTROL Tracking indicators]** en formato PDF y cómo enviarlo a una lista de destinatarios.
 

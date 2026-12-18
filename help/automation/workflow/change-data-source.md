@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '355'
-ht-degree: 14%
+source-wordcount: '391'
+ht-degree: 12%
 ---
 # Cambio de la fuente de datos {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a mover la tabla de trabajo a la base de datos local de Campaign predeterminada y a volver a la base de datos en la nube para poder administrar los datos en diferentes fuentes de datos con más flexibilidad.
+
+>[!ENDSHADEBOX]
 
 Utilice la actividad **[!UICONTROL Change data source]** para cambiar el origen de datos de una [tabla de trabajo del flujo de trabajo](use-workflow-data.md#work-table). Esta actividad proporciona más flexibilidad para administrar datos en diferentes fuentes de datos, como el acceso de datos federado (FDA), la base de datos en la nube de Campaign (FDAC) y la base de datos local de Campaign.
 

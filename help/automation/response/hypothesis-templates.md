@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
-ht-degree: 76%
+source-wordcount: '1864'
+ht-degree: 75%
 ---
 # Plantillas de hipótesis{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una plantilla de hipótesis y establecer su configuración de ejecución, transacciones y ámbito para que pueda definir el contexto para medir las reacciones, ya sea para una entrega o para una oferta.
+
+>[!ENDSHADEBOX]
 
 ## Creación de un modelo de hipótesis {#creating-a-hypothesis-model}
 
@@ -134,7 +138,7 @@ La pestaña **[!UICONTROL General]** de la plantilla también permite especifica
 
 ### Transacciones {#transactions}
 
-Esta pestaña contiene los distintos campos y tablas que permiten guardar el historial de reacciones del destinatario en términos de transacciones. Consulte esta [sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} para obtener más información sobre las tablas dedicadas a la gestión de respuestas.
+Esta pestaña contiene los distintos campos y tablas que permiten guardar el historial de reacciones del destinatario en términos de transacciones. Consulte esta [sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} para obtener más información sobre las tablas dedicadas a la gestión de respuestas.
 
 * **[!UICONTROL Schema (reaction log storage)]**: seleccione la tabla de limpieza del destinatario. La tabla predeterminada de Adobe Campaign es **NmsRemaMatchRcp**.
 * **[!UICONTROL Transaction schema]**: elija la tabla a la que se referirán las hipótesis, es decir, la transacción o la tabla de compras.
@@ -225,11 +229,11 @@ En este ejemplo, vamos a crear una plantilla de hipótesis para una entrega de c
 
 1. En la pestaña **[!UICONTROL Transactions]**, seleccione la tabla de reacciones de destinatarios.
 
-   ![Ficha Transactions con el cuadro de diálogo Seleccionar un esquema y las reacciones del esquema de destinatarios seleccionado.](assets/response_hypothesis_model_example_006.png)
+   ![Ficha Transactions con el cuadro de diálogo Select a Schema y las reacciones del esquema de destinatarios seleccionado.](assets/response_hypothesis_model_example_006.png)
 
 1. En el campo **[!UICONTROL Transactions schema]**, seleccione la tabla de compra.
 
-   ![Ficha Transacciones con el cuadro de diálogo Seleccionar un documento filtrado en compras y Compras seleccionadas.](assets/response_hypothesis_model_example_007.png)
+   ![Ficha de transacciones con el cuadro de diálogo de Select a document filtrado en compras y compras seleccionadas.](assets/response_hypothesis_model_example_007.png)
 
 1. Seleccione las líneas de compra en el campo **[!UICONTROL Querying schema]**.
 
@@ -237,13 +241,13 @@ En este ejemplo, vamos a crear una plantilla de hipótesis para una entrega de c
 
 1. Seleccione los destinatarios vinculados a la tabla de compra.
 
-   ![Seleccione un cuadro de diálogo de expresión para vincular a personas con el vínculo de destinatario seleccionado en Compra.](assets/response_hypothesis_model_example_009.png)
+   ![Select muestra un cuadro de diálogo de expresión para Vínculo a personas con el vínculo de Destinatario seleccionado en Compra.](assets/response_hypothesis_model_example_009.png)
 
 1. Seleccione el campo vinculado a la fecha de compra.
 
    Esto permite definir un intervalo de tiempo para hipótesis. Este paso no es obligatorio; sin embargo, es recomendable.
 
-   ![Seleccione un cuadro de diálogo de expresión para la fecha de transacción con el campo Fecha de compra seleccionado.](assets/response_hypothesis_model_example_010.png)
+   ![Select creó un cuadro de diálogo de expresión para la fecha de transacción con el campo Fecha de compra seleccionado.](assets/response_hypothesis_model_example_010.png)
 
 1. Configure el periodo de cálculo de 5 a 25 días.
 

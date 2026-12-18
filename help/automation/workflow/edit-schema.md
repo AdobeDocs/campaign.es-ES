@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '149'
-ht-degree: 77%
+source-wordcount: '184'
+ht-degree: 62%
 ---
 # Edición del esquema{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a cambiar el nombre de las columnas de salida, modificar su contenido y crear combinaciones a través de la pestaña Vínculos con la actividad Editar esquema para poder normalizar la estructura de datos en un flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 En el flujo de trabajo, los datos se pueden transformar, normalizar y, si es necesario, ampliar utilizando la actividad **[!UICONTROL Edit schema]**. Se suele utilizar para normalizar la estructura de datos: puede cambiar el nombre de las columnas de salida o modificar su contenido, por ejemplo, calculando los valores promedio de un campo o agregados.
 

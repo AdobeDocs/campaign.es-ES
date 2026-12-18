@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1246'
-ht-degree: 77%
+source-wordcount: '1288'
+ht-degree: 75%
 ---
 # Creación de una lista de resumen{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo cargar un archivo, enriquecer los datos mediante un vínculo a una tabla de referencia, actualizar la base de datos después de una reconciliación y crear una lista de resumen para poder crear una vista global de los datos enriquecidos.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla la creación de un flujo de trabajo que, después de recopilar archivos y luego de varios enriquecimientos, permite crear una lista de resumen. El ejemplo se basa en una lista de contactos que realizaron compras en una tienda.
 
@@ -99,7 +105,7 @@ Añada la actividad de enriquecimiento y configúrela como se indica a continuac
 
 1. Haga clic en **[!UICONTROL Add data]**, luego seleccione la opción **[!UICONTROL A link]**.
 
-   ![Seleccione el tipo de datos que desea agregar en la ventana con la opción A link seleccionada.](assets/uc2_enrich_enrich2.png)
+   ![Select especifica el tipo de datos que se agregará a la ventana con la opción A link seleccionada.](assets/uc2_enrich_enrich2.png)
 
 1. Seleccione la opción **[!UICONTROL Define a collection]**.
 1. Seleccione el esquema “Stores” como objetivo.
@@ -160,7 +166,7 @@ El propósito de este segundo enriquecimiento es crear un agregado en el esquema
 1. Haga clic en la opción **[!UICONTROL Data linked to the filtering dimension]** de la ventana **[!UICONTROL Select fields to add]**.
 1. Seleccione el nodo **[!UICONTROL Purchases]** y haga clic en **[!UICONTROL Next]**.
 
-   ![Seleccione campos para agregar una ventana con datos vinculados a la dimensión de filtrado seleccionada y el nodo Purchases resaltado.](assets/uc2_enrich_enrich9.png)
+   ![Campos de Select para agregar una ventana con datos vinculados a la dimensión de filtrado seleccionada y el nodo Purchases resaltado.](assets/uc2_enrich_enrich9.png)
 
 1. Cambie el campo **[!UICONTROL Collected data]** seleccionando la opción **[!UICONTROL Aggregates]**.
 

@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
-ht-degree: 91%
+source-wordcount: '1214'
+ht-degree: 88%
 ---
 # Iniciar, pausar y detener un flujo de trabajo {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo iniciar, pausar, detener y reiniciar un flujo de trabajo desde la barra de herramientas Acciones, siga las prácticas recomendadas de ejecución del flujo de trabajo para mejorar la estabilidad de la instancia y utilice el menú contextual.
+
+>[!ENDSHADEBOX]
 
 Un flujo de trabajo siempre se inicia manualmente. Cuando se inicia, no obstante, puede permanecer inactivo según la información especificada mediante un planificador (consulte [Scheduler](scheduler.md)) o una planificación de actividad.
 

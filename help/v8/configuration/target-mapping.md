@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # Asignación de destino{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear los esquemas vinculados a su tabla personalizada, ejecutar el asistente de creación de asignaciones de destino y utilizar la asignación como destino de una entrega para poder utilizar su tabla personalizada.
+
+>[!ENDSHADEBOX]
 
 La creación de asignaciones de destino es necesaria en dos casos:
 
@@ -50,7 +56,7 @@ Para ello, siga los siguientes pasos:
 
 1. Cree un nuevo esquema de datos que integre los campos de la tabla personalizada que desea utilizar.
 
-   Para obtener más información, consulte [Referencia de esquema (xtk:srcSchema)](https://experienceleague.adobe.com/es/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+   Para obtener más información, consulte [Referencia de esquema (xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
    En nuestro ejemplo, crearemos un esquema de cliente, una tabla muy sencilla que contiene los siguientes campos: ID, nombre, apellidos, dirección de correo electrónico, número de teléfono móvil. El objetivo es poder enviar alertas por correo electrónico o SMS a las personas almacenadas en esta tabla.
 
@@ -139,6 +145,6 @@ Para ello, siga los siguientes pasos:
 Existen dos formas de utilizar el nuevo esquema como destinatario de un envío:
 
 * Cree una o más plantillas de envío basadas en la asignación
-* Seleccione la asignación directamente durante la selección del destino al crear una entrega, como se muestra a continuación:
+* Asignación de Select directamente durante la selección del destino al crear una entrega, como se muestra a continuación:
 
 ![](assets/mapping_selection_ciblage.png)

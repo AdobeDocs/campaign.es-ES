@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
+source-wordcount: '383'
 ht-degree: 2%
 ---
 # Mecanismo de ensayo de API de Campaign
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un esquema personalizado, habilitar el mecanismo de ensayo y actualizar la estructura de la base de datos para que pueda mejorar el rendimiento redireccionando las API de ingesta a la base de datos local en una implementación empresarial (FDAC).
+
+>[!ENDSHADEBOX]
 
 En el contexto de una implementación [empresarial (FDAC)](enterprise-deployment.md), no se recomienda la limpieza de llamadas unitarias con respecto al rendimiento (latencia y concurrencia). A menos que esté enviando un volumen extremadamente bajo, se deben **usar las operaciones por lotes**. Para mejorar el rendimiento, las API de ingesta se redirigen a la base de datos local.
 

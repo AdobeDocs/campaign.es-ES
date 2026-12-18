@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 11%
 ---
 # Trabajo con Campaign y Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conectar Adobe Experience Manager as a Cloud Service, importar contenido de correo electrónico e importar recursos para que pueda administrar el contenido de sus envíos de correo electrónico directamente en Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 La integración entre Adobe Campaign y Adobe Experience Manager le permite gestionar el contenido de las entregas de los correos electrónicos y los formularios directamente en Adobe Experience Manager.
 
@@ -43,8 +49,8 @@ La integración entre Adobe Campaign y Adobe Experience Manager le permite gesti
 
 Con la interfaz de usuario web de Campaign, puede conectar su entorno de Adobe Experience Manager as a Cloud Service para centralizar el contenido. Una única fuente fiable para recursos y plantillas mantiene la coherencia de los mensajes de correo electrónico en todos los canales y evita la duplicación de contenido entre las dos soluciones.
 
-* **Assets**: administre sus recursos en Adobe Experience Manager Assets y reutilícelos directamente en el contenido de su correo electrónico. [Más información](https://experienceleague.adobe.com/es/docs/campaign-web/v8/integrations/aem-assets){target="_blank"}
-* **Plantillas**: cree y apruebe plantillas de correo electrónico en Adobe Experience Manager as a Cloud Service y, a continuación, utilícelas como plantillas de contenido en las entregas. [Más información](https://experienceleague.adobe.com/es/docs/campaign-web/v8/integrations/aem-content){target="_blank"}
+* **Assets**: administre sus recursos en Adobe Experience Manager Assets y reutilícelos directamente en el contenido de su correo electrónico. [Más información](https://experienceleague.adobe.com/en/docs/campaign-web/v8/integrations/aem-assets){target="_blank"}
+* **Plantillas**: cree y apruebe plantillas de correo electrónico en Adobe Experience Manager as a Cloud Service y, a continuación, utilícelas como plantillas de contenido en las entregas. [Más información](https://experienceleague.adobe.com/en/docs/campaign-web/v8/integrations/aem-content){target="_blank"}
 
 La conexión depende de una cuenta externa **[!UICONTROL AEM]** configurada en la consola del cliente. Ver [Cuentas externas](../config/external-accounts.md).
 
@@ -52,12 +58,12 @@ La conexión depende de una cuenta externa **[!UICONTROL AEM]** configurada en l
 
 Las secciones siguientes describen la integración en la consola del cliente de Campaign.
 
-[Obtenga más información acerca de Adobe Experience Manager en este documento](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignonpremise.html?lang=es#aem-and-adobe-campaign-integration-workflow){target="_blank"}.
+[Obtenga más información acerca de Adobe Experience Manager en este documento](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignonpremise.html#aem-and-adobe-campaign-integration-workflow){target="_blank"}.
 
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para integrar Adobe Experience Manager con Campaign.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para integrar Adobe Experience Manager con Campaign.
 
 ## Importación de contenido desde Adobe Experience Manager {#integrating-with-aem}
 
@@ -81,7 +87,7 @@ Esta integración puede utilizarse, por ejemplo, para crear un “newsletter” 
 
    ![Editor de páginas de newsletter con el menú Page information abierto y las propiedades abiertas resaltadas](assets/aem_authoring_3.png)
 
-1. Personalice el contenido del correo electrónico añadiendo componentes como, por ejemplo, campos de personalización de Adobe Campaign. Obtenga más información en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=es#editing-email-content){target="_blank"}.
+1. Personalice el contenido del correo electrónico añadiendo componentes como, por ejemplo, campos de personalización de Adobe Campaign. Obtenga más información en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html#editing-email-content){target="_blank"}.
 
 1. Cuando el correo electrónico esté listo, vaya al menú **[!UICONTROL Page information]** y haga clic en **[!UICONTROL Start workflow]**.
 
@@ -115,7 +121,7 @@ El boletín ya está listo y sincronizado en Adobe Campaign.
 
    ![Barra de herramientas de envío de correo electrónico de Campaign con el botón Sincronizar resaltado](assets/aem_authoring_8.png)
 
-1. Seleccione la entrega de AEM creada anteriormente en [!DNL Adobe Experience Manager] y confirme haciendo clic en **[!UICONTROL Ok]**.
+1. Select la entrega de AEM creada anteriormente en [!DNL Adobe Experience Manager] y confirme haciendo clic en **[!UICONTROL Ok]**.
 
    ![Sincronizar con el cuadro de diálogo de contenido de AEM que enumera los correos electrónicos de AEM aprobados con la fila de Newsletter seleccionada](assets/aem_authoring_11.png)
 
@@ -129,7 +135,7 @@ El correo electrónico está listo para enviarse a la audiencia.
 
 ## Importar recursos desde la biblioteca de Adobe Experience Manager Assets {#assets-library}
 
-También puede insertar recursos directamente desde su [!DNL Adobe Experience Manager Assets Library] mientras edita un mensaje de correo electrónico o una página de aterrizaje en Adobe Campaign. Esta funcionalidad se encuentra detallada en [Documentación de Adobe Experience Manager Assets](https://experienceleague.adobe.com/docs/experience-manager-65/content/assets/managing/manage-assets.html?lang=es){target="_blank"}.
+También puede insertar recursos directamente desde su [!DNL Adobe Experience Manager Assets Library] mientras edita un mensaje de correo electrónico o una página de aterrizaje en Adobe Campaign. Esta funcionalidad se encuentra detallada en [Documentación de Adobe Experience Manager Assets](https://experienceleague.adobe.com/docs/experience-manager-65/content/assets/managing/manage-assets.html){target="_blank"}.
 
 **Desde Adobe Experience Manager:**
 
@@ -137,7 +143,7 @@ También puede insertar recursos directamente desde su [!DNL Adobe Experience Ma
 
    ![Menú de navegación de AEM Assets con la opción Archivos resaltada](assets/aem_assets_1.png)
 
-1. Haga clic en **Crear** y luego en **Archivos** para importar el recurso en la **biblioteca de Adobe Experience Manager Assets**. Obtenga más información en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/assets/managing/manage-assets.html?lang=es#uploading-assets){target="_blank"}.
+1. Haga clic en **Crear** y luego en **Archivos** para importar el recurso en la **biblioteca de Adobe Experience Manager Assets**. Obtenga más información en [Documentación de Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/assets/managing/manage-assets.html#uploading-assets){target="_blank"}.
 
    ![Vista Archivos de AEM Assets con el menú Crear abierto y Archivos seleccionados para cargar un recurso](assets/aem_assets_2.png)
 
@@ -151,7 +157,7 @@ El recurso se ha cargado a la **biblioteca de Adobe Experience Manager Assets**.
 
    ![Lista de envíos de campaña en la pestaña Campañas con el botón Crear resaltado](assets/aem_assets_3.png)
 
-1. Seleccione una **plantilla de envíos** y asigne un nombre a la entrega.
+1. Select tiene **plantilla de envíos** y asigne un nombre a la entrega.
 
 1. Defina y personalice el contenido del mensaje. [Más información](../send/email.md)
 
@@ -163,10 +169,10 @@ El recurso se ha cargado a la **biblioteca de Adobe Experience Manager Assets**.
 
 1. Desde el icono **Image**, accede al menú **[!UICONTROL Select a shared asset]**.
 
-   ![Menú de imagen del editor de correo electrónico de Campaign con Seleccionar un recurso compartido resaltado](assets/aem_assets_4.png)
+   ![Menú de imagen del editor de correo electrónico de Campaign con Select como recurso compartido resaltado](assets/aem_assets_4.png)
 
-1. En la ventana de selección, selecciona una imagen de tu **biblioteca Adobe Experience Manager Assets** y, a continuación, **selecciona**.
+1. En la ventana de selección, selecciona una imagen de tu **biblioteca Adobe Experience Manager Assets** y luego **Select**.
 
-   ![Seleccione una ventana de recursos compartidos que enumere los archivos de biblioteca de AEM Assets con jogging-newsletter.jpg seleccionado](assets/aem_assets_5.png)
+   ![Select es una ventana de recursos compartidos que enumera archivos de biblioteca de AEM Assets con jogging-newsletter.jpg seleccionado](assets/aem_assets_5.png)
 
 El recurso se ha cargado a su envío de correo electrónico. Ahora puede especificar la audiencia de destino, confirmar la entrega y continuar enviándolo.

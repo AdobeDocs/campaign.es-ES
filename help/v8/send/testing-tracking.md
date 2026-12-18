@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 3%
 ---
 # Prueba del seguimiento de mensajes {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear y enviar una entrega de prueba, comprobar el flujo de trabajo y los registros de seguimiento y comprobar la pestaña Seguimiento de destinatarios para que pueda identificar y corregir los problemas de seguimiento antes de que la campaña se ponga en marcha.
+
+>[!ENDSHADEBOX]
 
 Antes de realizar el envío a toda la audiencia, es esencial probar la funcionalidad de seguimiento para asegurarse de que todos los vínculos funcionan correctamente y de que los datos de seguimiento se capturan correctamente. Este proceso de verificación le ayuda a identificar y corregir cualquier problema de seguimiento antes de que la campaña se ponga en marcha, lo que evita posibles problemas con las redirecciones de vínculos, el seguimiento de la carga de píxeles o la recopilación de datos.
 
@@ -85,11 +92,11 @@ Puede probar el seguimiento en páginas espejo, &quot;logs&quot; de correo elect
 1. Abra el flujo de trabajo **[!UICONTROL Tracking]**.
 1. Inicie el flujo de trabajo o haga clic con el botón derecho en la actividad **[!UICONTROL Scheduler]** y seleccione **[!UICONTROL Execute pending task now]**.
 1. Espere unos 30 segundos para que el flujo de trabajo procese los registros de seguimiento.
-1. Seleccione la ficha **[!UICONTROL Audit]** del flujo de trabajo. Asegúrese de que se encuentre al menos un registro de seguimiento. Haga clic en **[!UICONTROL Refresh]** si no ve ningún registro nuevo.
+1. Select usa la ficha **[!UICONTROL Audit]** del flujo de trabajo. Asegúrese de que se encuentre al menos un registro de seguimiento. Haga clic en **[!UICONTROL Refresh]** si no ve ningún registro nuevo.
 
 1. Compruebe los registros de seguimiento en el envío:
    * Volver a su envío
-   * Seleccione la ficha **[!UICONTROL Tracking]**
+   * Select la ficha **[!UICONTROL Tracking]**
    * Compruebe que la lista de registros de seguimiento aparece con las direcciones URL donde se hizo clic y otros eventos de seguimiento
 
    ![Pestaña Seguimiento de entrega con una lista de registros de seguimiento que muestran etiquetas, tipos de clics y aperturas y destinatarios](assets/s_ncs_user_delivery_tracking_tab.png)

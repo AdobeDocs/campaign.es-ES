@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 83%
+source-wordcount: '1325'
+ht-degree: 80%
 ---
 # Carga de datos (archivo){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a preprocesar archivos, definir el formato de archivo y actualizar la base de datos a partir de un archivo recopilado para que pueda acceder directamente a un origen de datos externos y utilizarlo en Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Uso {#use}
 
@@ -45,7 +49,7 @@ La sección superior de la ventana de configuración de esta actividad permite d
 
 >[!CAUTION]
 >
->Solo se admiten archivos de estructura “plana” (por ejemplo, CSV, TXT, etc.). No se recomienda utilizar el formato XML. Con la consola del cliente, puede cargar archivos de hasta un tamaño máximo de 150 MB. En la interfaz de usuario web, la actividad Cargar archivo tiene un límite de 50 MB. [Más información](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html?lang=es){target="_blank"}
+>Solo se admiten archivos de estructura “plana” (por ejemplo, CSV, TXT, etc.). No se recomienda utilizar el formato XML. Con la consola del cliente, puede cargar archivos de hasta un tamaño máximo de 150 MB. En la interfaz de usuario web, la actividad Cargar archivo tiene un límite de 50 MB. [Más información](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html){target="_blank"}
 
 ![Actividad de carga de datos (archivo) con un archivo de muestra, vista previa de las columnas, opciones de nombre de archivo y administración de rechazos.](assets/s_advuser_wf_etl_file.png)
 

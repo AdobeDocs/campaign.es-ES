@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # Replicación de datos {#wf-data-replication}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra cómo funcionan los modos de replicación, las políticas y los flujos de trabajo técnicos para mantener sincronizada la base de datos local de Campaign y la base de datos en la nube en una implementación empresarial (FDAC), cómo forzar la replicación de datos en los flujos de trabajo y cómo las colas de replicación mitigan los problemas de rendimiento.
+
+>[!ENDSHADEBOX]
 
 ## Principio
 
@@ -74,7 +80,7 @@ Las políticas de replicación definen la cantidad de datos que se duplican desd
 
 La versión 8 de Campaign se basa en flujos de trabajo técnicos específicos para administrar la duplicación de datos programada. Estos flujos de trabajo técnicos están disponibles en el nodo **[!UICONTROL Administration > Production > Technical workflows > Full FFDA Replication]** del explorador de Campaign. **No se deben modificar.**
 
-Los flujos de trabajo técnicos ejecutan procesos o trabajos, programados de forma regular en el servidor. La lista completa de flujos de trabajo técnicos se detalla en [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows.html?lang=es){target="_blank"}.
+Los flujos de trabajo técnicos ejecutan procesos o trabajos, programados de forma regular en el servidor. La lista completa de flujos de trabajo técnicos se detalla en [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows.html){target="_blank"}.
 
 Los flujos de trabajo técnicos que garantizan la duplicación de datos son los siguientes:
 
@@ -147,6 +153,6 @@ Cada cola se administra mediante un flujo de trabajo técnico, que administra la
 
 Este vídeo presenta los conceptos clave de las bases de datos que utiliza Adobe Campaign v8, por qué se replican los datos, qué datos se replican y cómo funciona el proceso de replicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3416864?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/334460?quality=12)
 
-Hay disponibles [tutoriales adicionales de la consola del cliente de Campaign v8 aquí](https://experienceleague.adobe.com/es/docs/campaign-learn/tutorials/overview).
+Hay disponibles [tutoriales adicionales de la consola del cliente de Campaign v8 aquí](https://experienceleague.adobe.com/en/docs/campaign-learn/tutorials/overview).

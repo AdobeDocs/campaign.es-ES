@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '277'
-ht-degree: 81%
+source-wordcount: '317'
+ht-degree: 70%
 ---
 # Realizar cálculo agregado {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir un recuento y una agrupación en los datos que desea extraer, filtrar los datos según una condición y previsualizar los resultados para poder contar los destinatarios según un campo como el sexo.
+
+>[!ENDSHADEBOX]
 
 En este ejemplo, se desea contar el número de destinatarios que residen en Londres, según el género.
 

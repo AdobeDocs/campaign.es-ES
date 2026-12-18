@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
-ht-degree: 26%
+source-wordcount: '433'
+ht-degree: 24%
 ---
 # Trabajo con Campaign y SFDC{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo crear la cuenta externa de Salesforce, seleccionar tablas para sincronizar y sincronizar enumeraciones para poder importar y exportar datos de Salesforce en Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Aprenda a configurar el conector CRM de Campaign para conectar la versión 8 de Campaign a **Salesforce.com**.
 
@@ -56,7 +62,7 @@ Siga los pasos a continuación para configurar una cuenta externa dedicada para 
 En primer lugar, debe crear la cuenta externa de Salesforce.
 
 1. Examine el nodo **[!UICONTROL Administration > Platform > External accounts]** del explorador de Campaign y cree una cuenta externa.
-1. Seleccione la cuenta externa **[!UICONTROL Salesforce.com]** en la sección **Tipo**.
+1. Cuenta externa de Select **[!UICONTROL Salesforce.com]** en la sección **Type**.
 1. Introduzca la configuración para habilitar la conexión.
 
    ![Cuenta externa de Salesforce CRM con campos de cuenta, contraseña, token de seguridad y versión de API](assets/sfdc-external-account.png)
@@ -67,20 +73,20 @@ En primer lugar, debe crear la cuenta externa de Salesforce.
    * Introduzca su contraseña de Salesforce.
    * Puede ignorar el campo **[!UICONTROL Client identifier]**.
    * Copiar/pegar su Salesforce **[!UICONTROL Security token]**
-   * Seleccione su **[!UICONTROL API version]**. Las versiones de API de SFDC compatibles se enumeran en Campaign [Compatibility matrix](../start/compatibility-matrix.md).
+   * Select su **[!UICONTROL API version]**. Las versiones de API de SFDC compatibles se enumeran en Campaign [Compatibility matrix](../start/compatibility-matrix.md).
 
-1. Seleccione la opción **Enable** para activar la cuenta en Campaign.
+1. Select usa la opción **Habilitar** para activar la cuenta en Campaign.
 
 >[!NOTE]
 >
 >Para aprobar la instalación, debe cerrar la sesión y volver a iniciarla en la consola del cliente de Adobe Campaign.
 
-## Seleccionar tablas para sincronizar{#sfdc-create-tables}
+## Tablas de Select para sincronizar{#sfdc-create-tables}
 
 Ahora puede configurar tablas para sincronizar.
 
 1. Haga clic en **[!UICONTROL Salesforce CRM configuration wizard...]**.
-1. Seleccione las tablas para sincronizar e iniciar el proceso.
+1. Select muestra las tablas para sincronizar e iniciar el proceso.
 1. Compruebe el esquema generado en Adobe Campaign en el nodo **[!UICONTROL Administration > Configuration > Data schemas]**.
 
    Ejemplo de esquema **Salesforce** importado en Campaign:
@@ -92,7 +98,7 @@ Ahora puede configurar tablas para sincronizar.
 Una vez creado el esquema, puede sincronizar las enumeraciones automáticamente con Adobe Campaign a través de Salesforce.
 
 1. Abra el asistente desde el vínculo **[!UICONTROL Synchronizing enumerations...]**.
-1. Seleccione la enumeración Adobe Campaign que coincida con la enumeración Salesforce.
+1. Select es la enumeración de Adobe Campaign que coincide con la enumeración de Salesforce.
 Puede reemplazar todos los valores de una enumeración de Adobe Campaign con los del CRM: para hacerlo, seleccione **[!UICONTROL Yes]** en la columna **[!UICONTROL Replace]**.
 
    ![Sincronizando enumeraciones en diálogo asignando enumeraciones CRM a enumeraciones de Campaign con la columna Replace](assets/sfdc-enum.png)

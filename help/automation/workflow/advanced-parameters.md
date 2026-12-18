@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 93%
+source-wordcount: '566'
+ht-degree: 87%
 ---
 # Parámetros avanzados{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar la pestaña Avanzado para controlar la ejecución, establecer una advertencia para los casos en los que la tarea tarde demasiado sin afectar a la operación del flujo de trabajo y definir la acción que se llevará a cabo cuando la actividad tenga errores.
+
+>[!ENDSHADEBOX]
 
 La pantalla de propiedades de una actividad tiene una pestaña **[!UICONTROL Advanced]** que permite definir un comportamiento en caso de errores, establecer el periodo de ejecución de la actividad e introducir una secuencia de comandos de inicialización. Existen dos versiones de esta pestaña:
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 50%
+source-wordcount: '525'
+ht-degree: 46%
 ---
 # Vínculo a la página espejo {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar un vínculo a la página espejo, administre su generación y compruébelo en busca de un destinatario para que pueda permitir que los usuarios vean su correo electrónico en línea si experimentan problemas de procesamiento o imágenes rotas en su bandeja de entrada.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de la página espejo {#about-mirror-page}
 
@@ -81,7 +87,7 @@ Para acceder a esta página espejo:
 
 1. Una vez entregado el envío, ábralo y navegue hasta su pestaña **[!UICONTROL Delivery]**.
 
-1. Seleccione un destinatario y haga clic en el vínculo **[!UICONTROL Display the mirror page for this message...]**.
+1. Seleccione un destinatario Select y haga clic en el vínculo **[!UICONTROL Display the mirror page for this message...]**.
 
    ![Registros de envío con un registro seleccionado y el vínculo Mostrar la página espejo de este mensaje en la parte inferior izquierda](assets/mirror-page-display.png){width="800"}
 

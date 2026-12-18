@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
-ht-degree: 64%
+source-wordcount: '988'
+ht-degree: 62%
 ---
 # Reglas de coherencia{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear reglas de tipología de capacidad, definir la carga máxima y excluir los mensajes sobrantes para que pueda evitar sobrecargar la plataforma correspondiente al envío de mensajes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign garantiza comunicaciones coherentes gracias a un conjunto de reglas contenidas en tipologías de campaña. Su objetivo es controlar las entregas que se realizan a los destinatarios como, por ejemplo, volumen, tipo, relevancia, etc.
 

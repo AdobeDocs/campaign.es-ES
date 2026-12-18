@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
-ht-degree: 77%
+source-wordcount: '1281'
+ht-degree: 75%
 ---
 
 # Comprimir y cifrar archivos {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a comprimir o cifrar archivos antes de exportarlos y descomprimirlos o desencriptarlos antes de importarlos, de modo que pueda exportar datos a un servidor SFTP en un archivo cifrado e importar datos cifrados en un sistema externo.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permite exportar archivos comprimidos o encriptados e importar archivos comprimidos o encriptados. Aplica un posprocesamiento al archivo cuando lo exporta, o un preprocesamiento antes de cargarlo.
 
@@ -126,7 +132,7 @@ Los pasos para realizar este caso de uso son los siguientes:
 
 Este vídeo muestra cómo utilizar una clave GPG para cifrar datos.
 
->[!VIDEO](https://video.tv.adobe.com/v/41330?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## Descompresión o descifrado de un archivo antes de importarlo {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +209,4 @@ Los pasos para realizar este caso de uso son los siguientes:
 
 Este vídeo muestra cómo utilizar una clave GPG para descifrar datos.
 
->[!VIDEO](https://video.tv.adobe.com/v/41361?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

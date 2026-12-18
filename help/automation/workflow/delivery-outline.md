@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
-ht-degree: 93%
+source-wordcount: '298'
+ht-degree: 81%
 ---
 # Descripción del envío{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar un esquema de entrega y una fecha de contacto planificada, agregue reglas de tipología y llame al motor de ofertas para que pueda presentar las ofertas especificadas en un esquema de entrega de la campaña actual.
+
+>[!ENDSHADEBOX]
 
 La **descripción de la entrega** permite utilizar una descripción en un flujo de trabajo de la campaña. El esquema debe haberse creado con anterioridad en la campaña.
 

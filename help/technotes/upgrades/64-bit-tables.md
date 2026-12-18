@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 18%
+source-wordcount: '216'
+ht-degree: 14%
 ---
 # Esquemas de 64 bits {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Descubra qué limitaciones se aplican a los esquemas de 64 bits y qué esquemas y atributos cambiaron de 32 a 64 bits para que pueda identificar qué tablas cambiaron en la transición de Campaign Standard a Campaign v8.
+
+>[!ENDSHADEBOX]
 
 Para facilitar la transición de Campaign Standard a Campaign v8, se han cambiado varias tablas de 32 a 64 bits. De hecho, Campaign Standard admite PK de 64 bits en varios esquemas predeterminados, mientras que Campaign v8 admite PK de 32 bits en la mayoría de los esquemas.
 

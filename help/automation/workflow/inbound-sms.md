@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '146'
-ht-degree: 73%
+source-wordcount: '180'
+ht-degree: 60%
 ---
 # SMS entrantes{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a seleccionar la cuenta externa para el enrutamiento SMS y a establecer las fichas de script, programación y caducidad para que pueda descargar y procesar mensajes de texto de una cuenta externa.
+
+>[!ENDSHADEBOX]
 
 La actividad de **SMS entrantes** permite descargar y procesar mensajes de texto desde una cuenta externa.
 

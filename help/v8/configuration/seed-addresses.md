@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
-ht-degree: 7%
+source-wordcount: '350'
+ht-degree: 6%
 ---
 # Direcciones semilla{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo extender el esquema nms:seedMember y modificar el formulario seedMember para que pueda hacer referencia a los campos de la tabla de destinatarios personalizada en las direcciones semilla.
+
+>[!ENDSHADEBOX]
 
 Si la tabla de destinatarios es una tabla personalizada, se requieren configuraciones adicionales. Se debe ampliar el esquema **[!UICONTROL nms:seedMember]**. Se añade una pestaña adicional a las direcciones semilla para definir los campos adecuados, como se muestra a continuación:
 

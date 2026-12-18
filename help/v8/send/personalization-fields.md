@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 41%
+source-wordcount: '364'
+ht-degree: 37%
 ---
 # Añadir campos de personalización{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a escribir la sintaxis de la etiqueta de personalización, insertar un campo de personalización y personalizar el asunto y el cuerpo de un correo electrónico para que pueda enviar contenido personalizado de forma individualizada.
+
+>[!ENDSHADEBOX]
 
 Utilice los campos de personalización para ofrecer contenido personalizado de forma individual, según las reglas establecidas para cada destinatario.
 
@@ -81,4 +87,4 @@ En el siguiente caso de uso, aprenda a personalizar un asunto y un cuerpo del co
 
 Obtenga información sobre cómo añadir un campo de personalización a la línea de asunto y el contenido de un envío de correo electrónico en el siguiente vídeo.
 
->[!VIDEO](https://video.tv.adobe.com/v/27466?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/24925?quality=12)

@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 85%
+source-wordcount: '569'
+ht-degree: 80%
 ---
 # Seguimiento de hipótesis{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a leer los indicadores de una hipótesis, ver las reacciones de los destinatarios y abrir el informe de hipótesis para poder ver los resultados de las hipótesis realizadas en las campañas y envíos.
+
+>[!ENDSHADEBOX]
 
 El resultado de los cálculos de hipótesis está disponible en varios niveles de la plataforma Adobe Campaign: los indicadores calculados por hipótesis y las reacciones de las poblaciones destinatarias se pueden ver a través de la hipótesis real, así como en los informes de hipótesis disponibles a través de campañas y envíos.
 

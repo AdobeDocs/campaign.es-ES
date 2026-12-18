@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
-ht-degree: 84%
+source-wordcount: '573'
+ht-degree: 78%
 ---
 # Actualización de listas{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a almacenar una población en una lista de destinatarios, a crear la lista con un nombre calculado y a purgarla o agregarla para que pueda controlar el contenido de la lista en cada actualización.
+
+>[!ENDSHADEBOX]
 
 Una actividad **List update** almacena la población especificada en la transición a una lista de destinatarios.
 
@@ -90,6 +94,6 @@ Identifique la población que se va a guardar en el grupo.
 
 Este vídeo muestra cómo crear una lista de destinatarios desde Explorer.
 
->[!VIDEO](https://video.tv.adobe.com/v/27504?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/25602/quality=12)
 
-Puede encontrar disponibles más vídeos de procedimientos para Campaign [aquí](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=es){target="_blank"}.
+Puede encontrar disponibles más vídeos de procedimientos para Campaign [aquí](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}.

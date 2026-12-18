@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # Interacción con recursos personalizados {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar el extremo customResources para exponer los recursos personalizados de Campaign en REST, de modo que pueda integrar entidades personalizadas con extremos externos, y a realizar tareas de creación, actualización o eliminación.
+
+>[!ENDSHADEBOX]
 
 El extremo **/customResources** le permite exponer los recursos personalizados de Campaign en REST. En función de esta API, hay disponible una integración entre entidades personalizadas y extremos externos.
 

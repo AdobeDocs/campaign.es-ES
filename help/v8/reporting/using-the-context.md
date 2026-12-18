@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
-ht-degree: 100%
+source-wordcount: '549'
+ht-degree: 93%
 ---
 # Uso del contexto en los informes{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a filtrar datos directamente en tablas y gráficos y a utilizar datos del contexto del informe para que pueda seleccionar los datos que desea mostrar en un informe sin utilizar otra consulta de antemano.
+
+>[!ENDSHADEBOX]
 
 Si desea que los datos se representen en forma de **[!UICONTROL tables]** o **[!UICONTROL charts]**, puede tomarlos de dos fuentes: una nueva consulta (vea [Definición de un filtro directo en los datos](#defining-a-direct-filter-on-data)) o el contexto del informe (consulte [Uso de datos de contexto](#using-context-data)).
 

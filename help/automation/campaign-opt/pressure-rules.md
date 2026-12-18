@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
-ht-degree: 82%
+source-wordcount: '3647'
+ht-degree: 81%
 ---
 # Reglas de presión{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una regla de presión, definir umbrales y pesos, y establecer el período para que pueda evitar solicitar en exceso a la población de la base de datos, también conocida como fatiga de marketing.
+
+>[!ENDSHADEBOX]
 
 La implementación de la gestión de la presión de las ventas permite evitar la saturación de la población de la base de datos, también conocida como fatiga de marketing. Para ello, puede definir un número máximo de mensajes por destinatario. También le permite implementar reglas de mediación entre campañas para enviar el mejor mensaje al público objetivo.
 
@@ -156,7 +162,7 @@ En el ejemplo siguiente, queremos vincular el peso de los boletines de noticias 
 1. Cree un nuevo campo para almacenar las puntuaciones de tendencia de los receptores. El campo, en este caso **@Music**, se enriquece con las respuestas a los sondeos y encuestas en línea, los datos de seguimiento recopilados, etc.
 1. Cree una regla de tipología para calcular el peso del mensaje en función de este campo.
 
-   ![Seleccione un cuadro de diálogo de expresión abierto desde la fórmula Weight, con el campo Music seleccionado en los campos disponibles.](assets/campaign_opt_pressure_weight_sample.png)
+   ![Select abre un cuadro de diálogo de expresión desde la fórmula Weight, con el campo Music seleccionado en los campos disponibles.](assets/campaign_opt_pressure_weight_sample.png)
 
 1. Aplique esta regla a los mensajes con el siguiente asunto: boletines informativos, ofertas especiales, etc. El peso de estos envíos y, por lo tanto, su nivel de prioridad depende de la puntuación de tendencia de cada destinatario.
 
@@ -244,7 +250,7 @@ Para crear la regla, siga los siguientes pasos:
 
    Haga clic en el botón **[!UICONTROL Advanced parameters]** para definir la fórmula de cálculo.
 
-   ![Seleccione un cuadro de diálogo de expresión abierto desde el campo Fórmula, con el campo Estado seleccionado.](assets/campaign_opt_pressure_sample_1_1.png)
+   ![Select abre un cuadro de diálogo de expresión desde el campo Fórmula, con el campo Estado seleccionado.](assets/campaign_opt_pressure_sample_1_1.png)
 
 1. Seleccione la opción **[!UICONTROL Edit the formula using an expression]** y haga clic en **[!UICONTROL Next]**.
 

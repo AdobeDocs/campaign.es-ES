@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 91%
+source-wordcount: '215'
+ht-degree: 76%
 ---
 # Control de entregas{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo iniciar, pausar o detener un envío y generar una transición saliente para que pueda evitar repetir los pasos que ya realizó una actividad de flujo de trabajo anterior al iniciarla.
+
+>[!ENDSHADEBOX]
 
 Una acción del tipo **Delivery control** permite iniciar, pausar o detener una entrega.
 
@@ -34,7 +40,7 @@ El envío puede ser especificado en la transición, una entrega seleccionado de 
 
 ![Actividad de control de envíos con envío especificado en la transición, acción Iniciar y Generar una transición saliente](assets/edit_diffusion_act.png)
 
-Si selecciona **[!UICONTROL Start]**, la actividad realizará todos los pasos necesarios para iniciar la entrega (cálculo del objetivo, preparación del contenido, envío). Si ya se han realizado algunos de estos pasos por una actividad de flujo de trabajo anterior, no se volverán a realizar. Por ejemplo, si la estimación del objetivo ya fue realizada por una actividad de tipo **[!UICONTROL Delivery]** (consulte [&#128279;](delivery.md)), la actividad **[!UICONTROL Act on the delivery]** iniciará los pasos restantes (preparación y envío del contenido).
+Si selecciona **[!UICONTROL Start]**, la actividad realizará todos los pasos necesarios para iniciar la entrega (cálculo del objetivo, preparación del contenido, envío). Si ya se han realizado algunos de estos pasos por una actividad de flujo de trabajo anterior, no se volverán a realizar. Por ejemplo, si la estimación del objetivo ya fue realizada por una actividad de tipo **[!UICONTROL Delivery]** (consulte [](delivery.md)), la actividad **[!UICONTROL Act on the delivery]** iniciará los pasos restantes (preparación y envío del contenido).
 
 Estas son las opciones disponibles:
 

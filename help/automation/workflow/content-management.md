@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
-ht-degree: 69%
+source-wordcount: '600'
+ht-degree: 65%
 ---
 # Administración de contenido{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar contenido, actualizar su asunto o contenido XML, y guardarlo o generarlo para que pueda crear y manipular contenido y generar archivos basados en este contenido.
+
+>[!ENDSHADEBOX]
 
 Una actividad de **Administración de contenido** permite crear y manipular contenidos y generar archivos basados en este contenido. Este contenido se puede entregar a través de la actividad “Envío”.
 
@@ -39,7 +45,7 @@ Una actividad de **Administración de contenido** permite crear y manipular cont
 
 >[!NOTE]
 >
->La interfaz de usuario web de Adobe Campaign permite utilizar fragmentos de contenido para el contenido. Permite a los usuarios de marketing generar previamente varios bloques de contenido personalizados, gracias a componentes reutilizables a los que se puede hacer referencia en uno o más mensajes, lo que le permite ensamblar rápidamente el contenido de los mensajes en un proceso de diseño mejorado. Para obtener más información sobre fragmentos de contenido, consulte la [documentación de la interfaz de usuario web de Adobe Campaign.](https://experienceleague.adobe.com/es/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}
+>La interfaz de usuario web de Adobe Campaign permite utilizar fragmentos de contenido para el contenido. Permite a los usuarios de marketing generar previamente varios bloques de contenido personalizados, gracias a componentes reutilizables a los que se puede hacer referencia en uno o más mensajes, lo que le permite ensamblar rápidamente el contenido de los mensajes en un proceso de diseño mejorado. Para obtener más información sobre fragmentos de contenido, consulte la [documentación de la interfaz de usuario web de Adobe Campaign.](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}
 
 Las propiedades de la actividad se dividen en tres pasos:
 

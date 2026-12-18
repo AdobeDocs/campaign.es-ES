@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 66%
+source-wordcount: '1172'
+ht-degree: 65%
 ---
 # Publicación, seguimiento y utilización de datos recopilados{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a usar el panel de encuesta, rastrear respuestas en registros e informes, y exportar respuestas para que pueda procesarlas más adelante y recuperar los datos recopilados en un flujo de trabajo de segmentación.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

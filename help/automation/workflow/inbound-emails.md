@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 89%
+source-wordcount: '419'
+ht-degree: 81%
 ---
 # Correos electrónicos entrantes{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo escribir los parámetros del servidor POP3, crear secuencias de comandos del procesamiento de cada mensaje y establecer una programación y caducidad para que pueda descargar y procesar mensajes de correo electrónico de un servidor de correo POP3.
+
+>[!ENDSHADEBOX]
 
 La actividad **Inbound emails** permite descargar y procesar correos electrónicos desde un servidor de correo POP3.
 

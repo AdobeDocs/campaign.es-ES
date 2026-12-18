@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 77%
+source-wordcount: '691'
+ht-degree: 74%
 ---
 # Interfaz del editor de contenido{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar la ventana de edición, las opciones globales, las opciones de bloque y la barra de herramientas de contenido para que pueda ver, modificar y comprobar el estado del contenido.
+
+>[!ENDSHADEBOX]
 
 ## Ventana de edición {#editing-window}
 

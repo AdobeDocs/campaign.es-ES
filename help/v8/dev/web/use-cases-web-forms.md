@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1435'
-ht-degree: 58%
+source-wordcount: '1469'
+ht-degree: 57%
 ---
 # Casos de uso: Formularios web{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear un formulario de suscripción con doble adhesión para evitar comunicaciones incorrectas, asegurarse de que el destinatario se haya suscrito intencionadamente y mostrar diferentes opciones según los valores seleccionados.
+
+>[!ENDSHADEBOX]
 
 ## Creación de un formulario de suscripción con doble inclusión {#create-a-subscription--form-with-double-opt-in}
 
@@ -194,7 +198,7 @@ La suscripción al boletín informativo implica los pasos siguientes:
 
 1. Al hacer clic en este vínculo, la página de aprobación se muestra en el explorador.
 
-   ![&#x200B; página de navegador titulada ¡Felicitaciones! confirmando que la suscripción está activa.](assets/s_ncs_admin_survey_double-opt-in_sample_8.png)
+   ![ página de navegador titulada ¡Felicitaciones! confirmando que la suscripción está activa.](assets/s_ncs_admin_survey_double-opt-in_sample_8.png)
 
    En Adobe Campaign se actualiza el perfil de usuario:
 

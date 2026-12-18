@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 83%
+source-wordcount: '395'
+ht-degree: 76%
 ---
 # Coordinación de actualizaciones de datos{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo generar un flujo de trabajo con un Planificador, una actividad de prueba y una variable de instancia para que pueda comprobar que el proceso de actualización ha finalizado antes de ejecutar otra operación de actualización.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla la creación de un flujo de trabajo que permite administrar las actualizaciones integradas simultáneas cuando se utilizan varias ejecuciones de un flujo de trabajo.
 
@@ -55,7 +59,7 @@ Para crear un flujo de trabajo, siga los pasos siguientes:
    >
    >“isRunning” es el nombre de la variable de instancia que se ha elegido para este ejemplo. Esta no es una variable integrada.
 
-   ![&#x200B; se está ejecutando? actividad de prueba con la condición Yes instance.vars.isRunning y la rama predeterminada denominada No.](assets/uc_dataupdate_test.png)
+   ![ se está ejecutando? actividad de prueba con la condición Yes instance.vars.isRunning y la rama predeterminada denominada No.](assets/uc_dataupdate_test.png)
 
 1. Agregue una actividad **Fin** a la bifurcación **No.** De este modo, no se ejecuta nada si el flujo de trabajo ya se está ejecutando.
 1. Agregue las actividades deseadas a la bifurcación **Sí.** En este caso, las actividades **Consulta** y **Actualización de datos**

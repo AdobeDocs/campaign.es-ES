@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 90%
+source-wordcount: '482'
+ht-degree: 82%
 ---
 # Intersección{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar la actividad de intersección, generar un complemento para la población restante y crear una lista a partir de los resultados de varias consultas para poder extraer la población común a todos los resultados de la actividad entrante.
+
+>[!ENDSHADEBOX]
 
 Una actividad del tipo **Intersection** crea un objetivo a partir de la intersección de los objetivos recibidos.
 

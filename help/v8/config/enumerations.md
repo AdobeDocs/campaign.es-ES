@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
-ht-degree: 32%
+source-wordcount: '854'
+ht-degree: 31%
 ---
 # Trabajo con enumeraciones {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a trabajar con los tipos de enumeraciones y a configurar la limpieza de alias para que pueda estandarizar los valores de los campos, haciendo que la entrada de datos sea más coherente y simplificando las consultas.
+
+>[!ENDSHADEBOX]
 
 Una lista desglosada (también denominada lista detallada) es una lista predefinida de valores que se pueden utilizar para rellenar determinados campos. Las listas desglosadas ayudan a estandarizar los valores de campo, lo que hace que la entrada de datos sea más coherente y simplifica las consultas.
 
@@ -102,14 +108,14 @@ También puede convertir un valor de enumeración existente en un alias. Para re
 
    ![Convertir un valor en un alias](assets/convert-into-aliases.png)
 
-1. Seleccione los valores que desea convertir en alias y haga clic en **[!UICONTROL Next]**.
+1. Select muestra los valores que se van a convertir en alias y hace clic en **[!UICONTROL Next]**.
 1. Haga clic en **[!UICONTROL Start]** para ejecutar la conversión.
 
    Una vez finalizada la ejecución, se agregan alias a la lista, en la ficha **Alias**. Puede asociar un valor correcto para reemplazar las entradas incorrectas. Para realizar esto:
 
-1. Seleccione un valor para limpiar.
+1. Select tiene un valor que limpiar.
 1. Haga clic en el botón **Detalle...**.
-1. Seleccione el nuevo valor en la lista desplegable.
+1. Select muestra el nuevo valor en la lista desplegable.
 
    ![Crear un alias nuevo](assets/define-new-alias.png)
 

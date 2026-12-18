@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 96%
+source-wordcount: '496'
+ht-degree: 90%
 ---
 # Propiedades del informe{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a editar las propiedades generales, controlar el acceso, traducir el informe y personalizar la representación de HTML y la página de errores para que pueda configurar el informe de modo que se ajuste a sus necesidades.
+
+>[!ENDSHADEBOX]
 
 Puede personalizar y configurar el informe según sus necesidades. Para ello, edite sus propiedades. Se accede a las propiedades del informe a través del botón **[!UICONTROL Properties]** situado sobre el gráfico de secuencia de actividades.
 
@@ -69,7 +73,7 @@ Las opciones posibles son:
 
 * **[!UICONTROL Anonymous access]**: esta opción habilita el acceso al informe sin restricciones. Sin embargo, no es posible realizar ninguna manipulación.
 
-  Los derechos del operador técnico “webapp” se utilizan para mostrar los elementos del informe. Obtenga más información [en esta sección](https://experienceleague.adobe.com/es/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
+  Los derechos del operador técnico “webapp” se utilizan para mostrar los elementos del informe. Obtenga más información [en esta sección](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}.
 
 * **[!UICONTROL Access control]**: esta opción permite a los operadores de Adobe Campaign acceder una vez que han iniciado sesión.
 * **[!UICONTROL Specific account]**: esta opción permite ejecutar el informe con los derechos del operador seleccionado en el campo **[!UICONTROL Operator]**.

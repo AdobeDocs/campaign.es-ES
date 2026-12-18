@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1001'
-ht-degree: 100%
+source-wordcount: '1042'
+ht-degree: 96%
 ---
 # Muestras de importación genéricas {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo importar una lista de destinatarios, importar nuevos registros de un archivo de texto y actualizar, insertar o enriquecer registros para que pueda dar prioridad a los valores de la base de datos o del archivo de texto.
+
+>[!ENDSHADEBOX]
 
 ## Importación desde una lista de destinatarios {#example--import-from-a-list-of-recipients}
 

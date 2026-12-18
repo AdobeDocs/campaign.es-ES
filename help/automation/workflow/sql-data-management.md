@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 79%
+source-wordcount: '471'
+ht-degree: 73%
 ---
 # Administración de datos SQL{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo comprobar los requisitos previos, configurar la actividad de administración de datos SQL y usar los ejemplos de script para que pueda escribir sus propios scripts SQL con el fin de crear y rellenar tablas de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad de **SQL Data Management** permite escribir sus propios scripts SQL para crear y rellenar tablas de trabajo.
 

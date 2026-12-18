@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 76%
+source-wordcount: '1189'
+ht-degree: 73%
 ---
 # Creación de una campaña colaborativa{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una campaña de colaboración por formulario, por campaña, por aprobación de destino o como una campaña simple, y a crear un paquete de campaña para que pueda poner una campaña a disposición de las entidades locales.
+
+>[!ENDSHADEBOX]
 
 La entidad central crea campañas de colaboración a partir de plantillas de campañas de **Distributed Marketing.** Consulte [Introducción al marketing distribuido](about-distributed-marketing.md).
 
@@ -52,7 +56,7 @@ Para crear una campaña de colaboración (por formulario), la plantilla **[!UICO
 
 En la pestaña **[!UICONTROL Edit]**, haga clic en el vínculo **[!UICONTROL Advanced campaign parameters...]** para acceder a la pestaña **Marketing distribuido**.
 
-Seleccione la interfaz web **Por formulario**. Este tipo de interfaz le permite crear campos de personalización que se utilizarán en entidades locales cuando se solicite una campaña. Consulte [Creación de una campaña local (por formulario) &#x200B;](examples.md#creating-a-local-campaign--by-form-).
+Seleccione la interfaz web **Por formulario**. Este tipo de interfaz le permite crear campos de personalización que se utilizarán en entidades locales cuando se solicite una campaña. Consulte [Creación de una campaña local (por formulario) ](examples.md#creating-a-local-campaign--by-form-).
 
 Guarde la campaña. Ahora puede usarlo desde la vista **Campaign packages** en la pestaña **Campaign**, haciendo clic en el botón **[!UICONTROL Create]**.
 

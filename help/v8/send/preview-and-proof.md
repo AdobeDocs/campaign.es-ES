@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 18%
+source-wordcount: '862'
+ht-degree: 17%
 ---
 # Previsualización y prueba del correo electrónico {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo obtener una vista previa del contenido del correo electrónico, definir destinatarios de prueba, enviar pruebas y establecer propiedades de prueba para que pueda detectar posibles errores en el contenido del mensaje o en la configuración de personalización.
+
+>[!ENDSHADEBOX]
 
 Una vez definido el contenido del mensaje, puede utilizar perfiles de prueba para previsualizarlo y probarlo. Si ha insertado [contenido personalizado](personalize.md), puede comprobar cómo se muestra este contenido en el mensaje con los datos del perfil de prueba. Además, para detectar posibles errores en el contenido del mensaje o en la configuración de personalización, envíe pruebas a los perfiles de prueba. Se debe enviar una prueba cada vez que se realiza un cambio para validar el contenido más reciente.
 
@@ -47,7 +54,7 @@ Para obtener una vista previa del contenido del mensaje, siga los pasos a contin
 
    ![Vista previa del correo electrónico con el asunto y el encabezado personalizados con el nombre del perfil de prueba seleccionado](assets/test-personalization-with-a-recipient.png)
 
-1. Seleccione otros perfiles de prueba para previsualizar el procesamiento de correo electrónico para cada variante del mensaje.
+1. Select utiliza otros perfiles de prueba para previsualizar el procesamiento de correo electrónico para cada variante del mensaje.
 
 ## Envío de pruebas {#send-proofs}
 
@@ -59,7 +66,7 @@ Una prueba es un mensaje específico que le permite probar un mensaje antes de e
 
 El objetivo de la prueba se puede definir en la plantilla de envíos o puede ser específico de un envío. En ambos casos, vaya a la pantalla de definición de destino desde el vínculo **[!UICONTROL To]** y seleccione la pestaña **[!UICONTROL Target of the proofs]**.
 
-![Cuadro de diálogo Seleccionar destino, destino de la pestaña de pruebas, con la lista desplegable Modo de segmentación y el botón Agregar](assets/target-of-proofs.png)
+![Cuadro de diálogo de destino de Select, destino de la pestaña de pruebas, con la lista desplegable Modo de segmentación y el botón Agregar](assets/target-of-proofs.png)
 
 El tipo de destino de prueba está seleccionado en la lista desplegable **[!UICONTROL Targeting mode]**.
 
@@ -72,7 +79,7 @@ El tipo de destino de prueba está seleccionado en la lista desplegable **[!UICO
 
   Elija la opción **[!UICONTROL Select a profile (must be included in the target)]** y seleccione un destinatario.
 
-  ![Cuadro de diálogo de destinatario de prueba independiente con la opción Select a profile y un destinatario elegido de la lista](assets/target-of-proofs-substitution.png){width="800"}
+  ![Cuadro de diálogo de destinatario de prueba independiente con la opción de perfil Select a y un destinatario elegido de la lista](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * Utilice la opción **[!UICONTROL Seed addresses]** para usar las direcciones semilla como destino de prueba. Estas direcciones pueden importarse desde un archivo o introducirse manualmente.
@@ -122,4 +129,4 @@ De manera predeterminada, los mensajes de prueba se identifican mediante la menc
 
 Obtenga información sobre cómo enviar y validar una prueba para un envío de correo electrónico.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447002?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/333404)

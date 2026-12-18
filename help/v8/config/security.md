@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
-ht-degree: 48%
+source-wordcount: '3354'
+ht-degree: 47%
 ---
 # Prácticas recomendadas de seguridad de Campaign {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la lista de comprobación de seguridad, administrar la privacidad y el seguimiento, y aplicar las directrices de administración de acceso y codificación para que pueda alinear la configuración con los valores predeterminados seguros recomendados.
+
+>[!ENDSHADEBOX]
 
 En Adobe, nos tomamos muy en serio la seguridad de su experiencia digital. Las prácticas de seguridad están profundamente arraigadas en nuestros procesos y herramientas de desarrollo interno de software y operaciones, y son seguidas rigurosamente por nuestros equipos interfuncionales para prevenir, detectar y responder a los incidentes de manera oportuna.
 
@@ -54,7 +60,7 @@ Además, nuestro trabajo colaborativo con socios, investigadores líderes, insti
 
 >[!NOTE]
 >
->**Servicios administrados en la nube de Campaign v8:** La infraestructura (red, servidor, TLS, aplicación de parches) está administrada por Adobe. Esta página se centra en la configuración de nivel de inquilino y de aplicación que controla: administración de acceso, autenticación, configuración de instancias, protección de datos, codificación y prácticas operativas.
+>**Campaign v8 Managed Cloud Services:** Adobe administra la infraestructura (red, servidor, TLS, aplicación de parches). Esta página se centra en la configuración de nivel de inquilino y de aplicación que controla: administración de acceso, autenticación, configuración de instancias, protección de datos, codificación y prácticas operativas.
 
 
 ## Lista de comprobación de seguridad {#security-checklist}
@@ -271,7 +277,7 @@ La configuración y protección de la privacidad es un elemento clave de la opti
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, Adobe trabajará con usted para implementar estas configuraciones en su entorno.
+>Como usuario de Managed Cloud Services, Adobe trabajará con usted para implementar estas configuraciones en su entorno.
 
 ## Gestión de acceso {#access-management}
 
@@ -313,7 +319,7 @@ Al desarrollar en Adobe Campaign (flujos de trabajo, Javascript, JSSP, etc.), si
 * **Validar y sanear la entrada**: valide y sanee la entrada del usuario en las aplicaciones web y los parámetros de flujo de trabajo para reducir los riesgos de inyección y XSS.
 * **Usar la lista de permitidos para SQL**: cuando sea necesario ejecutar SQL o script, use la lista de permitidos para las funciones SQL permitidas y evite crear consultas a partir de la entrada del usuario a través de la concatenación de cadenas.
 
-Obtenga más información en [Documentación de Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html?lang=es#installing-campaign-classic){target="_blank"}.
+Obtenga más información en [Documentación de Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html#installing-campaign-classic){target="_blank"}.
 
 
 ## Personalización

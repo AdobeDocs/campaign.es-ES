@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
-ht-degree: 48%
+source-wordcount: '779'
+ht-degree: 46%
 ---
 # Análisis de envíos {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a iniciar el análisis de envío, leer sus resultados y configurar la configuración del análisis y los modos de aprobación para que pueda iniciar o cancelar el análisis sin riesgos.
+
+>[!ENDSHADEBOX]
 
 El análisis es el paso de preparación del envío. Se puede iniciar una vez que la audiencia de destino esté definida y el contenido del mensaje esté listo y probado. Durante el análisis de la entrega, la población objetivo se calcula y se prepara el contenido de la entrega. Una vez finalizada, la entrega está listo para realizarse.
 
@@ -39,7 +46,7 @@ El análisis es el paso de preparación del envío. Se puede iniciar una vez que
 Para preparar la entrega, asegúrese de que se han definido el contenido y el objetivo de la entrega y siga los pasos a continuación:
 
 1. En las ventanas de envío, haga clic en el botón **[!UICONTROL Send]**.
-1. Seleccione **[!UICONTROL Deliver as soon as possible]** para realizar el cálculo de audiencia y la preparación de contenido para un envío inmediato. También puede posponer la entrega a una fecha posterior u obtener una estimación de la población sin preparar el contenido.
+1. Select **[!UICONTROL Deliver as soon as possible]** para realizar el cálculo de audiencia y la preparación de contenido para un envío inmediato. También puede posponer la entrega a una fecha posterior u obtener una estimación de la población sin preparar el contenido.
 
    ![Enviar al cuadro de diálogo de destino de envío principal con la opción Enviar lo antes posible seleccionada, además del botón Analizar](assets/delivery-analysis-start.png)
 

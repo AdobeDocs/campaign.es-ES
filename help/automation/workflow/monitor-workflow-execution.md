@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2288'
-ht-degree: 80%
+source-wordcount: '2314'
+ht-degree: 79%
 ---
 # Monitorización de la ejecución del flujo de trabajo {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a mostrar el progreso, leer registros, controlar errores, evitar ejecuciones simultáneas y eliminar datos obsoletos para evitar el crecimiento exponencial de la base de datos.
+
+>[!ENDSHADEBOX]
 
 Esta sección presenta información sobre cómo monitorizar la ejecución de los flujos de trabajo.
 
@@ -115,7 +121,7 @@ El “log” muestra la lista de mensajes de ejecución relacionados con las act
 
 ## Depuración de registros {#purging-the-logs}
 
-El historial del flujo de trabajo no se purga automáticamente: todos los mensajes se mantienen de forma predeterminada. El historial se puede eliminar a través del menú **[!UICONTROL File > Actions]**&#x200B;**[!UICONTROL Actions]** o haciendo clic en el botón ubicado en la barra de herramientas situada encima de la lista. Seleccione **[!UICONTROL Purge history]**. Las opciones disponibles en el menú **[!UICONTROL Actions]** se detallan en la sección [Barra de herramientas de acciones](start-a-workflow.md).
+El historial del flujo de trabajo no se purga automáticamente: todos los mensajes se mantienen de forma predeterminada. El historial se puede eliminar a través del menú **[!UICONTROL File > Actions]****[!UICONTROL Actions]** o haciendo clic en el botón ubicado en la barra de herramientas situada encima de la lista. Seleccione **[!UICONTROL Purge history]**. Las opciones disponibles en el menú **[!UICONTROL Actions]** se detallan en la sección [Barra de herramientas de acciones](start-a-workflow.md).
 
 ![Menú de acciones de la lista de flujos de trabajo con la opción Purgar historial resaltada](assets/purge_historique.png)
 

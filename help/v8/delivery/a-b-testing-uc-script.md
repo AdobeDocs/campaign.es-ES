@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 100%
+source-wordcount: '370'
+ht-degree: 90%
 ---
 # Prueba A/B: creación del script {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear e implementar un script y a adaptar sus criterios de selección para que la entrega con la mayor tasa de apertura se recupere y su contenido se copie en la entrega final.
+
+>[!ENDSHADEBOX]
 
 La elección del contenido de entrega destinado a la población restante se calcula mediante una secuencia de comandos. Esta secuencia de comandos recupera la información relativa a la entrega con la mayor tasa de apertura y copia el contenido en la entrega final.
 

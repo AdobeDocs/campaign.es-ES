@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
-ht-degree: 78%
+source-wordcount: '2681'
+ht-degree: 77%
 ---
 # Creación de un flujo de trabajo de segmentación{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a establecer dimensiones de segmentación y filtrado, crear consultas con datos adicionales, segmentar datos con Union, Intersection, Exclusion and Split y administrar datos para poder crear varios objetivos de entrega.
+
+>[!ENDSHADEBOX]
 
 El flujo de trabajo se puede utilizar para consultar la base de datos y segmentar los datos. El módulo de flujo de trabajo de Campaign es una potente herramienta para realizar actividades de administración de datos, extraer, enriquecer y transformar datos, administrar audiencias y refinar poblaciones.
 
@@ -106,7 +112,7 @@ Para añadir datos a las columnas de salida definidas anteriormente, seleccióne
 
 Haga clic en el botón **Selección avanzada**.
 
-![Seleccione una ventana de expresión que enumere los campos de destinatario, con el botón de selección avanzada en la parte inferior.](assets/query_add_an_output_column_formula.png)
+![Select muestra una ventana de expresión con campos de destinatarios, con el botón de selección avanzada en la parte inferior.](assets/query_add_an_output_column_formula.png)
 
 Defina un modo de cálculo para el campo que desee añadir, por ejemplo, un acumulado.
 
@@ -136,9 +142,9 @@ Durante las fases de reconciliación de datos (actividades **[!UICONTROL Union]*
 
 ![Actividad de intersección con una selección de columnas elegidas, un conjunto principal y las columnas utilizadas para la lista de combinación.](assets/select-column-and-join.png)
 
-Seleccione una expresión y confirme.
+Select una expresión y confirme.
 
-![Seleccione una ventana de expresión para una intersección que enumere los campos de la dimensión de segmentación con el número de cuenta seleccionado.](assets/select-column-and-join-2.png)
+![Select muestra una ventana de expresión para una intersección, que enumera los campos de la dimensión de segmentación con el número de cuenta seleccionado.](assets/select-column-and-join-2.png)
 
 
 ### Creación de subconjuntos {#create-subsets}

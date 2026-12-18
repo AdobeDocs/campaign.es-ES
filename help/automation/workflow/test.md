@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '210'
-ht-degree: 85%
+source-wordcount: '243'
+ht-degree: 73%
 ---
 # Prueba{#test}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a definir condiciones como expresiones JavaScript en una actividad de prueba y a calcular un resultado en el script de inicialización para que pueda reutilizar el resultado en condiciones diferentes.
+
+>[!ENDSHADEBOX]
 
 Una actividad de tipo **Prueba** activa la primera transición que cumple la condición asociada a esta. Si no se cumple ninguna condición y si la opción **[!UICONTROL Use the default fork]** está activada, se activa la transición predeterminada.
 

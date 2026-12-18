@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 56%
+source-wordcount: '378'
+ht-degree: 50%
 ---
 # Entregas multicanal{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un flujo de trabajo de campaña que dirija a los destinatarios con una actividad de consulta, los divida con una actividad de división y seleccione envíos, con una actividad de espera para que los destinatarios no reciban demasiados envíos a la vez.
+
+>[!ENDSHADEBOX]
 
 Los envíos multicanal están disponibles en la pestaña **[!UICONTROL Deliveries]** de las actividades de [flujo de trabajo de la campaña](campaign-workflows.md).
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
-ht-degree: 100%
+source-wordcount: '497'
+ht-degree: 92%
 ---
 # Diseño de elementos{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a definir las opciones de cada página, agregar un encabezado y un pie de página, y usar la subpestaña Texts para que pueda centralizar los textos utilizados en el informe y administrar su traducción.
+
+>[!ENDSHADEBOX]
 
 Además de los diversos gráficos detallados [aquí](creating-a-chart.md#chart-types-and-variants), puede adaptar la visualización y añadir elementos a las páginas de informes.
 

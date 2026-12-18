@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '861'
-ht-degree: 38%
+source-wordcount: '894'
+ht-degree: 36%
 ---
 # Entregas de campañas de marketing {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar envíos a una campaña, a iniciar envíos de correo electrónico o móviles y a iniciar envíos de correo directo para que pueda enviarlos una vez que se hayan concedido las aprobaciones.
+
+>[!ENDSHADEBOX]
 
 Orqueste sus envíos en canales múltiples en sus campañas: optimice sus comunicaciones con Adobe Campaign mediante correos electrónicos personalizados, SMS, notificaciones push y mensajes en la aplicación. Puede utilizar medios enriquecidos como vídeos, emojis o GIF, e integrarlos directamente.
 

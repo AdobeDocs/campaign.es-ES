@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
-ht-degree: 91%
+source-wordcount: '856'
+ht-degree: 87%
 ---
 # Configuración del Gestor de respuestas de Campaign{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar esquemas y administrar indicadores para el Gestor de respuestas de Campaign de modo que pueda adaptar el modelo de datos estándar a la naturaleza específica de una tabla de transacciones externa a Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Esta sección está destinada a las personas responsables de configurar la gestión de respuestas. Supone una cierta cantidad de conocimiento sobre la ampliación de esquemas, la definición de flujos de trabajo y la programación SQL.
 

@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '435'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # Restringir la vista IP{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a aplicar el atributo accessibleIf a los campos de esquema y a proteger las tablas de registro para que pueda ocultar la información personal del destinatario a los usuarios de marketing y evitar que se utilicen los datos de forma indebida.
+
+>[!ENDSHADEBOX]
 
 ## Información general {#overview}
 

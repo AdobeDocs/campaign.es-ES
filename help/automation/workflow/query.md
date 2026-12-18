@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1915'
-ht-degree: 78%
+source-wordcount: '1954'
+ht-degree: 77%
 ---
 # Consulta{#query}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una consulta que seleccione un destino, a agregarle datos y a aplicar prácticas recomendadas para combinaciones e índices, de modo que pueda limitar la carga de trabajo en la base de datos y mejorar la experiencia del usuario.
+
+>[!ENDSHADEBOX]
 
 ## Creación de una consulta {#creating-a-query}
 
@@ -97,7 +101,7 @@ Para agregar datos de la base de datos de Adobe Campaign:
 
 1. Seleccione el tipo de datos que desea añadir. Pueden ser datos que pertenecen a la dimensión de filtrado o datos almacenados en tablas vinculadas.
 
-   ![Seleccione campos para agregar el paso con Datos de la dimensión de filtrado seleccionada y Datos vinculados a la dimensión de filtrado.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
+   ![Campos de Select para agregar el paso con Datos de la dimensión de filtrado seleccionada y Datos vinculados a la dimensión de filtrado.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
 
 1. Si los datos pertenecen a la dimensión de filtrado de la consulta, simplemente selecciónelos en la lista de campos disponibles para mostrarlos en las columnas de salida.
 
@@ -115,7 +119,7 @@ Para añadir una colección de información enlazada a una población de destino
 1. En el primer paso del asistente, seleccione la opción **[!UICONTROL Data linked to the filtering dimension]**:
 1. Seleccione la tabla que contiene la información que desea recopilar y haga clic en **[!UICONTROL Next]**.
 
-   ![Seleccione campos para agregar el paso con datos vinculados a la dimensión de filtrado seleccionada y un árbol de tablas vinculadas.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
+   ![Campos de Select para agregar el paso con datos vinculados a la dimensión de filtrado seleccionada y un árbol de tablas vinculadas.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
 
 1. Si es necesario, especifique el número de elementos de la colección que desea conservar seleccionando uno de los valores en el campo **[!UICONTROL Data collected]**. De forma predeterminada, todas las líneas de la colección se recuperan y luego se filtran de acuerdo con las condiciones especificadas en el siguiente paso.
 
