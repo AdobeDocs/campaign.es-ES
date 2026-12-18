@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
-ht-degree: 73%
+source-wordcount: '1205'
+ht-degree: 71%
 ---
 # Administración de respuestas{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a almacenar respuestas recopiladas en campos archivados, archivar respuestas sin procesar y asignar puntuaciones para que pueda guardar una copia sin procesar de las respuestas recopiladas y utilizar puntuaciones en pruebas o scripts.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

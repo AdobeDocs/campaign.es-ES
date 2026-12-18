@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 83%
+source-wordcount: '250'
+ht-degree: 71%
 ---
 # AND-join{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Comprenda cómo una transición AND-join déclencheur su transición saliente cuando se activan todas las transiciones entrantes y cómo se elige su conjunto principal, de modo que pueda confirmar que ciertas actividades han finalizado antes de que continúe el flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Una unión activa su transición saliente solo cuando se activan todas las transiciones entrantes, es decir, cuando terminan todas las actividades anteriores. Esto le permite asegurarse de que algunas actividades han finalizado antes de continuar ejecutándose el flujo de trabajo.
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
-ht-degree: 75%
+source-wordcount: '603'
+ht-degree: 70%
 ---
 # Adición de un campo calculado de tipo Enumeración {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar un campo calculado de tipo Enumerations a una consulta y a controlar los valores de enumeración que faltan con una advertencia o un error, de modo que pueda facilitar la lectura del resultado de la consulta.
+
+>[!ENDSHADEBOX]
 
 Aquí se desea crear una consulta con un campo calculado de tipo **[!UICONTROL Enumerations]**. Este campo genera una columna adicional en la ventana de vista previa de datos. Esta columna especifica los valores numéricos devueltos como resultado de cada destinatario (0, 1 y 2). Se asigna un género a cada valor de la nueva columna: “Hombre” para “1”, “Mujer” para “2” o “No indicado” si el valor es igual a “0”.
 

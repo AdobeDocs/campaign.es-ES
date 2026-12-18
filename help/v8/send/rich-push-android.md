@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 8%
 ---
 # Diseño de un envío push enriquecido para Android {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir contenido push enriquecido de Android con plantillas como Carrusel, Cuadro de entrada y Temporizador, y a establecer opciones de notificación y opciones adicionales de HTTPv1 para poder personalizar aún más la notificación push.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -120,7 +126,7 @@ Una vez definido el contenido del mensaje, puede utilizar los suscriptores de pr
 
    Tiene la opción de incluir hasta tres botones en la notificación push. Si opta por **[!UICONTROL Remind later button]**, solo puede incluir un máximo de dos botones.
 
-1. Seleccione **[!UICONTROL Link type]** de la URL vinculada al botón:
+1. Select **[!UICONTROL Link type]** de la URL vinculada del botón:
 
    * **[!UICONTROL Web URL]**: las direcciones URL web dirigen a los usuarios al contenido en línea. Al hacer clic en, se solicita al explorador web predeterminado del dispositivo que abra y navegue hasta la dirección URL designada.
 

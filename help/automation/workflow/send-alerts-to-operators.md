@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '467'
-ht-degree: 74%
+source-wordcount: '508'
+ht-degree: 68%
 ---
 # Envío de alertas personalizadas a operadores{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a guardar la población de la consulta en una variable de instancia, probar el recuento de población y configurar la actividad Alerta para que pueda incluir campos de la población objetivo en una alerta enviada a un operador.
+
+>[!ENDSHADEBOX]
 
 En este ejemplo, deseamos enviar una alerta a un operador con el nombre de los perfiles que abrieron una newsletter, pero que no hicieron clic en el vínculo que contenía.
 

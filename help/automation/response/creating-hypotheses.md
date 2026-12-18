@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
-ht-degree: 74%
+source-wordcount: '1411'
+ht-degree: 72%
 ---
 # Creación de hipótesis{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una hipótesis para una entrega, haga referencia a una hipótesis en una entrega de campaña para que se inicie automáticamente una vez realizada la entrega y cree una hipótesis para una oferta.
+
+>[!ENDSHADEBOX]
 
 Existen varias formas para crear y vincular hipótesis a una oferta o un envío de campaña:
 

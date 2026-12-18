@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '376'
-ht-degree: 94%
+source-wordcount: '411'
+ht-degree: 86%
 ---
 # Bifurcación{#fork}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar la actividad Bifurcar, unir sus transiciones salientes con una AND-join y segmentar un resultado de consulta para poder ejecutar varias actividades de forma independiente dentro del mismo flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Puede utilizar la actividad **[!UICONTROL Fork]** para crear varias transiciones salientes y ejecutar varias actividades de forma independiente dentro del mismo flujo de trabajo.
 

@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 3%
 ---
 # Migración de operadores de Campaign a Adobe Identity Management System (IMS) {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a averiguar si se ve afectado, siga los pasos clave de migración y agregue correos electrónicos a los operadores nativos para que los entornos sean seguros y estén estandarizados en el sistema Identity Management de Adobe.
+
+>[!ENDSHADEBOX]
 
 A partir de la versión 8.6 de Campaign, se está mejorando el proceso de autenticación en la versión 8 de Campaign. Todos los operadores usarán [Adobe Identity Management System (IMS)](https://helpx.adobe.com/es/enterprise/using/identity.html){target="_blank"} **solo** para conectarse a Campaign. Ya no se permitirá conectarse con usuario/contraseña (también conocido como autenticación nativa). Adobe recomienda realizar esta migración en Campaign 8.5.2 para poder migrar sin problemas a Campaign 8.6.
 
@@ -94,7 +100,7 @@ Como administrador de Campaign, puede conceder permisos a los usuarios de su org
 Como administrador de Campaign, debe agregar ID de correo electrónico a todos los usuarios nativos desde la consola del cliente. Para realizar esto, siga los pasos a continuación:
 
 1. Conéctese a la consola del cliente y vaya a **Administración > Administración de acceso > Operadores**.
-1. Seleccione el operador que desea actualizar en la lista de operadores.
+1. Select indica al operador que actualice en la lista de operadores.
 1. Escriba el correo electrónico del operador en la sección **Puntos de contacto** del formulario del operador.
 1. Guarde los cambios.
 

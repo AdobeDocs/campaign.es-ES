@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
-ht-degree: 37%
+source-wordcount: '1364'
+ht-degree: 36%
 ---
 # Creación y configuración de plantillas de campaña {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una plantilla de campaña, a seleccionar módulos y a introducir propiedades de plantilla para que pueda habilitar las funcionalidades que desee en las campañas creadas en función de esta plantilla.
+
+>[!ENDSHADEBOX]
 
 Todas las campañas de marketing se basan en una plantilla que almacena las características y capacidades principales. Campaign viene con una plantilla integrada para crear campañas. Esta plantilla tiene todas las funcionalidades habilitadas: Documentos, Direcciones semilla, Aprobaciones, Contornos de entrega, etc.
 

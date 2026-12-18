@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
-ht-degree: 100%
+source-wordcount: '1364'
+ht-degree: 97%
 ---
 # Casos de uso de creación de informes de análisis {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar el asistente de análisis descriptivo para explorar una población, analizar datos cualitativos y cuantitativos y analizar registros de seguimiento de destinatarios de modo que pueda generar informes sobre otras tablas de trabajo.
+
+>[!ENDSHADEBOX]
 
 ## Análisis de una población {#analyzing-a-population}
 

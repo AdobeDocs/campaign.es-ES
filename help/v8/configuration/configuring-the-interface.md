@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '288'
-ht-degree: 2%
+source-wordcount: '328'
+ht-degree: 1%
 ---
 # Configuración de la interfaz{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a cambiar la variable Nms_DefaultRcpSchema, crear un nuevo formulario y un nuevo tipo de carpeta para que pueda ver y editar los datos de la nueva tabla de destinatarios en la interfaz de Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Para ver y dialogar con la nueva tabla de destinatarios en la interfaz de Adobe Campaign, aplique los siguientes pasos:
 

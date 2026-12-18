@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4562'
-ht-degree: 70%
+source-wordcount: '4600'
+ht-degree: 69%
 ---
 # Creación y administración de tareas{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear tareas, asignar participantes y revisores, y usar los diferentes tipos de tareas para que pueda desglosar la implementación de programas y campañas en tareas asignadas a operadores o proveedores de servicios externos.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign le permite crear tareas y gestionar su ciclo de vida completo directamente desde la aplicación. La implementación de programas y campañas se puede dividir en tareas asignadas a operadores de Adobe Campaign o a proveedores de servicios externos. Este modo de operación le permite crear un entorno de colaboración abierto que incluye todos los participantes del programa y participantes externos.
 

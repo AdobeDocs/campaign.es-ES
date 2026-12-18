@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 11%
+source-wordcount: '173'
+ht-degree: 8%
 ---
 # Administración de flujos de trabajo{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una plantilla de flujo de trabajo basada en la tabla de destinatarios personalizada para que todas las actividades utilizadas en los nuevos flujos de trabajo basados en la plantilla utilicen la tabla personalizada sin necesidad de ninguna configuración manual adicional.
+
+>[!ENDSHADEBOX]
 
 De forma predeterminada, los nuevos flujos de trabajo se basan en una plantilla de flujo de trabajo preconfigurada y basada en una tabla de destinatarios (nms:recipient). Para que se basen automáticamente en la tabla personalizada de destinatarios a los que se hace referencia en la opción **Nms_DefaultRcpSchema** (consulte la sección [Configuración de la interfaz](configuring-the-interface.md) ), debe crear una nueva plantilla de flujo de trabajo.
 

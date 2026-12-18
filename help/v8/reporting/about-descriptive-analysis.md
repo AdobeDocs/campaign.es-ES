@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 85%
 ---
 # Qué es el análisis descriptivo {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear informes de análisis descriptivo cuantitativos o cualitativos con el asistente y, a continuación, compártalos o exporte para que pueda generar estadísticas sobre los datos de la base de datos.
+
+>[!ENDSHADEBOX]
 
 Para producir estadísticas sobre los datos de la base de datos, cree informes de análisis descriptivos con el asistente dedicado y adapte su contenido y presentación a sus necesidades.
 

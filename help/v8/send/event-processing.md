@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Intermediate
 exl-id: c1deb0a1-aeba-4813-b674-a6a164b98b02
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Vg4aM-iHsB0c8MagdCuYkyseUBaN-T252-Lk9P5klB8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
-ht-degree: 49%
+source-wordcount: '777'
+ht-degree: 47%
 ---
 # Procesamiento de eventos {#event-processing}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a recopilar eventos de mensajería transaccional, transferirlos a una plantilla, comprobar el estado del evento y reciclar eventos para que pueda enviar un mensaje personalizado a cada destinatario de destino.
+
+>[!ENDSHADEBOX]
 
 En el contexto de los mensajes transaccionales, un sistema de información genera un evento y este se envía a Adobe Campaign mediante los métodos **[!UICONTROL PushEvent]** y **[!UICONTROL PushEvents]**. Estos métodos se describen en [Comprender la descripción del evento](event-description.md).
 

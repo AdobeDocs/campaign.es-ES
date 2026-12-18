@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
-ht-degree: 90%
+source-wordcount: '721'
+ht-degree: 85%
 ---
 # Uso de acumulados{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a calcular la última fecha de creación conocida con un agregado, vincularlo a cada destinatario y filtrar con una actividad dividida para que pueda identificar automáticamente los últimos destinatarios agregados a la base de datos.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla cómo identificar automáticamente los últimos destinatarios agregados a la base de datos.
 

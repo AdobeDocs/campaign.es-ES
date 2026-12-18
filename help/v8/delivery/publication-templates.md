@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '813'
-ht-degree: 100%
+source-wordcount: '847'
+ht-degree: 95%
 ---
 # Plantillas de publicación{#publication-templates}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo identificar una plantilla de publicación, crearla y configurarla, y utilizar la generación de varios archivos para que pueda producir un archivo para cada etiqueta de partición en el documento de salida.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de las plantillas de publicación {#about-publication-templates}
 

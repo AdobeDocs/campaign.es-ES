@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
-ht-degree: 100%
+source-wordcount: '2556'
+ht-degree: 98%
 ---
 # Creación de una tabla{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una lista con tabla de grupo, agregar líneas y columnas, definir el contenido y el formato de las celdas y crear un desglose o una tabla dinámica para poder agrupar datos en la tabla y generar estadísticas sobre ella.
+
+>[!ENDSHADEBOX]
 
 Puede añadir una tabla a un informe para visualizar los datos. Puede ser una tabla dinámica creada en función de las medidas del cubo, una lista con un grupo o una tabla que contenga un desglose de valores.
 

@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
-ht-degree: 27%
+source-wordcount: '867'
+ht-degree: 26%
 ---
 # Envío y monitorización de correos electrónicos  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a monitorizar su envío de correo electrónico, comprender el servidor de correo de Campaign y seguir los estados del servicio de comentarios de correo electrónico para poder confirmar que los mensajes se enviaron correctamente.
+
+>[!ENDSHADEBOX]
 
 Una vez configurada la entrega y lista para enviarla, asegúrese de ejecutar el análisis de entrega. [Más información](delivery-analysis.md)
 

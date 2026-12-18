@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 100%
+source-wordcount: '592'
+ht-degree: 93%
 ---
 # Creación de un gráfico{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear un gráfico, elija entre gráficos circulares, curvas y áreas, histogramas y tipos de funnel, y calcule estadísticas para que pueda recopilar y mostrar los datos de la base de datos en un gráfico.
+
+>[!ENDSHADEBOX]
 
 Los datos de la base de datos también se pueden recopilar y mostrar en un gráfico. Adobe Campaign ofrece un conjunto de representaciones gráficas. Su configuración se detalla a continuación.
 

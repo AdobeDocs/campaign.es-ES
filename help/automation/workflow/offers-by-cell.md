@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 84%
+source-wordcount: '211'
+ht-degree: 69%
 ---
 # Ofertas por celda{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a seleccionar el espacio de oferta, definir subconjuntos con reglas de filtrado y limitación y elegir la oferta para cada subconjunto en Interacción para que pueda especificar una oferta para presentar a cada segmento.
+
+>[!ENDSHADEBOX]
 
 La actividad **[!UICONTROL Offers by cell]** permite distribuir la población entrante (desde una consulta por ejemplo) en varios segmentos y especificar una oferta para presentar a cada uno de estos segmentos.
 

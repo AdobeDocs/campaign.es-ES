@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
-ht-degree: 58%
+source-wordcount: '1314'
+ht-degree: 57%
 ---
 # Monitorización de entregas en la IU de Campaign {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo obtener acceso a la lista de envíos, usar las fichas del panel de entregas y solucionar problemas de entregas lentas para que pueda supervisar las entregas y los problemas que se detectan durante la entrega de mensajes.
+
+>[!ENDSHADEBOX]
 
 La monitorización de las entregas es esencial para garantizar que las campañas sean eficientes y lleguen a los clientes. Adobe Campaign le proporciona herramientas para acceder a sus envíos y monitorizar su rendimiento a través de la lista de envíos y el panel de entregas.
 
@@ -163,7 +169,7 @@ También puede rastrear las entregas con diferentes informes a través del panel
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados de Campaign v8, Adobe supervisa y administra la infraestructura. Si experimenta problemas persistentes con los indicadores de entrega o la sincronización del panel, póngase en contacto con el Servicio de atención al cliente de Adobe.
+>Como usuario de Managed Cloud Services versión 8 de Campaign, Adobe supervisa y administra la infraestructura. Si experimenta problemas persistentes con los indicadores de entrega o la sincronización del panel, póngase en contacto con el Servicio de atención al cliente de Adobe.
 
 ## Solución de problemas de entregas lentas {#troubleshooting-slow-deliveries}
 
@@ -189,4 +195,4 @@ Los problemas del sistema pueden impedir que los servidores procesen los envíos
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados de Campaign v8, la supervisión de la infraestructura del servidor la administra Adobe. Si experimenta problemas de rendimiento persistentes con las entregas, póngase en contacto con el Servicio de atención al cliente de Adobe con sus registros de entregas.
+>Como usuario de Managed Cloud Services versión 8 de Campaign, la monitorización de la infraestructura del servidor se administra mediante Adobe. Si experimenta problemas de rendimiento persistentes con las entregas, póngase en contacto con el Servicio de atención al cliente de Adobe con sus registros de entregas.

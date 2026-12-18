@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 85%
+source-wordcount: '228'
+ht-degree: 72%
 ---
 # Ejemplo de extensión{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a extender el esquema nms:interaction con nuevos atributos, utilícelos en criterios de idoneidad y haga referencia a ellos en llamadas de SOAP para que pueda enriquecer los criterios de idoneidad de sus ofertas.
+
+>[!ENDSHADEBOX]
 
 En el caso de un contacto entrante (centro de llamadas o sitio web), las ofertas más relevantes se sugieren a un contacto determinado mediante un conjunto de reglas de elegibilidad. Para mejorar los criterios de idoneidad de sus ofertas, amplíe el esquema **nms:interaction**.
 

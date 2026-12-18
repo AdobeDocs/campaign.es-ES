@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 93%
+source-wordcount: '320'
+ht-degree: 83%
 ---
 # Administración de zonas horarias{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a elegir la zona horaria de las actividades programadas y a anularla para una actividad específica, como la importación de datos, para que pueda vincular las fechas a su zona horaria correcta.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign le permite administrar desfases temporales entre los distintos países de la misma instancia. La configuración aplicada se configura durante la creación de instancias.
 

@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '373'
-ht-degree: 100%
+source-wordcount: '412'
+ht-degree: 90%
 ---
 
 # Opción de canalización NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar la opción NmsPipeline_Config con nombres de déclencheur o un comodín y asigne un parámetro de consumidor único a cada entorno para que pueda enviar una copia del mensaje a cada instancia.
+
+>[!ENDSHADEBOX]
 
 Una vez que la autenticación funcione, [!DNL pipelined] puede recuperar los eventos y procesarlos. Solo procesa activadores configurados en Adobe Campaign e ignora al resto. El activador debe haberse generado desde Analytics y haber sido transferido a la canalización de antemano.
 La opción también se puede configurar con un comodín para capturar todos los activadores independientemente del nombre.

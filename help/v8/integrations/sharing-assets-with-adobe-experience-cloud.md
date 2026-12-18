@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 100%
+source-wordcount: '193'
+ht-degree: 81%
 ---
 # Uso compartido de activos con Adobe Experience Cloud{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a colocar recursos de sus bibliotecas de Adobe Experience Cloud al editar una entrega de correo electrónico o una página de aterrizaje, de modo que pueda utilizar un repositorio centralizado de recursos listos para su uso en marketing.
+
+>[!ENDSHADEBOX]
 
 [Recursos de Experience Cloud](https://experienceleague.adobe.com/es/docs/core-services/interface/services/audiences/overview){target="_blank"} proporciona un único repositorio centralizado de activos listos para su uso que se pueden compartir en varias soluciones. Un activo es un documento digital, imagen, vídeo o archivo de audio.
 

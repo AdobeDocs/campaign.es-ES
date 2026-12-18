@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '649'
-ht-degree: 65%
+source-wordcount: '688'
+ht-degree: 62%
 ---
 # Caso de uso: visualización del informe con las respuestas a una encuesta en línea{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un flujo de trabajo que recopile respuestas de encuestas en una lista, a crear un cubo a partir de la lista y a crear un informe con una tabla dinámica para poder ver el desglose de las respuestas.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

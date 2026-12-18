@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
-ht-degree: 100%
+source-wordcount: '498'
+ht-degree: 94%
 ---
 # Caso de uso: configurar la sustitución de campos{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar la sustitución aleatoria de campos para las direcciones semilla editando su esquema de datos y configurando la personalización para ahorrar tiempo al crear la entrega.
+
+>[!ENDSHADEBOX]
 
 La sustitución aleatoria de campos permite atribuir un valor de la lista de distribución a las direcciones semilla que están vacías cuando el usuario utiliza este valor en una entrega (por ejemplo: nombre, ciudad, etc.).
 

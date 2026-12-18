@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 73%
+source-wordcount: '583'
+ht-degree: 68%
 ---
 # Realización de consultas con una relación “varios a varios” {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a filtrar un elemento de colección con el operador no existe, cambie los nombres a mayúsculas y agregue un campo calculado para que pueda extraer perfiles sin registro de seguimiento durante un período definido.
+
+>[!ENDSHADEBOX]
 
 En este ejemplo, se desea recuperar los destinatarios no contactados durante los últimos 7 días. Esta consulta se refiere a todas las entregas.
 

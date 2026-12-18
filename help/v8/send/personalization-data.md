@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 45%
+source-wordcount: '664'
+ht-degree: 42%
 ---
 # Fuentes de datos de Personalization{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar datos de personalización de la base de datos de Campaign, un archivo externo y un origen de FDA, y a optimizar la personalización para que pueda mejorar el rendimiento del análisis de envío al procesar grandes volúmenes de datos.
+
+>[!ENDSHADEBOX]
 
 Los datos de Personalization se pueden recuperar de varios tipos de fuentes: fuente de datos de la base de datos de Campaign, fuente de datos de archivo externo o fuente de datos de la base de datos externa.
 

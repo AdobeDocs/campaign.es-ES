@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 91%
+source-wordcount: '215'
+ht-degree: 76%
 ---
 # Control de entregas{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo iniciar, pausar o detener un envío y generar una transición saliente para que pueda evitar repetir los pasos que ya realizó una actividad de flujo de trabajo anterior al iniciarla.
+
+>[!ENDSHADEBOX]
 
 Una acción del tipo **Delivery control** permite iniciar, pausar o detener una entrega.
 

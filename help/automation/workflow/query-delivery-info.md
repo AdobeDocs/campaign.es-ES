@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1775'
-ht-degree: 70%
+source-wordcount: '1815'
+ht-degree: 69%
 ---
 # Información de entrega de la consulta {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a contar clics para una entrega específica, buscar destinatarios que abrieron o no una entrega y dividir los destinatarios por comportamiento para que pueda realizar un seguimiento de una primera entrega según el comportamiento del destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Número de clics de una entrega específica {#number-of-clicks-for-a-specific-delivery}
 

@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
-ht-degree: 100%
+source-wordcount: '935'
+ht-degree: 95%
 ---
 # Formularios de entrada{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a estructurar un formulario de entrada para obtener un control de edición que se adapte automáticamente al tipo de datos correspondiente y utilice la etiqueta definida en el esquema, luego aplique formato y utilice controles y contenedores de tipo de lista.
+
+>[!ENDSHADEBOX]
 
 A continuación, se muestran algunos principios generales relacionados con el uso de formularios de entrada en Adobe Campaign.
 

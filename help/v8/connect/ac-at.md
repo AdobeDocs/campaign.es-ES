@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 43%
+source-wordcount: '1285'
+ht-degree: 42%
 ---
 # Trabajo con Campaign y Adobe Target
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a insertar una imagen dinámica desde Adobe Target, crear ofertas de redireccionamiento y audiencias, y crear una actividad de segmentación de experiencias para que pueda mostrar una versión dinámica del contenido cuando un destinatario abra un correo electrónico.
+
+>[!ENDSHADEBOX]
 
 Conecte Campaign y Target para incluir una oferta de Adobe Target en una entrega de correo electrónico de Adobe Campaign.
 
@@ -46,7 +53,7 @@ Esta integración le ayuda a implementar casos de uso de la siguiente manera: cu
 >[!NOTE]
 >* La integración solo admite imágenes estáticas. Los otros tipos de contenido no se pueden personalizar.
 >
->* Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign.
+>* Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para implementar Experience Cloud déclencheur con Campaign.
 
 Adobe Target puede utilizar los siguientes tipos de datos:
 
@@ -99,7 +106,7 @@ A continuación, puede definir los parámetros de imagen:
 * **[!UICONTROL Landing Page]** le permite redirigir la imagen predeterminada a una página de aterrizaje predeterminada. Esta URL solo se aplica cuando la imagen predeterminada se muestra en el correo electrónico final. Es opcional.
 * **[!UICONTROL Additional decision parameters]** define la asignación entre los campos definidos en los segmentos de Adobe Target y los campos de Adobe Campaign. Los campos de Adobe Campaign utilizados deben haberse especificado en el “rawbox”. En el ejemplo, añadimos el campo País.
 
-Si utiliza permisos de empresa en la configuración de Adobe Target, añada la propiedad correspondiente en este campo. Obtenga más información acerca de los permisos de empresa de Target en [Documentación de Adobe Target](https://experienceleague.adobe.com/es/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}.
+Si utiliza permisos de empresa en la configuración de Adobe Target, añada la propiedad correspondiente en este campo. Obtenga más información acerca de los permisos de empresa de Target en [Documentación de Adobe Target](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}.
 
 ![Inserte una imagen servida por el cuadro de diálogo de Adobe Target con la imagen predeterminada, la ubicación de destino, la página de aterrizaje y los parámetros de decisión](assets/target_13.png)
 
@@ -163,7 +170,7 @@ A continuación, añada contenido para cada audiencia:
 
 1. Seleccione el nombre de la ubicación que eligió al insertar la oferta dinámica en Adobe Campaign.
 
-   ![Actividad de segmentación de experiencias con la ubicación v_rawbox seleccionada en la lista Seleccionar ubicación](assets/target_15.png)
+   ![Actividad de segmentación de experiencias con la ubicación v_rawbox seleccionada en la lista Ubicación de Select](assets/target_15.png)
 
 1. Haga clic en el botón desplegable y seleccione **[!UICONTROL Change Redirect Offer]**.
 
@@ -171,7 +178,7 @@ A continuación, añada contenido para cada audiencia:
 
 1. Seleccione la oferta de redirección que había creado anteriormente.
 
-   ![Seleccione el cuadro de diálogo de oferta de redireccionamiento con la oferta de audiencia francesa seleccionada y el botón Guardar](assets/target_content_2.png)
+   ![Cuadro de diálogo de oferta de redireccionamiento de Select con la oferta de audiencia en francés seleccionada y el botón Guardar](assets/target_content_2.png)
 
 1. Siga el mismo procedimiento para la segunda experiencia.
 

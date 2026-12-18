@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '968'
-ht-degree: 55%
+source-wordcount: '1007'
+ht-degree: 53%
 ---
 # Creación de envíos de correo directo
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una entrega de correo postal, definir su audiencia y contenido de archivo, y validarlo para que pueda compartir un archivo de extracción con el proveedor que enviará los mensajes a las poblaciones objetivo.
+
+>[!ENDSHADEBOX]
 
 Las entregas de correo postal permiten generar un archivo de extracción que contenga datos sobre la población objetivo. A continuación, puede compartir este archivo con el proveedor que enviará los mensajes a las poblaciones objetivo.
 

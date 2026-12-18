@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
-ht-degree: 45%
+source-wordcount: '1151'
+ht-degree: 44%
 ---
 # Creación de una oferta
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una oferta, establecer su período de elegibilidad y filtros, asignar pesos para permitir que el motor decida entre varias ofertas, definir su contenido y previsualizarla.
+
+>[!ENDSHADEBOX]
 
 Para crear una oferta, siga los pasos a continuación:
 
@@ -70,7 +77,7 @@ En la pestaña **[!UICONTROL Eligibility]** de la oferta, aplique filtros al des
 
 Para ello, haga clic en el vínculo **[!UICONTROL Edit query]** y seleccione el filtro que desea aplicar.
 
-![Seleccione el asistente de condiciones de filtrado de destino, abierto desde el vínculo Editar consulta en la ficha Elegibilidad.](assets/offer_eligibility_create_003.png)
+![Asistente para condiciones de filtrado de segmentación de Select, abierto desde el vínculo Edit query en la ficha Eligibility.](assets/offer_eligibility_create_003.png)
 
 Si ya se han creado filtros predefinidos, puede seleccionarlos de la lista de filtros de usuario. [Más información](interaction-predefined-filters.md)
 

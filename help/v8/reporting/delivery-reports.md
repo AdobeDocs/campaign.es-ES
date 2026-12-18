@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
-ht-degree: 55%
+source-wordcount: '1106'
+ht-degree: 54%
 ---
 # Informes de envío {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a los informes de envío desde la descripción general de envío y lea los informes Tracking indicators, Delivery summary, Hot clicks y Tracking statistics para poder realizar un seguimiento de la ejecución de los envíos.
+
+>[!ENDSHADEBOX]
 
 Se puede realizar un seguimiento de la ejecución de los envíos a través de diversos informes accesibles desde la información general de entrega.
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 100%
+source-wordcount: '322'
+ht-degree: 88%
 ---
 # Definición de contenido condicional{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a establecer las condiciones de visibilidad de los elementos del informe y a utilizar una actividad de prueba para cambiar la secuencia de las páginas de modo que pueda controlar qué elementos y páginas se muestran según las condiciones.
+
+>[!ENDSHADEBOX]
 
 Se puede condicionar la visualización de elementos o páginas específicas del informe.
 

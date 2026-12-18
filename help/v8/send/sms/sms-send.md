@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '181'
 ht-degree: 2%
 ---
 # Envíe su envío de SMS a la audiencia {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a enviar un envío de SMS validado a su audiencia, elija una acción de envío y ejecute el análisis para poder ver el volumen real de la audiencia antes de que se confirme el envío.
+
+>[!ENDSHADEBOX]
 
 Cuando se valida el SMS, ahora puede enviarlo a su audiencia.
 

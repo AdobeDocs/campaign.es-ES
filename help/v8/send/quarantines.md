@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 30%
+source-wordcount: '1456'
+ht-degree: 29%
 ---
 # Cuarentena {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda en qué se diferencia la cuarentena de la lista de bloqueados de la, por qué un correo electrónico, un teléfono o un dispositivo están en cuarentena, y cómo acceder a las direcciones en cuarentena y quitarlas para evitar que los proveedores de acceso a Internet lo agreguen a la lista de bloqueados de la.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign administra una lista de direcciones en cuarentena para canales en línea (correo electrónico, SMS, notificación push). Algunos proveedores de acceso a Internet consideran automáticamente los correos electrónicos como correo no deseado si la tasa de direcciones no válidas es demasiado alta. Por lo tanto, la cuarentena le permite evitar ser agregado a la lista de bloqueados de la por estos proveedores. Además, la cuarentena reduce el coste de envío de los SMS mediante la exclusión en los envíos de los números de teléfono incorrectos.
 

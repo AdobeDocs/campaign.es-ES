@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
-ht-degree: 74%
+source-wordcount: '3171'
+ht-degree: 73%
 ---
 # Adición de campos a un formulario web{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a agregar campos de entrada, listas desplegables, casillas de verificación, botones de opción, cuadrículas y captchas a un formulario web para que pueda permitir a los usuarios introducir información y seleccionar opciones.
+
+>[!ENDSHADEBOX]
 
 En un formulario web, los campos permiten a los usuarios introducir información y seleccionar opciones. Los formularios web pueden ofrecer campos de entrada, campos de selección, contenido estático y avanzado (captchas, suscripciones, etc.).
 

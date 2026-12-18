@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 11%
 ---
 # Trabajo con Campaign y Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conectar Adobe Experience Manager as a Cloud Service, importar contenido de correo electrónico e importar recursos para que pueda administrar el contenido de sus envíos de correo electrónico directamente en Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 La integración entre Adobe Campaign y Adobe Experience Manager le permite gestionar el contenido de las entregas de los correos electrónicos y los formularios directamente en Adobe Experience Manager.
 
@@ -57,7 +63,7 @@ Las secciones siguientes describen la integración en la consola del cliente de 
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para integrar Adobe Experience Manager con Campaign.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para integrar Adobe Experience Manager con Campaign.
 
 ## Importación de contenido desde Adobe Experience Manager {#integrating-with-aem}
 
@@ -115,7 +121,7 @@ El boletín ya está listo y sincronizado en Adobe Campaign.
 
    ![Barra de herramientas de envío de correo electrónico de Campaign con el botón Sincronizar resaltado](assets/aem_authoring_8.png)
 
-1. Seleccione la entrega de AEM creada anteriormente en [!DNL Adobe Experience Manager] y confirme haciendo clic en **[!UICONTROL Ok]**.
+1. Select la entrega de AEM creada anteriormente en [!DNL Adobe Experience Manager] y confirme haciendo clic en **[!UICONTROL Ok]**.
 
    ![Sincronizar con el cuadro de diálogo de contenido de AEM que enumera los correos electrónicos de AEM aprobados con la fila de Newsletter seleccionada](assets/aem_authoring_11.png)
 
@@ -151,7 +157,7 @@ El recurso se ha cargado a la **biblioteca de Adobe Experience Manager Assets**.
 
    ![Lista de envíos de campaña en la pestaña Campañas con el botón Crear resaltado](assets/aem_assets_3.png)
 
-1. Seleccione una **plantilla de envíos** y asigne un nombre a la entrega.
+1. Select tiene **plantilla de envíos** y asigne un nombre a la entrega.
 
 1. Defina y personalice el contenido del mensaje. [Más información](../send/email.md)
 
@@ -163,10 +169,10 @@ El recurso se ha cargado a la **biblioteca de Adobe Experience Manager Assets**.
 
 1. Desde el icono **Image**, accede al menú **[!UICONTROL Select a shared asset]**.
 
-   ![Menú de imagen del editor de correo electrónico de Campaign con Seleccionar un recurso compartido resaltado](assets/aem_assets_4.png)
+   ![Menú de imagen del editor de correo electrónico de Campaign con Select como recurso compartido resaltado](assets/aem_assets_4.png)
 
-1. En la ventana de selección, selecciona una imagen de tu **biblioteca Adobe Experience Manager Assets** y, a continuación, **selecciona**.
+1. En la ventana de selección, selecciona una imagen de tu **biblioteca Adobe Experience Manager Assets** y luego **Select**.
 
-   ![Seleccione una ventana de recursos compartidos que enumere los archivos de biblioteca de AEM Assets con jogging-newsletter.jpg seleccionado](assets/aem_assets_5.png)
+   ![Select es una ventana de recursos compartidos que enumera archivos de biblioteca de AEM Assets con jogging-newsletter.jpg seleccionado](assets/aem_assets_5.png)
 
 El recurso se ha cargado a su envío de correo electrónico. Ahora puede especificar la audiencia de destino, confirmar la entrega y continuar enviándolo.

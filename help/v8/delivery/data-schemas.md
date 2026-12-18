@@ -39,12 +39,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 100%
+source-wordcount: '611'
+ht-degree: 93%
 ---
 # Uso de esquemas de datos en Campaign{#data-schemas}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a estructurar un esquema de administración de contenido con tipos de datos, propiedades, elementos de colección y referencias de elementos para que pueda factorizar la definición de un elemento y reutilizarlo en otros elementos con la misma estructura.
+
+>[!ENDSHADEBOX]
 
 A continuación se muestran algunos principios generales sobre el uso de esquemas de datos en Adobe Campaign.
 

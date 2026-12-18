@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 83%
+source-wordcount: '834'
+ht-degree: 79%
 ---
 # Representación de la bandeja de entrada{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la renderización de la Bandeja de entrada, comprenda los tokens de Litmus y lea el informe de renderización de la Bandeja de entrada para que pueda comprobar que el mensaje se muestra de forma óptima en una gran variedad de clientes, correos web y dispositivos.
+
+>[!ENDSHADEBOX]
 
 ## Acerca del procesamiento de la bandeja de entrada {#about-inbox-rendering}
 

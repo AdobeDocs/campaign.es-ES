@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
-ht-degree: 64%
+source-wordcount: '3032'
+ht-degree: 63%
 ---
-# Ofertas en un canal de entrada{#offers-on-an-inbound-channel}
+# Ofertas en un canal entrante{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a presentar una oferta a un visitante anónimo y a cambiar a un entorno anónimo para contactos no identificados, de modo que pueda mostrar ofertas genéricas a exploradores anónimos y ofertas personalizadas a clientes en cuanto inicien sesión.
+
+>[!ENDSHADEBOX]
 
 ## Presentación de una oferta a un visitante anónimo {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -77,7 +81,7 @@ Se obtiene una estructura de árbol que contiene el nuevo entorno:
    * URL con imagen
    * URL de destino
 
-   ![Seleccione un cuadro de diálogo de expresión con el campo Título elegido como campo de contenido de oferta del espacio de oferta](assets/offer_inbound_anonymous_example_030.png)
+   ![Select estableció un cuadro de diálogo de expresión con el campo Título elegido como campo de contenido de oferta del espacio de oferta](assets/offer_inbound_anonymous_example_030.png)
 
 1. Edite la función de procesamiento HTML, por ejemplo:
 

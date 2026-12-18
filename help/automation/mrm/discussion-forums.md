@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '568'
-ht-degree: 42%
+source-wordcount: '601'
+ht-degree: 39%
 ---
 # Foros de debate{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a acceder a un foro y a publicar en él, suscríbase para poder recibir un mensaje de correo electrónico de notificación cada vez que se publique un mensaje y solucionar problemas con la entrega de notificaciones.
+
+>[!ENDSHADEBOX]
 
 Los operadores de Adobe Campaign pueden utilizar foros de debate para compartir información. Cada uno de los elementos siguientes tiene su propio foro: planes, programas, campañas, recursos de marketing, simulaciones y existencias. Cada operador también tiene un foro personal. Todos los debates son públicos, incluso en foros personales.
 

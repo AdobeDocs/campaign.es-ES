@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 86%
+source-wordcount: '235'
+ht-degree: 71%
 ---
 # Señal externa{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar la actividad Señal externa, activar su transición con una llamada PostEvent y definir eventos de caducidad cuando no se reciba ninguna señal para que pueda ejecutar en déclencheur un conjunto de tareas en un flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 La actividad **External signal** permite activar la ejecución de un conjunto de tareas en un flujo de trabajo a una programación.
 

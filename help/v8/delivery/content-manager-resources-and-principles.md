@@ -38,13 +38,18 @@ role_v2:
 topic_v2:
   - id: ce44533e-8ec8-4e11-a9e9-78b0fe561832
     internal-label: Content structure
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 100%
+source-wordcount: '277'
+ht-degree: 85%
 ---
 # Recursos y principios del gestor de contenido{#content-manager-resources-and-principles}
 
+>[!BEGINSHADEBOX]
+
+**En esta página:** Comprenda cómo se combinan los bloques de contenido estructurados en un documento XML con hojas de estilo de plantilla XSL o JavaScript, y qué recursos son necesarios para que pueda generar el resultado de la plantilla de publicación en los formatos de texto y HTML.
+
+>[!ENDSHADEBOX]
 
 Se debe definir una plantilla de publicación que contenga plantillas de transformación para cada contenido.
 

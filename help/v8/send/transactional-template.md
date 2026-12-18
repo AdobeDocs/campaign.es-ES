@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1489'
-ht-degree: 42%
+source-wordcount: '1525'
+ht-degree: 41%
 ---
 # Crear y publicar una plantilla para la mensajería transaccional{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una plantilla y su contenido, pruébela con direcciones semilla, obtenga una vista previa y realice pruebas, y después publíquela para que pueda enviar mensajes vinculados a eventos en tiempo real y por lotes.
+
+>[!ENDSHADEBOX]
 
 Cada evento puede almacenar en déclencheur un mensaje personalizado. Para que esto suceda, debe crear una plantilla de mensaje para que coincida con cada tipo de evento. Las plantillas contienen la información necesaria para personalizar el mensaje transaccional. También puede utilizar plantillas para probar la vista previa del mensaje y enviar pruebas utilizando las direcciones semilla antes de enviar al destinatario final.
 
@@ -113,7 +120,7 @@ Una dirección semilla permite mostrar una previsualización del mensaje, enviar
 
    ![Cuadro de diálogo Dirección semilla con los campos Etiqueta, Correo electrónico e Identificador externo](assets/messagecenter_create_seed_2.png)
 
-1. Insertar datos de prueba. [Obtenga más información sobre los datos de personalización en la documentación de Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. Insertar datos de prueba. [Obtenga más información sobre los datos de personalización en la documentación de Campaign Classic v7](https://experienceleague.adobe.com/es/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Cuadro de diálogo Dirección semilla con datos de prueba en la sección Contenido, escrito como XML para el contexto de evento](assets/messagecenter_create_custo_3.png)
 

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 31f38870-1781-4185-9022-d4fd6a31c94a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/SQgbIgxLE5Ef10i6wI07XBeEgBsTpxpMrFIMjgv5Lwo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '478'
-ht-degree: 48%
+source-wordcount: '516'
+ht-degree: 44%
 ---
 # Trabajo con entornos{#work-with-environments}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda cómo funcionan los entornos Design y Live y cómo crear un entorno para interacciones anónimas de modo que el contacto disponga de distintas ofertas en función de si se ha identificado o no a este contacto.
+
+>[!ENDSHADEBOX]
 
 ## Entornos en directo y de diseño{#live-design-environments}
 

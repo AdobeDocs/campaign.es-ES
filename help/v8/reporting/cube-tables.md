@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
-ht-degree: 48%
+source-wordcount: '1314'
+ht-degree: 47%
 ---
 # Uso de cubos para explorar datos{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo crear informes basados en un cubo, generar una población de destinatarios a partir de celdas de informes e insertar una tabla dinámica para que pueda identificar y seleccionar datos de la base de datos.
+
+>[!ENDSHADEBOX]
 
 Utilice los cubos para crear informes e identificar y seleccionar datos de la base de datos. Se puede:
 
@@ -74,7 +80,7 @@ Los botones **[!UICONTROL Add]** en cada eje permiten añadir dimensiones.
 
 ![Botón Agregar en el eje de líneas del informe Nuevo perfil de cliente para agregar una dimensión](assets/cube-switch.png)
 
-1. Seleccione las dimensiones que desea mostrar en las líneas y columnas de la tabla. Para ello, arrastre y suelte las dimensiones disponibles.
+1. Select las dimensiones que se van a mostrar en las líneas y columnas de la tabla. Para ello, arrastre y suelte las dimensiones disponibles.
 1. Seleccione las dimensiones que desee añadir a la tabla desde la lista:
    ![Agregue una dimensión al cuadro de diálogo de columna que enumera Ciudad, País, Fecha de última compra e Importe de compras](assets/cube-select-dimension.png)
 
@@ -196,4 +202,4 @@ Para crear una tabla y explorar los datos de un cubo, siga los pasos a continuac
 
    ![Ficha Datos de la tabla dinámica con el cubo Nuevo perfil de cliente seleccionado en el campo Cubo](assets/cube-selected-in-report.png)
 
-   Esto permite generar el informe que se desea mostrar. Para obtener más información, consulte [Paso 2 - Seleccionar líneas y columnas](#step-2---select-lines-and-columns).
+   Esto permite generar el informe que se desea mostrar. Para obtener más información, consulte [Paso 2 - Líneas y columnas de Select](#step-2---select-lines-and-columns).

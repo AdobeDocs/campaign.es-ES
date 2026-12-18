@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # Monitorización y seguimiento de un SMS
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a leer las pestañas Resumen, Envío, Exclusiones, Seguimiento y Auditoría del panel de envío de SMS y a comprender los errores de SMS para que pueda averiguar qué sucede después de realizar el envío.
+
+>[!ENDSHADEBOX]
 
 Es importante monitorizar la entrega de SMS para asegurarse de que las campañas de marketing sean eficientes.
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 90%
+source-wordcount: '423'
+ht-degree: 83%
 ---
 # Envío continuo{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a agregar nuevos destinatarios a una entrega existente con una acción de entrega continua, a procesar errores y a configurarla para que pueda evitar crear una nueva entrega cada vez.
+
+>[!ENDSHADEBOX]
 
 Una acción del tipo **Entrega continua** permite agregar nuevos destinatarios a una entrega existente. Este tipo de envío evita tener que crear una nueva cada vez: este modo suele ser más eficaz, en particular para alertas de bajo volumen o notificaciones enviadas cuando es necesario.
 

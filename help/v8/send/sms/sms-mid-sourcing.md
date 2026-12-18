@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 11%
+source-wordcount: '801'
+ht-degree: 10%
 ---
 # SMS en una infraestructura intermediaria {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear el operador de SMS, la cuenta externa de SMS y la cuenta externa de SMPP, y a configurar una plantilla de envío que haga referencia a la cuenta externa para optimizar el proceso de envío en una infraestructura intermediaria.
+
+>[!ENDSHADEBOX]
 
 El envío de envíos SMS con una infraestructura intermediaria requiere lo siguiente:
 

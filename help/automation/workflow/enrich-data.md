@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 57%
+source-wordcount: '1101'
+ht-degree: 55%
 ---
 # Enriquecimiento de datos{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a segmentar destinatarios, agregue su puntuación de competencia más alta con la actividad de enriquecimiento y divida los destinatarios por puntuación para que pueda realizar envíos personalizados según sus puntuaciones más altas.
+
+>[!ENDSHADEBOX]
 
 ## Acerca del enriquecimiento de datos {#about-enriching-data}
 
@@ -88,7 +92,7 @@ En este ejemplo, aprenderá a personalizar las entregas según el campo **[!UICO
 
 1. A continuación, seleccione la opción **[!UICONTROL Data linked to the filtering dimension]**, seleccione la tabla **[!UICONTROL Competition results]**, y haga clic en **[!UICONTROL Next]**.
 
-   ![Seleccione campos para agregar pantalla con el vínculo Competition results seleccionado en Datos vinculados a la dimensión de filtrado.](assets/uc1_enrich_7.png)
+   ![Campos de Select para agregar pantalla con el vínculo Competition results seleccionado en Datos vinculados a la dimensión de filtrado.](assets/uc1_enrich_7.png)
 
 1. Introduzca una ID y una etiqueta y, en el campo **[!UICONTROL Limit the line count]**, seleccione la opción **[!UICONTROL Data collected]**. En el campo **[!UICONTROL Lines to retrieve]**, seleccione “1” como valor. Para cada destinatario, la actividad de enriquecimiento añade una sola línea desde la tabla **[!UICONTROL Competition results]** a la tabla de trabajo del flujo de trabajo. Haga clic **[!UICONTROL Next]**.
 

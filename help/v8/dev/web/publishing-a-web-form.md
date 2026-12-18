@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 82%
+source-wordcount: '1517'
+ht-degree: 80%
 ---
 # Publicación de un formulario web{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a cargar previamente los datos del formulario, administrar el ciclo de vida de un formulario, publicarlo, enviarlo por correo electrónico y registrar las respuestas para que pueda supervisar el impacto del formulario web.
+
+>[!ENDSHADEBOX]
 
 ## Precarga de los datos del formulario {#pre-loading-the-form-data}
 

@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # Administración de claves y unicidad {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar el flujo de trabajo de alertas de unicidad, lea la tabla de unicidad de auditoría y aplique la entrega, actualice los datos y las protecciones de consulta para reducir el riesgo de insertar claves duplicadas en una implementación empresarial (FDAC).
+
+>[!ENDSHADEBOX]
 
 En el contexto de una implementación [empresarial (FDAC)](enterprise-deployment.md), la clave principal es un identificador único universal (UUID), que es una cadena de caracteres. Para crear este UUID, el elemento principal del esquema debe contener los atributos **autouuid** y **autopk** establecidos en **true**.
 

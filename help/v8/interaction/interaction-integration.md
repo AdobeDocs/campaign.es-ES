@@ -5,6 +5,7 @@ description: Obtenga información sobre cómo añadir una oferta en una página 
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1566'
-ht-degree: 59%
+source-wordcount: '1605'
+ht-degree: 58%
 ---
 # Adición de una oferta en una página web{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a llamar al motor de oferta en modo HTML o en modo XML y a través de SOAP para que pueda devolver contenido de oferta en un elemento de destino y presentar o actualizar ofertas para un contacto determinado.
+
+>[!ENDSHADEBOX]
 
 Para llamar al motor de oferta en una página web, inserte una llamada a un código JavaScript directamente en la página. Esta llamada devuelve el contenido de la oferta en un elemento de destino.
 

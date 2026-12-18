@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '709'
-ht-degree: 81%
+source-wordcount: '749'
+ht-degree: 77%
 ---
 # Transferencia de archivos{#file-transfer}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a descargar, cargar, probar la presencia y mostrar archivos con la actividad de transferencia de archivos para que pueda recibir o enviar archivos en un servidor mediante Azure Blob Storage, S3, FTP o SFTP.
+
+>[!ENDSHADEBOX]
 
 La actividad de **Transferencia de archivos** permite recibir o enviar archivos, probar la presencia de archivos o mostrar archivos en un servidor. El protocolo utilizado es Azure Blob Storage, Amazon Simple Storage Service (S3), FTP o SFTP.
 Con la conexión S3, Azure Blob Storage o SFTP, también puede importar datos de segmentos a Adobe Campaign con la plataforma de datos del cliente en tiempo real de Adobe. Para obtener más información, consulte esta [Documentación](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=es#catalog){target="_blank"}.

@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
-ht-degree: 65%
+source-wordcount: '1613'
+ht-degree: 64%
 ---
 # Creación de entregas de LINE
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar el canal LINE, crear una entrega, definir el tipo de contenido y acceder a los informes para poder enviar mensajes de LINE y medir la eficacia de su entrega.
+
+>[!ENDSHADEBOX]
 
 LINE es una aplicación gratuita de mensajería instantánea, llamadas de voz y vídeo disponible en todos los sistemas operativos móviles y en PC. Puede utilizar Adobe Campaign para enviar mensajes de LINE.
 
@@ -136,7 +142,7 @@ Para crear una entrega de [!DNL LINE], debe seguir estos pasos:
 
 1. Haga clic en **[!UICONTROL Add]** para seleccionar su **[!UICONTROL Delivery target population]**.
 
-   ![Cuadro de diálogo Seleccionar destino, pestaña Destino principal, con el botón Agregar para la población de destinatarios de envío](assets/line_message_09.png)
+   ![Cuadro de diálogo de destinatario de Select, ficha Destino principal, con el botón Agregar para la población de destinatarios de envío](assets/line_message_09.png)
 
 1. Seleccione si desea dirigirse a los suscriptores de [!DNL LINE] directamente o en función de su suscripción de [!DNL LINE] y haga clic en **[!UICONTROL Next]**. En este ejemplo, seleccionamos **[!UICONTROL By LINE V2 subscription]**.
 
@@ -262,7 +268,7 @@ En este ejemplo, se crea y configura un mensaje de texto y una imagen que contie
 
    Para obtener más información, consulte [Identificación de poblaciones destinatarias](../../start/create-message.md#target-population).
 
-   ![Envío con el vínculo Para y el cuadro de diálogo Seleccionar destino que muestra el botón Agregar para definir la población objetivo](assets/line_usecase_02.png)
+   ![Envío con el vínculo Para y el cuadro de diálogo de Select Target que muestra el botón Agregar para definir la población objetivo](assets/line_usecase_02.png)
 
 1. Haga clic en **[!UICONTROL Add]** para crear el mensaje y seleccione el **[!UICONTROL Content type]**.
 

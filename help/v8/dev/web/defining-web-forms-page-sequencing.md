@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '938'
-ht-degree: 75%
+source-wordcount: '977'
+ht-degree: 72%
 ---
 # Definición de la secuenciación de la página de formularios web{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a insertar un salto a otra página o formulario, utilice el cuadro Prueba y agregue scripts para que pueda secuenciar un formulario y mostrar páginas diferentes según las respuestas proporcionadas por los usuarios.
+
+>[!ENDSHADEBOX]
 
 El formulario puede contener una o más páginas. Se crea mediante un diagrama que permite secuenciar las páginas y las pruebas, la ejecución de scripts, los saltos de página y los pasos de registro. El modo del diseño del diagrama global es el mismo que para un flujo de trabajo de la campaña.
 

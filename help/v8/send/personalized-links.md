@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: d0e00b40-e7dd-4484-b37c-fd3f3ac70fda
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/db52FJQfk-8DNGpeaGfqvs-SSXNbgngxpqUNzWqNfrc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '642'
-ht-degree: 48%
+source-wordcount: '676'
+ht-degree: 46%
 ---
 # Seguimiento de vínculos personalizados {#tracking-personalized-links}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a escribir instrucciones de preprocesamiento, comprender la detección de URL, codificar parámetros de URL y realizar un bucle con foreach para poder rastrear los vínculos que contienen personalización en el contenido del correo electrónico.
+
+>[!ENDSHADEBOX]
 
 Los vínculos del contenido del correo electrónico que contienen personalización necesitan rastrearse con una sintaxis específica.
 

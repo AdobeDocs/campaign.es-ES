@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 47%
+source-wordcount: '457'
+ht-degree: 44%
 ---
 # Creación de contenido condicional{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear contenido condicional con expresiones if, else y else if y a crear un correo electrónico multilingüe para poder crear una personalización avanzada.
+
+>[!ENDSHADEBOX]
 
 Al configurar los campos de contenido condicionados, puede crear una personalización avanzada. Los bloques de texto o las imágenes completas se sustituyen cuando se cumple una condición concreta.
 
@@ -48,13 +54,13 @@ Para crear contenido condicional según el valor de un campo, aplique los pasos 
 
 1. Rellene los parámetros de la expresión **if**.
 
-   * Seleccione el primer elemento de la expresión, **`<FIELD>`**, y haga clic en el icono de personalización para reemplazarlo por el campo de prueba.
+   * Select el primer elemento de la expresión, **`<FIELD>`**, y haga clic en el icono de personalización para reemplazarlo por el campo de prueba.
    * Reemplace **`<VALUE>`** por el valor del campo para el que se debe cumplir la condición. Este valor debe estar entre comillas.
    * Especifique el contenido que desea que se inserte cuando se cumpla la condición. Puede ser un texto, una imagen, un formulario, un vínculo de hipertexto, etc.
 
    ![Condición en un correo electrónico](assets/condition-in-email.png)
 
-1. Haga clic en la ficha **[!UICONTROL Preview]** para ver el contenido del mensaje según el destinatario de la entrega. Seleccione un destinatario para el cual la condición sea verdadera para comprobar el contenido. A continuación, seleccione otro destinatario para el cual sea falso y vuelva a comprobarlo.
+1. Haga clic en la ficha **[!UICONTROL Preview]** para ver el contenido del mensaje según el destinatario de la entrega. Select es un destinatario para el cual la condición es verdadera para comprobar el contenido. A continuación, seleccione otro destinatario para el cual sea falso y vuelva a comprobarlo.
 
 Se pueden añadir otros casos y definir contenido diferente según los valores de uno o varios campos. Para ello, utilice **[!UICONTROL Conditional content > Else]** y **[!UICONTROL Conditional content > Else if]**. Estas expresiones se configuran del mismo modo que la expresión **if**.
 

@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1529'
-ht-degree: 44%
+source-wordcount: '1558'
+ht-degree: 43%
 ---
 # Creación de programas y campañas{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear la jerarquía de planes y programas, a crear una campaña y a usar el panel de campañas para que pueda administrar y organizar acciones de marketing.
+
+>[!ENDSHADEBOX]
 
 Los componentes de orquestación de campaña se encuentran en la pestaña **[!UICONTROL Campaigns]**: aquí puede ver una descripción general de los programas y campañas de marketing, y sus elementos asociados.
 

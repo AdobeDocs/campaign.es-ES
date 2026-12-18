@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 75%
+source-wordcount: '190'
+ht-degree: 61%
 ---
 # Configuración de ejecución{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a programar una simulación para un momento de baja actividad en función de la prioridad y registre consultas SQL en el historial para optimizar el rendimiento de Adobe Campaign y detectar posibles errores de funcionamiento.
+
+>[!ENDSHADEBOX]
 
 En caso necesario, se pueden especificar los ajustes de ejecución al crear la simulación. Estos ajustes permiten ejecutar la simulación durante un periodo de baja actividad en función de su prioridad o guardar consultas SQL en el registro. Este paso es opcional.
 

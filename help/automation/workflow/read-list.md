@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 78%
+source-wordcount: '663'
+ht-degree: 73%
 ---
 # Lista de lectura{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la actividad Leer lista para copiar los datos de una lista en la tabla de trabajo del flujo de trabajo, filtrarlos y excluir las direcciones de correo electrónico de un destino de entrega para que pueda utilizar los datos en todo el flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Los datos procesados en un flujo de trabajo pueden proceder de listas en las que se han preparado o estructurado los datos (después de una segmentación previa o carga de archivo).
 

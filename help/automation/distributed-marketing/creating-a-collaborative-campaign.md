@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 76%
+source-wordcount: '1189'
+ht-degree: 73%
 ---
 # Creación de una campaña colaborativa{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una campaña de colaboración por formulario, por campaña, por aprobación de destino o como una campaña simple, y a crear un paquete de campaña para que pueda poner una campaña a disposición de las entidades locales.
+
+>[!ENDSHADEBOX]
 
 La entidad central crea campañas de colaboración a partir de plantillas de campañas de **Distributed Marketing.** Consulte [Introducción al marketing distribuido](about-distributed-marketing.md).
 

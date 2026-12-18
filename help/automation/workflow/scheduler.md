@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 35%
+source-wordcount: '509'
+ht-degree: 33%
 ---
 # Planificador {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a aplicar las prácticas recomendadas del Planificador, como limitar la frecuencia para evitar el rendimiento degradado del sistema y la congestión de la base de datos, y configurar la frecuencia de activación y el período de validez de la actividad del Planificador.
+
+>[!ENDSHADEBOX]
 
 El **Scheduler** es una tarea persistente que activa su transición en el momento especificado por su programación.
 
@@ -56,7 +60,7 @@ Un asistente le permite definir la frecuencia y el periodo de validez de la acti
 
 1. Seleccione la frecuencia de activación y haga clic en **[!UICONTROL Next]**.
 
-   ![Asistente de edición de programación, Seleccionar tipo de frecuencia: varias veces al día, Diario, Semanal, Mensual, Una vez](assets/s_user_segmentation_scheduler2.png)
+   ![Asistente de edición de programación, tipo de frecuencia de Select: varias veces al día, diario, semanal, mensual, una vez](assets/s_user_segmentation_scheduler2.png)
 
 1. Indique las horas y días de activación. Los parámetros de este paso dependen de la frecuencia seleccionada en el paso anterior. Si elige iniciar la actividad varias veces al día, las opciones de configuración serán las siguientes:
 

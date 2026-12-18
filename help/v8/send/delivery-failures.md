@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 53%
 ---
 # Comprender los errores de envío {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a distinguir las devoluciones en firme de las devoluciones en blanco, leer errores sincrónicos y asincrónicos, administrar reintentos y solucionar problemas de entregas fallidas para que pueda diagnosticar y resolver problemas comunes de errores de entregas.
+
+>[!ENDSHADEBOX]
 
 Las devoluciones son el resultado de un intento de entrega y un error en el que el ISP proporciona avisos de error de devolución. El procesamiento de la manipulación de devoluciones es una parte esencial del estado de la lista. Una vez que un correo electrónico determinado ha rebotado varias veces, este proceso indica su supresión.
 

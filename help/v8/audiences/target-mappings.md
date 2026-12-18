@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 32%
+source-wordcount: '484'
+ht-degree: 29%
 ---
 # Trabajar con asignaciones de destino{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a revisar las asignaciones de destino integradas y a crear una asignación de destino personalizada para que pueda dirigir las entregas a una tabla de destinatarios personalizada o a una dimensión de filtrado diferente.
+
+>[!ENDSHADEBOX]
 
 De manera predeterminada, las plantillas de envío de correo electrónico y SMS tienen como destino **[!UICONTROL Recipients]**. Por consiguiente, la asignación de destinatario utiliza los campos de la tabla **nms:recipient**.
 
@@ -79,7 +86,7 @@ El asistente de creación de asignaciones de destino de Adobe Campaign le ayuda 
 
 1. Cree una nueva asignación de destino y seleccione el esquema personalizado como dimensión de segmentación.
 
-   ![Seleccione el paso de dimensión de segmentación del nuevo asistente de asignación de destino, con Contratos de dimensión de segmentación y Clientes de etiquetas.](assets/new-target-mapping.png)
+   ![Paso de dimensión de segmentación de Select del nuevo asistente de asignación de destino, con Contratos de dimensión de segmentación y clientes de etiquetas.](assets/new-target-mapping.png)
 
 
 1. Indique los campos donde se almacena la información de perfil: apellidos, nombre, correo electrónico, dirección, etc.

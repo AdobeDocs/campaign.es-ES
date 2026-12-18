@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
-ht-degree: 38%
+source-wordcount: '1372'
+ht-degree: 37%
 ---
 # Administración de recursos de marketing{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a agregar, bloquear, aprobar y publicar recursos de marketing, y a vincularlos a campañas para que pueda realizar un seguimiento del estado y el historial de cada recurso en cualquier momento.
+
+>[!ENDSHADEBOX]
 
 Utilice Adobe Campaign para administrar y rastrear los recursos de marketing implicados en el ciclo de vida de la campaña. Estos recursos de marketing pueden ser un documento técnico, un archivo de datos, un logotipo o cualquier otro recurso relacionado con una campaña.
 

@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 74%
+source-wordcount: '367'
+ht-degree: 66%
 ---
 # Realización de consultas mediante la administración de agrupación {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a abrir el Editor de consultas genérico, seleccionar columnas de salida con un recuento de claves principales y aplicar Agrupar por + Tener para poder agrupar datos y realizar una selección de lo que se ha agrupado.
+
+>[!ENDSHADEBOX]
 
 En este ejemplo, se desea ejecutar una consulta para buscar todos los dominios de correo electrónico que han sido objetivos más de 30 veces durante las entregas anteriores.
 

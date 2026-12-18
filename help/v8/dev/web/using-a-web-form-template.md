@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 82%
+source-wordcount: '293'
+ht-degree: 73%
 ---
 # Uso de una plantilla de formulario web{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a convertir un formulario existente en una plantilla y a crear una nueva plantilla de formulario para que pueda reutilizar su configuración y crear nuevos formularios.
+
+>[!ENDSHADEBOX]
 
 Las plantillas de formulario son configuraciones reutilizables que permiten crear formularios nuevos. De forma predeterminada, las plantillas de formulario se almacenan con las plantillas de aplicación web en el nodo **[!UICONTROL Resources > Templates > Web application templates]**.
 

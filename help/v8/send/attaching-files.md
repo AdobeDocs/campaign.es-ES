@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
-ht-degree: 72%
+source-wordcount: '1321'
+ht-degree: 71%
 ---
 # Adjuntar archivos a un correo electrónico{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seguir las protecciones de datos adjuntos, adjuntar un archivo local y crear archivos adjuntos calculados para que pueda personalizar el contenido de los datos adjuntos para cada destinatario.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de los archivos adjuntos de correo electrónico {#about-email-attachments}
 

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
-ht-degree: 65%
+source-wordcount: '2211'
+ht-degree: 64%
 ---
 # Proveedores, stock y presupuestos{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo crear proveedores de servicios y sus estructuras de costos, configurar la administración de existencias y pedidos, y calcular presupuestos para que pueda determinar los costos asociados con una entrega y administrar las existencias correspondientes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permite definir proveedores de servicios que participan en los trabajos realizados dentro de las campañas. La información sobre los proveedores de servicios y las estructuras de coste relacionadas la define el administrador de Adobe Campaign desde la vista principal. Se hace referencia al proveedor de servicios desde la entrega, y las estructuras de coste permiten el cálculo de los costes asociados con esta entrega, así como la gestión de stock correspondiente.
 

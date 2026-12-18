@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '334'
-ht-degree: 23%
+source-wordcount: '362'
+ht-degree: 22%
 ---
 # Definición del contenido del SMS {#sms-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a escribir texto SMS, insertar campos de personalización y previsualizar el mensaje seleccionando un destinatario para que pueda comprobar la configuración de personalización.
+
+>[!ENDSHADEBOX]
 
 Para configurar el contenido de su envío de SMS:
 

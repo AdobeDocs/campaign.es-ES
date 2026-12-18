@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1159'
-ht-degree: 72%
+source-wordcount: '1194'
+ht-degree: 70%
 ---
 # Cupones personalizados{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear cupones anónimos e individuales, insertar un cupón en una entrega de correo electrónico y administrar cupones insuficientes para que pueda proporcionar a sus destinatarios un valor mejorado para los productos y servicios.
+
+>[!ENDSHADEBOX]
 
 Añadir cupones a las entregas puede proporcionar aumentar el valor de los productos y servicios para sus destinatarios. Se puede utilizar el módulo de cupones de Campaign para crear un conjunto de cupones que pretenda añadir a las próximas ofertas de marketing. Cuando esté preparado para crear una entrega, asigne los cupones aplicables. Dado que los cupones son válidos durante un periodo determinado, un cupón asignado se enlaza exclusivamente a su mensaje de envío. Además, Campaign confirma que hay suficientes cupones para la cantidad de mensajes antes de realizar la entrega.
 
@@ -104,7 +110,7 @@ En el siguiente ejemplo, la entrega se crea desde la página principal. Para obt
 1. Haga clic en **[!UICONTROL To]** para añadir destinatarios.
 1. Haga clic en **[!UICONTROL Add]** para seleccionar destinatarios para la entrega. Una vez seleccionados los destinatarios, haga clic en **[!UICONTROL Ok]** para regresar a la entrega.
 
-   ![Cuadro de diálogo Seleccionar destino en la ficha Destino principal con el botón Agregar resaltado](assets/deliv_coup_05.png)
+   ![Cuadro de diálogo de destino de Select en la ficha Destino principal con el botón Agregar resaltado](assets/deliv_coup_05.png)
 
 1. Introduzca un asunto y añada contenido al mensaje.
 
@@ -180,7 +186,7 @@ El análisis de envío se detiene si hay menos cupones que mensajes. En tal caso
 1. Haga clic en **[!UICONTROL To]**.
 1. En **[!UICONTROL Select target]**, vaya a la pestaña **[!UICONTROL Exclusions]**.
 
-   ![Cuadro de diálogo Seleccionar destino con la ficha Exclusiones resaltada y el vínculo Editar para la configuración de exclusión](assets/deliv_coup_18.png)
+   ![Cuadro de diálogo de destino de Select con la ficha Exclusiones resaltada y el vínculo Editar para la configuración de exclusión](assets/deliv_coup_18.png)
 
 1. En la sección de configuración de exclusión, haga clic en **[!UICONTROL Edit]**.
 1. En **[!UICONTROL Limit delivery to...messages]**, introduzca el número de mensajes que desea enviar y haga clic en **[!UICONTROL Ok]**. Puede realizar la entrega.

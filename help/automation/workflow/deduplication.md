@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
-ht-degree: 82%
+source-wordcount: '1370'
+ht-degree: 80%
 ---
 # Deduplicación{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a unificar los flujos entrantes con una actividad Union, configurar el método de deduplicación para excluir duplicados y combinar campos en un único registro para evitar enviar una entrega al mismo destinatario varias veces.
+
+>[!ENDSHADEBOX]
 
 La deduplicación elimina los duplicados de los resultados de las actividades entrantes. La deduplicación se puede realizar en la dirección de correo electrónico, el número de teléfono u otro campo.
 

@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 60%
+source-wordcount: '477'
+ht-degree: 55%
 ---
 # Código SQL y código JavaScript{#sql-code-and-javascript-code}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a ejecutar un script SQL, siga las prácticas recomendadas en caso de errores para que los flujos de trabajo se ejecuten sin problemas cuando se ejecute SQL personalizado y ejecute código JavaScript con un retraso de ejecución que pueda cambiar.
+
+>[!ENDSHADEBOX]
 
 ## Código SQL {#sql-code}
 

@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
-ht-degree: 87%
+source-wordcount: '646'
+ht-degree: 82%
 ---
 # Aprobación{#approval}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a asignar una tarea de aprobación a los operadores, personalizar el mensaje que reciben y definir las posibles respuestas para que pueda permitir que el flujo de trabajo realice otras tareas mientras espera una respuesta.
+
+>[!ENDSHADEBOX]
 
 Una tarea de **Approval** implica la participación de un operador. Al operador se le asigna una tarea y puede responder por correo electrónico, utilizando la página web vinculada en el mensaje del correo electrónico o a través de la consola.
 

@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '535'
 ht-degree: 3%
 ---
 # API de campaña de FDAC específicas{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar las API xtk.session.ingest y xtk.session.ingestExt en un flujo de trabajo o llamada de SOAP para insertar, actualizar o eliminar datos, de modo que pueda administrar los datos entre la base de datos local de Campaign y la base de datos en la nube en una implementación empresarial (FDAC).
+
+>[!ENDSHADEBOX]
 
 En el contexto de una implementación [Enterprise (FDAC) Deployment](enterprise-deployment.md) , Campaign v8 incluye dos API específicas para administrar los datos entre la base de datos local de Campaign y la base de datos en la nube. Los requisitos previos para utilizarlos son habilitar el mecanismo de ensayo en el esquema. [Más información](staging.md)
 

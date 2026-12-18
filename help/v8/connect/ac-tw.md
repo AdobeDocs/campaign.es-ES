@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
-ht-degree: 10%
+source-wordcount: '1206'
+ht-degree: 9%
 ---
 # Trabajo con Campaign y X (Twitter) {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar una cuenta y aplicación de desarrollador de X, crear un servicio de Twitter en Campaign y sincronizar su cuenta X para poder publicar mensajes y enviar mensajes directos a sus seguidores.
+
+>[!ENDSHADEBOX]
 
 El módulo **Administración de redes sociales (Marketing social)** le permite interactuar con sus clientes a través de X (anteriormente conocido como Twitter). Utilice esta capacidad para lo siguiente:
 
@@ -54,7 +61,7 @@ El módulo **Administración de redes sociales (Marketing social)** le permite i
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con X. El complemento **Managing social networks (Social Marketing)** debe estar instalado en su entorno, a través del paquete dedicado y la cuenta externa de Twitter debe estar configurada.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con X. El complemento **Managing social networks (Social Marketing)** debe estar instalado en su entorno, a través del paquete dedicado y la cuenta externa de Twitter debe estar configurada.
 
 
 Para configurar Adobe Campaign para que publique tweets en sus cuentas X, delegue el acceso de escritura a Adobe Campaign para estas cuentas. Para ello, debe:
@@ -77,9 +84,9 @@ Una vez aprobado con acceso elevado, cree una aplicación X para permitir que Ad
 
 1. Inicie sesión en su cuenta X.
 1. Conectar con [X portal para desarrolladores](https://developer.twitter.com/en/apps){target="_blank"}.
-1. Seleccione **Crear una aplicación**.
+1. Select **Crear una aplicación**.
 1. Deje que el asistente X le guíe a través del proceso.
-1. Para permitir que Adobe Campaign cree publicaciones en su cuenta, edite los **permisos de la aplicación** desde la sección Configuración de autenticación de usuario de la aplicación. Seleccione **Leer, escribir y dirigir mensajes**.
+1. Para permitir que Adobe Campaign cree publicaciones en su cuenta, edite los **permisos de la aplicación** desde la sección Configuración de autenticación de usuario de la aplicación. Select **Leer, escribir y dirigir mensajes**.
 
    ![Permisos de aplicación con mensaje de lectura y escritura y directo seleccionado](assets/tw-permissions.png)
 

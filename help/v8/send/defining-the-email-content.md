@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
-ht-degree: 74%
+source-wordcount: '2529'
+ht-degree: 73%
 ---
 # Definición del contenido del correo electrónico {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir el contenido del remitente, asunto y mensaje, insertar emoticonos e imágenes, agregar un código de barras personalizado y, a continuación, comprobar el contenido en la pestaña Vista previa para evitar errores.
+
+>[!ENDSHADEBOX]
 
 ## Remitente {#sender}
 

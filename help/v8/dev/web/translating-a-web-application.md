@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 78%
+source-wordcount: '461'
+ht-degree: 72%
 ---
 # Traducción de una aplicación web{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a marcar bloques de HTML en DCE, recopilar las cadenas para traducir, y traducirlas y aprobarlas para que pueda previsualizar las traducciones seleccionando el idioma deseado.
+
+>[!ENDSHADEBOX]
 
 Puede traducir páginas de aplicaciones web creadas con el editor de contenido digital (DCE) de Adobe Campaign.
 
@@ -62,7 +66,7 @@ Para marcar las cadenas que se deben traducir:
 
    * Si desea eliminar la marca de una cadena contenida en un bloque que ya está marcado, no se puede modificar directamente la opción de traducción de la cadena. Sin embargo, puede acceder al bloque que contiene la cadena para cambiarla.
 
-     ![Advertencia de sección de localización de que el elemento ya está en un bloque para traducir, con un botón Seleccionar bloque](assets/dce_translation_2.png)
+     ![Advertencia de sección de localización de que el elemento ya está en un bloque para traducir, con un botón de bloque de Select](assets/dce_translation_2.png)
 
 1. Cuando haya terminado de marcar las cadenas, vuelva a la aplicación web y seleccione la pestaña **[!UICONTROL Translations]**.
 1. Seleccione **[!UICONTROL Collect the strings to translate]**. Las cadenas marcadas en el DCE se añaden a las cadenas de la aplicación web.

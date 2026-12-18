@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1015'
-ht-degree: 39%
+source-wordcount: '1050'
+ht-degree: 37%
 ---
 # Creación de espacios de oferta{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear espacios de ofertas, configurar el estado de la propuesta al crearla y al aceptarla, y previsualizar ofertas por espacio para que los informes de ofertas muestren la información que desea mostrar.
+
+>[!ENDSHADEBOX]
 
 El contenido del catálogo de ofertas se configura en espacios de oferta. De forma predeterminada, el contenido puede incluir los campos siguientes: **[!UICONTROL Title]**, **[!UICONTROL Destination URL]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]** y **[!UICONTROL Text content]**. La secuencia de campos se configura en el espacio de oferta.
 
@@ -57,7 +64,7 @@ Para crear un nuevo espacio de oferta, siga los pasos a continuación:
 
 1. Vaya al nodo **[!UICONTROL Content]** y seleccione los campos en el siguiente orden: **[!UICONTROL Title]**, luego **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]**, y **[!UICONTROL Destination URL]**.
 
-   ![Seleccione un cuadro de diálogo de expresión que enumere los campos de Contenido, como URL de imagen, Contenido de texto y Título](assets/offer_space_create_004.png)
+   ![Select creó un cuadro de diálogo de expresión que enumera los campos de Contenido, como URL de imagen, Contenido de texto y Título](assets/offer_space_create_004.png)
 
 1. Marque la opción **[!UICONTROL Required]** para que cada campo sea obligatorio.
 
@@ -114,7 +121,7 @@ En el entorno **[!UICONTROL Design]**, para cada espacio de oferta, configure el
 Para realizar esto, siga los pasos a continuación:
 
 1. Vaya a la pestaña **[!UICONTROL Storage]** del espacio deseado.
-1. Seleccione el estado que se aplicará a la propuesta cuando se cree.
+1. Select especifica el estado que se aplicará a la propuesta cuando se cree.
 
    ![Pestaña Almacenamiento con la lista Estado de la propuesta abierta y el estado Presentado seleccionado](assets/offer_update_status_001.png)
 

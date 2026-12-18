@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '110'
-ht-degree: 100%
+source-wordcount: '144'
+ht-degree: 76%
 ---
 # Prueba AB: definición del envío final {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conectar la actividad de código JavaScript con la actividad de entrega restante y a finalizar el flujo de trabajo con ella para que pueda aprobar la entrega preparada e iniciar la entrega.
+
+>[!ENDSHADEBOX]
 
 Una vez que la secuencia de comandos se ha creado para seleccionar el ganador de la prueba A/B, se puede definir los parámetros de la entrega final.
 

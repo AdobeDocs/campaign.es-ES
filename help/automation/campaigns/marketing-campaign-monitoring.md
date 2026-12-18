@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 42%
+source-wordcount: '308'
+ht-degree: 37%
 ---
 # Monitorización de campañas de marketing {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar la pestaña Seguimiento y la lista de envíos para poder ver todos los trabajos y sus estados y acceder a indicadores clave como el estado y el número de destinatarios objetivo.
+
+>[!ENDSHADEBOX]
 
 ## Seguimiento de una campaña {#tracking-a-campaign}
 

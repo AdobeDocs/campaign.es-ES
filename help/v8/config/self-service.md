@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Panel de control de Campaign {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo acceder al Panel de control de Campaign de Campaign y utilizarlo para administrar SFTP, supervisar subdominios y certificados y administrar la configuración de instancias para que pueda cambiar la configuración sin ponerse en contacto con Adobe.
+
+>[!ENDSHADEBOX]
 
 El Panel de control de Campaign le ayuda a aumentar la eficacia de su trabajo como administrador de productos de Adobe Campaign, lo que le permite administrar la configuración y rastrear los usos de cada una de sus instancias. Su intuitiva interfaz le permite supervisar fácilmente el uso de recursos clave, así como realizar tareas administrativas como adición direcciones IP a listas de permitidos, supervisión de almacenamiento SFTP, administración de claves, etc.
 
@@ -81,7 +87,7 @@ Obtenga información sobre cómo monitorizar los subdominios y sus certificados.
 
 El Panel de control proporciona varias funcionalidades que le ayudan a monitorizar las instancias y garantizar un rendimiento óptimo. [Haga clic aquí](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=es){target="_blank"}
 
-En Campaign v8 Managed Cloud Services, Adobe también supervisa los procesos de infraestructura, plataforma y software en su nombre. Más información sobre la [supervisión administrada por Adobe](../start/monitor.md#adobe-cloud-monitoring).
+Para la versión 8 de Managed Cloud Services de Campaign, Adobe también supervisa los procesos de infraestructura, plataforma y software en su nombre. Más información sobre la [supervisión administrada por Adobe](../start/monitor.md#adobe-cloud-monitoring).
 
 
 ## Configuración de instancias

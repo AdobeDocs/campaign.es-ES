@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
-ht-degree: 65%
+source-wordcount: '831'
+ht-degree: 62%
 ---
 # Enriquecimiento de correo electrónico con campos de datos personalizados{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a segmentar destinatarios con una actividad de división, a agregar campos de fecha personalizados con la actividad de enriquecimiento y a diseñar una entrega por correo electrónico para que pueda usarlos como fechas de validez en el correo electrónico para una oferta especial.
+
+>[!ENDSHADEBOX]
 
 En este ejemplo, deseamos enviar un correo electrónico con campos de datos personalizados a los destinatarios que celebran su cumpleaños este mes. El correo electrónico incluirá un cupón válido una semana antes y después de su cumpleaños.
 
@@ -124,7 +128,7 @@ Ahora puede empezar a diseñar su envío por correo electrónico con los campos 
            formatDate(targetData.alias of your expression,"%2D.%2M")  %>
    ```
 
-1. Haga clic en ![botón de la barra de herramientas de Personalization con una flecha desplegable.](assets/uc_enrichment_16.png). Seleccione **[!UICONTROL Target extension]** y luego las fechas de validez personalizadas creadas anteriormente con la actividad **[!UICONTROL Enrichment]** para agregar la extensión a la expresión formatDate.
+1. Haga clic en ![botón de la barra de herramientas de Personalization con una flecha desplegable.](assets/uc_enrichment_16.png). A continuación, Select **[!UICONTROL Target extension]** usa las fechas de validez personalizadas creadas anteriormente con la actividad **[!UICONTROL Enrichment]** para agregar la extensión a la expresión formatDate.
 
    ![Menú Personalization Extensión de Target submenú que enumera la fecha de inicio de validez y la fecha de finalización de validez.](assets/uc_enrichment_19.png)
 

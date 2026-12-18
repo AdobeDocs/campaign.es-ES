@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2232'
-ht-degree: 64%
+source-wordcount: '2272'
+ht-degree: 63%
 ---
 # Creación de una campaña local{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear una plantilla de campaña local, crear el paquete de campaña y solicitar una campaña para que pueda satisfacer una necesidad de comunicación local mediante una plantilla de campaña configurada por la entidad central.
+
+>[!ENDSHADEBOX]
 
 Una campaña local es una instancia creada a partir de una plantilla a la que se hace referencia en la lista de **[!UICONTROL campaign packages]** con una **programación de ejecución determinada**. Su objetivo es utilizar una comunicación local mediante una plantilla de campaña configurada por la entidad central. Las principales fases para implementar una operación local son las siguientes:
 
@@ -161,7 +165,7 @@ El icono **[!UICONTROL Scheduling]** permite configurar la fecha de contacto y e
 
 Si es necesario, configure el tamaño máximo de la entrega:
 
-![Cuadro de diálogo de configuración de exclusión con el campo Limitar envío a, abierto desde la pestaña Seleccionar exclusiones de destino](assets/mkg_dist_local_op_creation4e.png)
+![Cuadro de diálogo de configuración de exclusión con el campo Limitar envío a, abierto desde la pestaña Select target Exclusions](assets/mkg_dist_local_op_creation4e.png)
 
 Localice el código HTML de la entrega. Por ejemplo, en **[!UICONTROL Delivery > Current order > Additional fields]**, utilice el campo **[!UICONTROL Age segment]** para localizar la entrega de acuerdo con la edad del objetivo.
 

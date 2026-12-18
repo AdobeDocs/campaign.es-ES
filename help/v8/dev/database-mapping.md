@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # Asignación de base de datos{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda cómo se generan los nombres SQL y las restricciones de campo de un esquema y cómo almacenar campos en XML para que pueda agregar campos sin necesidad de modificar la estructura física de la base de datos.
+
+>[!ENDSHADEBOX]
 
 La asignación SQL del esquema de ejemplo proporciona el siguiente documento XML:
 

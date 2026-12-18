@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1833'
-ht-degree: 45%
+source-wordcount: '1873'
+ht-degree: 44%
 ---
 # Trabajo con Campaign y Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un grupo de informes, variables de conversión, eventos de éxito y un conjunto de clasificaciones en Adobe Analytics y, a continuación, configure la cuenta externa de Campaign para que pueda enviar indicadores y atributos de campaña de correo electrónico a Adobe Analytics.
+
+>[!ENDSHADEBOX]
 
 Puede configurar Adobe Analytics para integrar Campaign y Analytics.
 
@@ -49,7 +56,7 @@ Esta integración permite que Adobe Campaign y Adobe Analytics interactúen a tr
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con [!DNL Adobe CX Enterprise] servicios y soluciones. El complemento del conector de Web Analytics debe instalarse en su entorno, a través del paquete dedicado.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con [!DNL Adobe CX Enterprise] servicios y soluciones. El complemento del conector de Web Analytics debe instalarse en su entorno, a través del paquete dedicado.
 
 A través del Conector de Adobe Analytics, Adobe Campaign puede medir el público de Internet (Web Analytics). Las herramientas de Web Analytics permiten a Adobe Campaign reenviar indicadores y atributos de campaña a Analytics.
 
@@ -315,7 +322,7 @@ Adobe Campaign proporciona plantillas de envío personalizadas que puede utiliza
 1. Personalice la plantilla para adaptarla a sus necesidades y guárdela.
 1. Cree una nueva campaña y seleccione la plantilla **[!UICONTROL Re-marketing campaign]** en la lista desplegable.
 1. Haga clic en el enlace **[!UICONTROL Configure...]** para especificar el segmento y la plantilla de envíos relacionados con la campaña.
-1. Seleccione la e[cuenta externa](#external-account-ac) de Analytics y el segmento correspondiente.
+1. Select la e[cuenta externa](#external-account-ac) de Analytics y el segmento correspondiente.
 1. Seleccione la plantilla de entrega que prefiere usar para esta campaña de remarketing y luego haga clic en **[!UICONTROL Finish]** para cerrar la ventana.
 1. Haga clic en **[!UICONTROL OK]** para cerrar la ventana de la campaña.
 

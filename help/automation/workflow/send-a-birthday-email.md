@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 74%
+source-wordcount: '1074'
+ht-degree: 71%
 ---
 # Envío de un correo electrónico de cumpleaños{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a identificar destinatarios cuyo cumpleaños es la fecha actual, incluya a los nacidos el 29 de febrero y cree una entrega recurrente para que pueda enviar un correo electrónico a sus destinatarios en su cumpleaños.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso detalla cómo planificar la entrega de un correo electrónico recurrente a una lista de destinatarios en el día de su cumpleaños.
 
@@ -113,7 +119,7 @@ Para configurar este caso de uso, se ha creado el siguiente flujo de trabajo de 
 
 Si el año actual **no es un año bisiesto** y el flujo de trabajo se ejecuta el 1 de marzo, se necesita seleccionar todos los destinatarios que hubieran tenido su cumpleaños el día anterior (29 de febrero) y añadirlos a la lista de destinatarios. En cualquier otro caso no se requiere ninguna acción adicional.
 
-### Paso 1: Selección de los destinatarios {#step-1--selecting-the-recipients}
+### Paso 1: Select de los destinatarios {#step-1--selecting-the-recipients}
 
 Después de configurar la actividad **[!UICONTROL Scheduler]** para que el flujo de trabajo se inicie cada día, identifique todos los destinatarios cuyo cumpleaños sea el día actual.
 

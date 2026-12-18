@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '315'
-ht-degree: 77%
+source-wordcount: '354'
+ht-degree: 68%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a seleccionar un destinatario en la pestaña Vista previa y lea la sección Puntos / Regla / Descripción para que pueda puntuar correos electrónicos y ver si un mensaje corre el riesgo de ser considerado como correo no deseado.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign se puede configurar para que funcione con [SpamAssassin](https://spamassassin.apache.org){target="_blank"}, un servicio de terceros que se utiliza para el filtrado masivo de correo no deseado. Esto le permite puntuar correos electrónicos para determinar si un mensaje corre el riesgo de que las herramientas de filtrado de correo no deseado utilizadas durante la recepción lo consideren como no deseado.
 

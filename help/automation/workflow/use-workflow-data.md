@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 58%
+source-wordcount: '919'
+ht-degree: 56%
 ---
 # Uso de datos de flujo de trabajo{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo mostrar y analizar la tabla de trabajo temporal del flujo de trabajo, utilizar campos targetData en una entrega y actualizar listas y la base de datos para poder personalizar mensajes con datos de flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 Puede utilizar las actividades de flujo de trabajo para realizar varias tareas. A continuación, encontrará ejemplos de uso para actualizar la base de datos creando listas, administrando suscripciones, enviando mensajes a través de un flujo de trabajo o enriqueciendo las entregas y sus audiencias.
 

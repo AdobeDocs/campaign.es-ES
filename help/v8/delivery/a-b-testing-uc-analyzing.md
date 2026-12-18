@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
-ht-degree: 100%
+source-wordcount: '144'
+ht-degree: 72%
 ---
 # Prueba AB: Análisis del resultado {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a comprobar a qué destinatarios se dirigió cada envío de prueba, ver si se abrió y compararlo con el otro envío para que pueda averiguar qué contenido se utiliza para el envío final.
+
+>[!ENDSHADEBOX]
 
 Una vez remitidos los envíos de prueba, se puede comprobar los destinatarios a los que se han enviado y si se han abierto o no.
 

@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '171'
-ht-degree: 63%
+source-wordcount: '206'
+ht-degree: 52%
 ---
 # Seguimiento de la simulación{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a analizar los resultados de simulación en la pestaña Resultados y en el informe Desglose de ofertas por rango y exporte las mismas para obtener un desglose de las propuestas por rango y destinatario.
+
+>[!ENDSHADEBOX]
 
 Una vez finalizada la simulación, puede analizar su resultado mediante la pestaña **[!UICONTROL Results]**, que se añade a la ventana de simulación, y el informe **[!UICONTROL Breakdown of offers by rank]**, disponible mediante el panel de simulación.
 

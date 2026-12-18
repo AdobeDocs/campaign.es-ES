@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1305'
-ht-degree: 81%
+source-wordcount: '1345'
+ht-degree: 78%
 ---
 # Mapa de calor del flujo de trabajo {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a personalizar e interpretar el mapa de calor del flujo de trabajo como administrador de Campaign para que pueda supervisar la carga en la instancia, planificar los flujos de trabajo en consecuencia y encontrar los flujos de trabajo más largos que puedan ralentizar la actividad.
+
+>[!ENDSHADEBOX]
 
 El mapa de calor del flujo de trabajo de Campaign consiste en una representación gráfica con códigos de color de todos los flujos de trabajo que se están ejecutando actualmente. Solo está disponible para **Administradores de Campaign**.
 

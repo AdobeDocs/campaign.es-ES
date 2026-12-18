@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 88%
+source-wordcount: '441'
+ht-degree: 81%
 ---
 # Exclusión{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo configurar la actividad Exclusión, seleccionar el conjunto de destinatarios principal y generar un complemento para que pueda crear un destinatario a partir de un destino principal después de extraer uno o más destinos.
+
+>[!ENDSHADEBOX]
 
 Una actividad de tipo **exclusión** permite crear un objetivo basado en un objetivo principal del que se extraen uno o más objetivos.
 

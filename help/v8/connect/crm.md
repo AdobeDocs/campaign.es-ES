@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Email marketing
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '350'
-ht-degree: 29%
+source-wordcount: '383'
+ht-degree: 27%
 ---
 # Conexión de su CRM con Campaign {#gs-crm}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a conectar Adobe Campaign a su CRM con conectores y a sincronizar datos con una actividad de flujo de trabajo dedicada, de modo que pueda activar los datos de CRM en cualquier canal.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign ofrece varios conectores CRM para vincular la plataforma de Adobe Campaign a los sistemas de terceros. Estos conectores de CRM le permiten sincronizar contactos, cuentas, compras, etc., para facilitar la integración de la aplicación con diversas aplicaciones de terceros y de negocios.
 

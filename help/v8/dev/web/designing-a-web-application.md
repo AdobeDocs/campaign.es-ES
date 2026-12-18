@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 82%
+source-wordcount: '379'
+ht-degree: 75%
 ---
 # Diseño de una aplicación web{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a utilizar la subpestaña Vista previa para comprobar errores durante el diseño de aplicaciones web, insertar gráficos y tablas, y reconocer el tipo de información general y editar aplicaciones web de tipo de formulario.
+
+>[!ENDSHADEBOX]
 
 Las aplicaciones web se crean y se administran según el mismo principio que los [formularios web](about-web-forms.md).
 

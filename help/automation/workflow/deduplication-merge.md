@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 77%
+source-wordcount: '785'
+ht-degree: 73%
 ---
 # Uso de la funcionalidad Combinar de la actividad de anulación de duplicación {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo activar la funcionalidad Combinar, configurar las reglas de los campos que se van a combinar y revisar el registro combinado para que pueda definir un grupo de campos para combinarlos en un único registro de datos resultante.
+
+>[!ENDSHADEBOX]
 
 ## Acerca de este caso de uso {#about-this-use-case}
 

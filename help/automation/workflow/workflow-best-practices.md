@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
-ht-degree: 80%
+source-wordcount: '1420'
+ht-degree: 79%
 ---
 # Prácticas recomendadas con flujos de trabajo{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a organizar, asignar nombres y supervisar flujos de trabajo, configurar actividades, actualizar flujos de trabajo y planificar la ejecución para optimizar el rendimiento del flujo de trabajo de Campaign y mejorar el diseño del flujo de trabajo.
+
+>[!ENDSHADEBOX]
 
 A continuación se enumeran las directrices generales para optimizar el rendimiento del flujo de trabajo de Campaign, mejorar el diseño del flujo de trabajo y seleccionar la configuración correcta.
 

@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
-ht-degree: 91%
+source-wordcount: '922'
+ht-degree: 88%
 ---
 # Definición de aprobaciones {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo responder a las aprobaciones por correo electrónico o en la consola, asignar grupos de operadores y establecer caducidades para que pueda permitir que los operadores tomen las decisiones que rigen los flujos de trabajo o confirmar su ejecución continuada.
+
+>[!ENDSHADEBOX]
 
 Las aprobaciones permiten a los operadores tomar las decisiones que rigen los flujos de trabajo o confirmar su ejecución continuada.
 

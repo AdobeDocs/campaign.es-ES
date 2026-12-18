@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # Pista de auditoría{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo acceder a Pista de auditoría, comprobar las últimas modificaciones realizadas en las entidades y habilitarla o deshabilitarla para una actividad específica para ahorrar espacio en la base de datos.
+
+>[!ENDSHADEBOX]
 
 La funcionalidad **[!UICONTROL Audit trail]** en Adobe Campaign ofrece un registro granular de todas las modificaciones realizadas en entidades importantes dentro de su instancia, normalmente aquellas que afectan significativamente al funcionamiento sin problemas de la instancia. Funciona como un registro en tiempo real y captura una lista detallada de acciones y eventos a medida que se producen.
 
@@ -109,7 +115,7 @@ Para acceder a **[!UICONTROL Audit trail]** de su instancia:
 
 1. La ventana **[!UICONTROL Audit trail]** se abre con la lista de sus entidades. Adobe Campaign auditará las acciones de creación, edición y eliminación de las diferentes entidades.
 
-   Seleccione una de las entidades para obtener más información sobre las últimas modificaciones.
+   Select es una de las entidades para obtener más información sobre las últimas modificaciones.
 
 1. La ventana **[!UICONTROL Audit entity]** le proporciona información más detallada sobre la entidad elegida, como:
 
@@ -135,7 +141,7 @@ Para ello:
 
 1. En el menú **[!UICONTROL Administration]**, seleccione **[!UICONTROL Platform]** y luego **[!UICONTROL Options]**.
 
-1. Seleccione una de las siguientes opciones en función de la entidad que desee activar/desactivar:
+1. Select cuenta con una de las siguientes opciones, según la entidad que desee activar o desactivar:
 
    * Para el flujo de trabajo: **[!UICONTROL XtkAudit_Workflows]**
    * Para esquemas: **[!UICONTROL XtkAudit_DataSchema]**

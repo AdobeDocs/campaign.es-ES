@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 71%
+source-wordcount: '737'
+ht-degree: 68%
 ---
 # Definición del diseño de los formularios web{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a crear contenedores, a colocar campos en columnas y celdas y a definir la posición de las etiquetas para que pueda combinar los campos de una página y configurar su diseño.
+
+>[!ENDSHADEBOX]
 
 ## Creación de contenedores {#creating-containers}
 

@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
-ht-degree: 94%
+source-wordcount: '916'
+ht-degree: 92%
 ---
 # Configuración de canalización {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear un proyecto de Adobe Developer, a configurar la opción de canalización y el parámetro de consumidor y a validar la configuración de modo que un flujo de trabajo de campaña que envía correos electrónicos use los déclencheur para la segmentación.
+
+>[!ENDSHADEBOX]
 
 Los parámetros de autenticación como el ID de cliente, la clave privada y el extremo de autenticación se configuran en los archivos de configuración de instancia.
 
@@ -60,7 +66,7 @@ Antes de iniciar esta configuración, compruebe que dispone de:
 * Un acceso para desarrolladores para su organización
 * Una configuración de activadores válida en Adobe Analytics
 
-Se requiere la autenticación ya que la canalización está alojada en [!DNL Adobe CX Enterprise]. Utiliza una autenticación que es compatible a través de un proyecto de Adobe Developer.
+Se requiere autenticación, ya que la canalización está alojada en el [!DNL Adobe CX Enterprise]. Utiliza una autenticación que es compatible a través de un proyecto de Adobe Developer.
 
 ## Paso 1: Crear/actualizar su proyecto de Adobe Developer {#creating-adobe-io-project}
 

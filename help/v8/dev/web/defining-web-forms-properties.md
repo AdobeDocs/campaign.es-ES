@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 77%
+source-wordcount: '1743'
+ht-degree: 76%
 ---
 # Definición de las propiedades de los formularios web{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Aprenda a configurar el almacenamiento de datos de formulario, una página de error, el procesamiento, el control de acceso y los parámetros de URL para que pueda configurar y personalizar completamente los formularios web para satisfacer sus necesidades.
+
+>[!ENDSHADEBOX]
 
 Puede configurar y personalizar completamente los formularios web para satisfacer sus necesidades. Los parámetros deben introducirse en la ventana de propiedades.
 

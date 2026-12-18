@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
-ht-degree: 57%
+source-wordcount: '924'
+ht-degree: 55%
 ---
 # Campañas recurrentes y periódicas {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una plantilla para campañas recurrentes, crear la campaña recurrente y crear una campaña periódica para que pueda tener flujos de trabajo e instancias de campaña creados automáticamente según una programación.
+
+>[!ENDSHADEBOX]
 
 Una **campaña recurrente** es una campaña basada en una plantilla específica, cuyos flujos de trabajo están configurados para ejecutarse según una programación asociada. El objetivo se duplica en cada ejecución y se rastrean los distintos procesos y las poblaciones destinatarias.  Una vez configurada, las campañas recurrentes crean automáticamente un nuevo flujo de trabajo (duplicando la plantilla de flujo de trabajo) y lo ejecutan. Por ejemplo, si necesita enviar un recordatorio mensual a un segmento de audiencia, configure una campaña recurrente para que, al principio de cada año, cree 12 flujos de trabajo, uno para cada mes. [Más información](#create-a-recurring-campaign)
 

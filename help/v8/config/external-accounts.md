@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2303'
+source-wordcount: '2333'
 ht-degree: 7%
 ---
 # Configuración de las cuentas externas {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar cuentas externas específicas de Campaign, cuentas para bases de datos externas y cuentas que transfieren datos para que pueda configurar conexiones con sistemas externos.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign incluye un conjunto de cuentas externas predefinidas. Para configurar conexiones con sistemas externos, puede crear nuevas cuentas externas.
 
@@ -52,7 +58,7 @@ Puede acceder a cuentas externas desde Adobe Campaign **[!UICONTROL Explorer]**:
 
 >[!CAUTION]
 >
->* Como usuario de Cloud Services administrados, Adobe configura las cuentas externas para la instancia y no deben modificarse.
+>* Como usuario de Managed Cloud Services, Adobe configura las cuentas externas para su instancia y no deben modificarse.
 >
 >* En el contexto de una implementación [Enterprise (FDAC) deployment](../architecture/enterprise-deployment.md), una cuenta externa específica de **[!UICONTROL Full FDA]** (FDAC) administra la conexión entre la base de datos local de Campaign y la base de datos en la nube ([!DNL Snowflake]).
 >

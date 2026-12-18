@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # Envíe una copia de sus mensajes a una dirección de CCO {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a habilitar el correo electrónico CCO en una plantilla de envíos y a seguir las protecciones para poder guardar una copia de los mensajes enviados en una dirección CCO, donde un sistema externo pueda procesarlos y archivarlos.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -51,7 +57,7 @@ El destino de archivado es la dirección de correo electrónico CCO que elija, q
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} para comunicar la dirección de correo electrónico de CCO que se utilizará para el archivado.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} para comunicar la dirección de correo electrónico de CCO que se utilizará para el archivado.
 
 ## Activar CCO de correo electrónico {#enable-bcc}
 

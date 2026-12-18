@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1338'
+source-wordcount: '1373'
 ht-degree: 23%
 ---
 # Diseño de un envío push enriquecido para iOS {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a definir contenido push enriquecido de iOS con las plantillas Predeterminada, Básica, Carrusel y Temporizador, y a establecer opciones avanzadas, de sonido e insignias para que pueda personalizar aún más las notificaciones push.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -190,7 +196,7 @@ Una vez definido el contenido del mensaje, puede utilizar los suscriptores de pr
 | **[!UICONTROL Clean Badge]** | Active esta opción para actualizar el valor del distintivo. |
 | **[!UICONTROL Value]** | Establezca un número que se utilizará para mostrar directamente en el icono de la aplicación la cantidad de información nueva no leída. |
 | **[!UICONTROL Critical alert mode]** | Active esta opción para agregar sonido a la notificación incluso si el teléfono del usuario está activado o si el iPhone está silenciado. |
-| **[!UICONTROL Name]** | Seleccione el sonido que el terminal móvil debe reproducir cuando reciba la notificación. |
+| **[!UICONTROL Name]** | Select indica el sonido que el terminal móvil debe reproducir cuando reciba la notificación. |
 | **[!UICONTROL Volume]** | Establece el volumen del sonido de 0 a 100. Los sonidos deben incluirse en la aplicación y definirse cuando se cree el servicio. |
 
 ### Opciones avanzadas {#notification-options}

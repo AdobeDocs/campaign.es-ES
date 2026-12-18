@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1000'
-ht-degree: 24%
+source-wordcount: '1037'
+ht-degree: 23%
 ---
 # Crear un cubo{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Obtenga información sobre cómo seleccionar la tabla de trabajo, definir dimensiones y generar indicadores para un cubo para que pueda exportar datos directamente en un informe o insertar una tabla dinámica basada en un cubo.
+
+>[!ENDSHADEBOX]
 
 ## Espacio de trabajo de cubos {#cube-workspace}
 
@@ -96,7 +102,7 @@ Para crear un cubo, siga los pasos a continuación:
 
    ![Cuadro de diálogo de nuevo cubo con las opciones de origen de hechos, el campo de esquema de hechos, una etiqueta y el botón Guardar](assets/create-a-cube.png)
 
-1. Seleccione el esquema que contiene los elementos que desea explorar (también conocido como &quot;esquema de hechos&quot;). En este ejemplo, seleccione la tabla predeterminada **Destinatario**.
+1. Select el esquema que contiene los elementos que desea explorar (también conocido como &quot;esquema de hechos&quot;). En este ejemplo, seleccione la tabla predeterminada **Destinatario**.
 1. Haga clic en **[!UICONTROL Save]** para crear el cubo: se agrega a la lista de cubos. Ahora puede utilizar las pestañas para configurarlo.
 
 1. Haga clic en **[!UICONTROL Filter the source data...]** para aplicar los cálculos de este cubo a los datos de la base de datos.
@@ -129,7 +135,7 @@ En nuestro ejemplo, solo queremos mostrar años, meses y días. Tenga en cuenta 
 
 Puede habilitar el agrupamiento para facilitar la lectura de la información y vincular los valores a una [enumeración](../config/enumerations.md).
 
-Seleccione la enumeración en la lista desplegable. Observe que esta enumeración debe definirse como **[!UICONTROL Reserved for binning]**.
+Select muestra la enumeración en la lista desplegable. Observe que esta enumeración debe definirse como **[!UICONTROL Reserved for binning]**.
 
 ![Dimensión de ciudad con Enable binning, vincula dinámicamente los valores a una enumeración y etiqueta de los otros valores](assets/cube-dimension-with-enum.png)
 

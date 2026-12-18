@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
-ht-degree: 98%
+source-wordcount: '1817'
+ht-degree: 96%
 ---
 # Ejemplos de código JavaScript en flujos de trabajo{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a escribir en la base de datos, a consultar la base de datos y a almacenar en déclencheur un flujo de trabajo con código JavaScript y la extensión E4X para que pueda combinar llamadas JavaScript y primitivas XML en el mismo script.
+
+>[!ENDSHADEBOX]
 
 Estos ejemplos muestran cómo se puede utilizar el código JavaScript en un flujo de trabajo:
 

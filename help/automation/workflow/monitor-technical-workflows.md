@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 82%
+source-wordcount: '546'
+ht-degree: 77%
 ---
 # Monitorización de flujos de trabajo técnicos {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar el tablero de supervisión de instancias, comprobar flujos de trabajo técnicos, configurar la supervisión de flujos de trabajo y planificar y automatizar la supervisión para que pueda mejorar la eficacia y reducir la sobrecarga de recursos.
+
+>[!ENDSHADEBOX]
 
 Es necesario supervisar los flujos de trabajo técnicos, y deben tomarse medidas cuando se producen errores.
 

@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1322'
-ht-degree: 71%
+source-wordcount: '1357'
+ht-degree: 69%
 ---
 # Informes integrados de Adobe Campaign {#ootb-reports}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a abrir informes integrados desde la página de inicio de Campaign y la pestaña Informes, y comprenda la actualización de los datos y las tasas de entrega de los correos electrónicos, de modo que pueda acceder rápidamente a los datos de entrega.
+
+>[!ENDSHADEBOX]
 
 Esta página proporciona la lista de informes integrados de Adobe Campaign, su contenido y su contexto. Adobe Campaign proporciona una serie de informes integrados, accesibles mediante la consola del cliente o un explorador de Internet.
 

@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '793'
+source-wordcount: '831'
 ht-degree: 4%
 ---
 # Administrar carpetas y vistas {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a aplicar las prácticas recomendadas para carpetas, crear una carpeta y convertir una carpeta en una vista para que pueda mostrar datos almacenados físicamente en otras carpetas del mismo tipo.
+
+>[!ENDSHADEBOX]
 
 Las carpetas de Campaign son nodos del árbol del explorador. Según su tipo, contienen ciertos tipos de datos.
 

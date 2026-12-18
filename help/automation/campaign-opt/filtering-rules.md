@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
-ht-degree: 61%
+source-wordcount: '693'
+ht-degree: 58%
 ---
 # Reglas de filtrado{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una regla de filtrado para excluir mensajes según los criterios definidos en una consulta, condicionarla a la entrega vinculada o al esquema de entrega y utilice una tipología de filtrado.
+
+>[!ENDSHADEBOX]
 
 Utilice reglas de filtrado para seleccionar los mensajes que desea excluir según los criterios definidos en una consulta. Estas reglas están vinculadas a una dimensión de segmentación.
 
@@ -90,7 +96,7 @@ Puede crear tipologías de **[!UICONTROL Filtering]**: solo contienen reglas de 
 
 Estas tipologías específicas se pueden vincular a una entrega cuando se selecciona el destino: en el asistente de envíos, haga clic en el vínculo **[!UICONTROL To]** y, a continuación, haga clic en la pestaña **[!UICONTROL Exclusions]**.
 
-![Cuadro de diálogo Seleccionar destino, ficha Exclusiones, con el vínculo Agregar regla de filtrado en Reglas de filtrado.](assets/campaign_opt_apply_typo_filtering.png)
+![Cuadro de diálogo de Select Target, ficha Exclusiones, con el vínculo Agregar una regla de filtrado en Reglas de filtrado.](assets/campaign_opt_apply_typo_filtering.png)
 
 A continuación, seleccione el filtro que se aplica a la entrega. Para ello, haga clic en el botón **[!UICONTROL Add]** y seleccione las tipologías que desea aplicar.
 

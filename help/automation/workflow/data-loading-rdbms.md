@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
-ht-degree: 80%
+source-wordcount: '270'
+ht-degree: 69%
 ---
 # Carga de datos (RDBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**En esta página:** Obtenga información sobre cómo seleccionar una fuente de datos y una tabla, elegir los datos que se van a recopilar y definir un filtro para que pueda tener acceso a la base de datos externa directamente y recopilar únicamente los datos necesarios para la segmentación.
+
+>[!ENDSHADEBOX]
 
 La actividad **[!UICONTROL Data loading (RDBMS)]** permite acceder a esta base de datos externa directamente y recopilar solamente los datos necesarios para el objetivo.
 
@@ -51,7 +55,7 @@ La operación es la siguiente:
 
 1. Haga clic en el vínculo **[!UICONTROL Select the columns to extract...]** para elegir los datos que se deben recopilar en la base de datos.
 
-   ![Seleccione la ventana de columnas adicionales que enumera los campos disponibles y las columnas de salida seleccionadas para la extracción.](assets/s_advuser_wf_sgbd_sample_2.png)
+   ![Ventana de columnas adicionales de Select que enumera los campos disponibles y las columnas de salida seleccionadas para la extracción.](assets/s_advuser_wf_sgbd_sample_2.png)
 
 1. Puede definir un filtro en estos datos. Para ello, haga clic en el vínculo **[!UICONTROL Edit query....]**.
 

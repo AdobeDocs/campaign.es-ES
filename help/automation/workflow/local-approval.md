@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
-ht-degree: 73%
+source-wordcount: '861'
+ht-degree: 69%
 ---
 # Aprobación local{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a configurar la actividad de Aprobación local para las notificaciones de aprobación de destinatario y los informes de comentarios de entrega, y a aprobar una entrega de flujo de trabajo, de modo que pueda configurar un proceso de aprobación de destinatario antes de realizar la entrega.
+
+>[!ENDSHADEBOX]
 
 Cuando se integra en un flujo de trabajo de objetivos, la actividad **[!UICONTROL Local approval]** permite configurar un proceso de aprobación de destinatarios antes de la entrega.
 

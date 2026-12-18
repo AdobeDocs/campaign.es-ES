@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
-ht-degree: 33%
+source-wordcount: '2431'
+ht-degree: 32%
 ---
 # Trabajo con filtros{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a utilizar filtros predefinidos, filtros rápidos y filtros avanzados para poder acceder rápidamente a un subconjunto definido, generar filtros personalizados en campos específicos y guardar y compartir filtros avanzados con otros usuarios de Campaign.
+
+>[!ENDSHADEBOX]
 
 El filtrado de datos es el proceso de reducir un conjunto de datos a solo los registros que cumplen criterios específicos. A continuación, este subconjunto se puede utilizar para acciones segmentadas (como por ejemplo, actualizaciones o creación de públicos) o para el análisis.
 
@@ -121,7 +127,7 @@ Puede acceder a los detalles de los filtros en el nodo **[!UICONTROL Profiles an
 >
 >Para las demás listas de datos, los filtros predefinidos se almacenan en el nodo **[!UICONTROL Administration > Configuration > Predefined filters]**.
 
-Seleccione un filtro para mostrar su definición.
+Select usa un filtro para mostrar su definición.
 
 ![Nodo de filtros predefinidos en el Explorador con el filtro Abierto seleccionado y sus condiciones de filtro mostradas](assets/predefined-filter-list.png)
 
@@ -287,7 +293,7 @@ Para crear un **filtro rápido**, siga estos pasos:
 
    ![Se agregó una lista de destinatarios con un idioma igual al filtro en inglés encima de la lista](assets/quick-filter-above-list.png)
 
-1. Seleccione las opciones de filtro.
+1. Select las opciones de filtro.
 1. Si es necesario, utilice el icono gris del lado derecho de un filtro para eliminarlo.
 1. Puede combinar filtros para restringir el filtro.
 
@@ -300,7 +306,7 @@ Si necesita filtrar por un campo que no está disponible en el formulario pero s
 
    ![Lista de destinatarios con el icono Configurar lista en la parte inferior derecha de la lista](assets/configure-list.png)
 
-1. Seleccione la columna que desea mostrar, por ejemplo la edad de los destinatarios, y haga clic en **Ok**.
+1. Select la columna que se va a mostrar, por ejemplo la edad de los destinatarios, y haga clic en **Aceptar**.
 
    ![Cuadro de diálogo de configuración de lista con el campo Age agregado a Output columns](assets/add-age-column.png)
 
@@ -330,8 +336,8 @@ Defina las condiciones de filtrado. En el siguiente ejemplo, filtrará los desti
 
    ![Cuadro de diálogo Filtro avanzado con el icono Editar expresión en la columna Expresión](assets/edit-exp.png)
 
-1. Seleccione el campo por el que filtrar.
-1. Seleccione el operador que se aplicará en la lista desplegable.
+1. Select el campo por el que filtrar.
+1. Select especifica el operador que se aplicará desde la lista desplegable.
 
    ![Cuadro de diálogo de filtro avanzado con la expresión Account # y la lista desplegable Operator abierta](assets/select-operator.png)
 

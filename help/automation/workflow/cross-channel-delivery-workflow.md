@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
-ht-degree: 70%
+source-wordcount: '834'
+ht-degree: 67%
 ---
 # Flujo de trabajo de entrega por canales cruzados{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**En esta página:** Aprenda a crear una audiencia, crear un correo electrónico con una oferta y segmentar destinatarios por comportamiento para que pueda enviar un correo electrónico a un grupo y un mensaje SMS a otro grupo.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso presenta un ejemplo que implica un flujo de trabajo de envío por canales cruzados. En [esta sección](cross-channel-deliveries.md) se presenta el concepto general de envíos por canales cruzados.
 
