@@ -126,7 +126,7 @@ En este caso, necesitamos dos ofertas de redirección, la tercera (la predetermi
 
    ![Adobe Target Cree un formulario de oferta de redireccionamiento con el campo Nombre establecido en la audiencia francesa y el campo URL de redireccionamiento](assets/target_6.png)
 
-1. Siga el mismo procedimiento para la oferta de redirección restante. Para obtener más información, consulte esta [documentación de Adobe Target](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html#experiences){target="_blank"}.
+1. Siga el mismo procedimiento para la oferta de redirección restante. Para obtener más información, consulte esta [documentación de Adobe Target](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html?lang=es#experiences){target="_blank"}.
 
 ### Crear públicos {#audiences-target}
 
