@@ -4,6 +4,7 @@ description: Cálculo de métricas de informes integradas
 feature: Reporting
 role: Developer
 exl-id: ad8e9f9c-df24-4a11-b8df-4b31dd54911f
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/YmXVTLb7YprsFybV4JXJQuFdqtS8LNKIbfIZOAabsWI'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '3132'
 ht-degree: 96%

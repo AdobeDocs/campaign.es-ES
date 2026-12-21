@@ -4,6 +4,7 @@ description: Conozca los pasos clave para crear un informe personalizado
 feature: Reporting
 role: User, Developer
 exl-id: 39ab5cd9-cc84-430b-a8b3-691e377851fa
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LQeipcGpFxqYvuLrm8luihUsT8t3hCOYi9Y-FZMYns8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,7 +25,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 69%
