@@ -5,6 +5,7 @@ feature: Monitoring, Email
 role: User
 level: Beginner
 exl-id: f3de901f-519f-42ae-846c-f20c7cb560df
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ICNcjYpWx5Pa-ZqvTcAAAIlQSi5PWwIUxSz7l9dmEKE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,7 +29,7 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 34%
@@ -47,7 +48,7 @@ El siguiente diagrama muestra las etapas del diálogo entre el usuario y los dis
 
 >[!NOTE]
 >
->La configuración de seguimiento la realiza Adobe para implementaciones de Cloud Services administrados.
+>La configuración de seguimiento la realiza Adobe para implementaciones de Managed Cloud Services.
 
 ## Seguimiento de mensajes {#message-tracking}
 

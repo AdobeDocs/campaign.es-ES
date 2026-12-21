@@ -5,6 +5,7 @@ feature: Overview
 role: Admin, User
 level: Beginner
 exl-id: d1d57aa8-b811-470f-a8a6-18da3a700f1a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/vCnJYU3rJvZ5d5waVuycpPnBD-1dBJs25RLQjdZbBZU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,7 +31,7 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '446'
 ht-degree: 12%
@@ -63,7 +64,7 @@ Obtenga más información sobre **Uso compartido de recursos** entre Campaign y 
 
 >[!NOTE]
 >
->Como usuario de Cloud Services administrados, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con [!DNL CX Enterprise] servicios y soluciones.
+>Como usuario de Managed Cloud Services, [póngase en contacto con Adobe](../start/campaign-faq-comprehensive.md#support) para conectar Campaign con [!DNL CX Enterprise] servicios y soluciones.
 
 
 ## Integración con el conector CRM{#gs-crm-connectors}

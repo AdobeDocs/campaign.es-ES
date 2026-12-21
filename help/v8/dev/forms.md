@@ -5,6 +5,7 @@ feature: Web Forms, Landing Pages
 role: Developer
 level: Beginner, Intermediate
 exl-id: 62908bba-9cfa-42b6-b463-b601496d535b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/UPy2HysYfwHyRO2ESg3o6Ig-Fv0dkxWV7o6Jhg--4ok'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,7 +35,7 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '2819'
 ht-degree: 3%
@@ -421,7 +422,7 @@ Ejemplo de una tabla de relaciones en un esquema:
 
 Para nuestro ejemplo, comenzamos con el formulario de entrada del esquema &quot;cus:recipient&quot;. La lista debe mostrar las asociaciones con suscripciones a servicios y debe permitirle agregar una suscripción seleccionando un servicio existente.
 
-![Seleccione el cuadro de diálogo de servicios que incluye los servicios Black listed, MobApp, Newsletter y otros servicios para agregar una suscripción](assets/do-not-localize/form_exemple12.png)
+![Select ha agregado el cuadro de diálogo de servicios con la lista negra, MobApp, Newsletter y otros servicios para agregar una suscripción](assets/do-not-localize/form_exemple12.png)
 
 ```xml
 <input type="linklist" xpath="subscription" xpathChoiceTarget="service" xpathEditTarget="service" zoom="true">

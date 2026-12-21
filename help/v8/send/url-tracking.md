@@ -5,6 +5,7 @@ feature: Monitoring, Email Design, Personalization
 role: User
 level: Beginner
 exl-id: 3277726a-fd92-4720-8871-3d0422c7db70
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/HCq5m-mT9DkabqiYnTntU96ctR0dtXb9iMwwZs-t-i8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,7 +33,7 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '212'
 ht-degree: 71%
