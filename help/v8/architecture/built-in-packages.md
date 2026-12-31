@@ -42,7 +42,7 @@ Campaign utiliza dos tipos de paquetes. Asegúrese de que trabaja con el correct
 | | Paquetes integrados | Paquetes personalizados |
 |---|---|---|
 | Objetivo | Proporcionar las funciones de Campaign, como canales, integraciones y complementos. | Exporte e importe su propia configuración y datos, por ejemplo, desde un entorno de ensayo a un entorno de producción. |
-| Quién los administra | Adobe los instala y administra. Con Cloud Services administrados, no puede modificar los paquetes integrados instalados. | Puede crearlos, exportarlos e importarlos. |
+| Quién los administra | Adobe los instala y administra. Con Managed Cloud Services, no se pueden modificar los paquetes integrados instalados. | Puede crearlos, exportarlos e importarlos. |
 
 ## Compruebe los paquetes instalados {#check-installed-packages}
 
@@ -95,5 +95,5 @@ En la tabla siguiente se enumeran los paquetes integrados para obtener informaci
 * [Flujos de trabajo técnicos](../../automation/workflow/technical-workflows.md): los flujos de trabajo técnicos integrados y el paquete que instala cada uno de ellos.
 * [Disponibilidad de características en implementaciones de FDAC](enterprise-deployment.md#feature-availability): las capacidades que no están disponibles en implementaciones de empresas (FDAC).
 * [Funciones no admitidas](../start/v7-to-v8.md#gs-removed): las funciones de Campaign Classic v7 que ya no son compatibles con v8.
-* [Principios globales](general-architecture.md): lo que puede y no puede modificar en un entorno de Cloud Services administrados.
+* [Principios globales](general-architecture.md): lo que se puede y no se puede modificar en un entorno de Managed Cloud Services.
 * [Introducción a la versión 8 de Campaign](../start/get-started.md): una descripción general de las funciones principales y los complementos.

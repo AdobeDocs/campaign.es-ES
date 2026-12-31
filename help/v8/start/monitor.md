@@ -35,7 +35,7 @@ topic_v2:
 source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
 workflow-type: tm+mt
 source-wordcount: '2206'
-ht-degree: 4%
+ht-degree: 7%
 ---
 # Información general de monitorización de Campaign {#monitor-campaign}
 
@@ -115,7 +115,7 @@ Los flujos de trabajo son esenciales para automatizar las campañas de marketing
 
 ## Monitorización de la instancia {#monitor-instance}
 
-La monitorización de instancias ayuda a garantizar el estado y el rendimiento de su entorno de Adobe Campaign. En el caso de los servicios administrados en la nube de Campaign v8, Adobe también supervisa y administra la infraestructura en su nombre. Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring).
+La monitorización de instancias ayuda a garantizar el estado y el rendimiento de su entorno de Adobe Campaign. Para la versión 8 de Managed Cloud Services de Campaign, Adobe también supervisa y administra la infraestructura en su nombre. Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring).
 
 ### Pista de auditoría {#audit-trail}
 
@@ -146,7 +146,7 @@ La versión 8 de Campaign proporciona varias funciones de monitorización para r
 
 >[!NOTE]
 >
->En Campaign v8 Managed Cloud Services, Adobe supervisa y administra la infraestructura del servidor (CPU, memoria, disco). Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring).
+>Para Campaign v8 Managed Cloud Services, la infraestructura del servidor (CPU, memoria, disco) se supervisa y administra mediante Adobe. Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring).
 
 ### Monitorización administrada por Adobe {#adobe-cloud-monitoring}
 
@@ -226,7 +226,7 @@ Obtenga más información sobre [Panel de control de Campaign](https://experienc
 
 >[!NOTE]
 >
->En Campaign v8 Managed Cloud Services, Adobe supervisa y administra la infraestructura del servidor, el sistema operativo y la capa de aplicaciones. Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring). Puede utilizar las funcionalidades de monitorización descritas en esta página y Panel de control de Campaign para monitorizar el rendimiento de las instancias, los flujos de trabajo y los envíos.
+>En la versión 8 de Managed Cloud Services de Campaign, Adobe supervisa y administra la infraestructura del servidor, el sistema operativo y la capa de aplicaciones. Más información sobre la [supervisión administrada por Adobe](#adobe-cloud-monitoring). Puede utilizar las funcionalidades de monitorización descritas en esta página y Panel de control de Campaign para monitorizar el rendimiento de las instancias, los flujos de trabajo y los envíos.
 
 ## Seguimiento y creación de informes {#tracking-reporting}
 
